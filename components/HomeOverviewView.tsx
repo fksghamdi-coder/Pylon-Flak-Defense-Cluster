@@ -48,7 +48,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                 </span>
               </div>
 
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-950/90 border border-slate-800 text-[11px] text-slate-400 font-mono">
+              <span className="hidden items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-950/90 border border-slate-800 text-[11px] text-slate-400 font-mono">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
                 <span>تصنيف معتمد: KSA-MOD-PYLON-FLAK-2026</span>
               </span>
@@ -60,7 +60,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                 <span className="text-xs font-mono text-emerald-400 font-bold uppercase tracking-wider">
                   الأطروحة الهندسية التأسيسية المعتمدة
                 </span>
-                <span className="text-[11px] font-mono text-slate-400" dir="ltr">
+                <span className="hidden text-[11px] font-mono text-slate-400" dir="ltr">
                   Project Pylon-Flak Bastion: Tri-Tower Air Defense Clusters
                 </span>
               </div>
@@ -175,7 +175,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                   <Activity className="w-3.5 h-3.5 shrink-0" />
                   <span>المؤشرات العملياتية القياسية</span>
                 </span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800 font-bold">
+                <span className="hidden text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800 font-bold">
                   جاهزية 100%
                 </span>
               </div>

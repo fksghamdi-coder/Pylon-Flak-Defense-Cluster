@@ -336,7 +336,7 @@ export default function SecurityAuthGate({ onAuthenticate, soundEnabled }: Secur
           </div>
 
           {/* 3D Glassmorphic Soft Neon Title */}
-          <h1 className="text-xl sm:text-2xl font-black font-display tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-white via-emerald-100 to-teal-200 drop-shadow-[0_2px_14px_rgba(16,185,129,0.85)] py-1 whitespace-nowrap overflow-hidden text-ellipsis">
+          <h1 className="text-lg sm:text-[1.35rem] font-black font-display tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-white via-emerald-100 to-teal-200 drop-shadow-[0_2px_14px_rgba(16,185,129,0.85)] py-1 leading-snug">
             منظومة درع أبراج الحصن للدفاع الجوي
           </h1>
           
@@ -379,8 +379,8 @@ export default function SecurityAuthGate({ onAuthenticate, soundEnabled }: Secur
                   </button>
                 </div>
 
-                {/* Forgot / Recover Password Quick Link */}
-                <div className="flex items-center justify-between pt-2 text-[11px] font-mono">
+                {/* Forgot / Recover Password Quick Link (Hidden per user selection) */}
+                <div className="hidden items-center justify-between pt-2 text-[11px] font-mono">
                   <button
                     type="button"
                     onClick={() => {
@@ -547,8 +547,8 @@ export default function SecurityAuthGate({ onAuthenticate, soundEnabled }: Secur
             </div>
           )}
 
-          {/* Background controls: Upload custom or Restore original background */}
-          <div className="pt-2 border-t border-emerald-500/25 flex items-center justify-between gap-2 text-[11px] font-mono">
+          {/* Background controls: Upload custom or Restore original background (Hidden per user selection) */}
+          <div className="hidden pt-2 border-t border-emerald-500/25 items-center justify-between gap-2 text-[11px] font-mono">
             <label className="cursor-pointer text-slate-200 hover:text-emerald-300 transition-colors inline-flex items-center gap-1.5">
               <Upload className="w-3.5 h-3.5 text-emerald-400" />
               <span>تغيير الخلفية</span>
