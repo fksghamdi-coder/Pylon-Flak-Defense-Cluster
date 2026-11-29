@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "export": "next build",
+    "export": "STATIC_EXPORT=true next build",
+    "security:audit": "node scripts/security-audit.mjs",
     "lint": "eslint .",
     "clean": "next clean"
   },

@@ -1,5 +1,7 @@
 import type {NextConfig} from 'next';
 
+const isStaticExport =
+  process.env.STATIC_EXPORT === 'true' || process.env.GITHUB_ACTIONS === 'true';
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 const nextConfig: NextConfig = {
@@ -10,11 +12,11 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: false,
   },
-  // GitHub Pages: static export
-  output: 'export',
-  basePath,
+  output: isStaticExport ? 'export' : 'standalone',
+  ...(basePath ? { basePath } : {}),
+  ...(isStaticExport ? { trailingSlash: true } : {}),
   images: {
-    unoptimized: true,
+    ...(isStaticExport ? { unoptimized: true } : {}),
     remotePatterns: [
       {
         protocol: 'https',
@@ -36,7 +38,6 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  trailingSlash: true,
   transpilePackages: ['motion'],
   webpack: (config, {dev}) => {
     if (dev && process.env.DISABLE_HMR === 'true') {

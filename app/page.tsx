@@ -187,7 +187,7 @@ export default function Home() {
           <div className="flex items-center gap-2 px-2.5 py-1 rounded-md bg-slate-900/90 border border-emerald-900/60 shadow-sm shrink-0 whitespace-nowrap">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0" />
             <span className="font-semibold text-slate-200 text-[10px] sm:text-xs">
-              مقدم المبادرة: فهد خالد الغامدي - الهيئة الملكية - المدينة الاقتصادية - جازان
+              مقدم المبادرة: فهد خالد الغامدي - شركة مجموعة سدر - الهيئة الملكية - المدينة الاقتصادية - جازان
             </span>
           </div>
         </div>
