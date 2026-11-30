@@ -3170,7 +3170,7 @@ export default function TacticalVirtualMap() {
   return (
     <div className="space-y-6">
       {/* 1. Header & Facility Quick Switcher */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+      <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2 text-xs font-mono text-emerald-400 mb-1">
             <Globe className="w-4 h-4 animate-spin [animation-duration:18s]" />
@@ -3194,10 +3194,10 @@ export default function TacticalVirtualMap() {
                 setThreats([]);
                 setIsSimulating(false);
               }}
-              className={`px-3 py-2 text-xs font-bold rounded-lg border transition-all whitespace-nowrap ${
+              className={`float-3d-nav px-3 py-2 text-xs font-bold rounded-xl border whitespace-nowrap cursor-pointer ${
                 selectedFacility.id === fac.id
-                  ? "bg-emerald-500 text-slate-950 border-emerald-400 shadow-md font-bold"
-                  : "bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700"
+                  ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300 font-bold"
+                  : "bg-gradient-to-b from-[#15223C] to-[#0C1426] border-slate-700/80 text-slate-200 hover:border-slate-500"
               }`}
             >
               {fac.id === "seaport" && "الميناء اللوجستي الصناعي"}
@@ -3210,7 +3210,7 @@ export default function TacticalVirtualMap() {
       </div>
 
       {/* 2. Tactical Defensive Formations & Deployment Plans Bar */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 space-y-3">
+      <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-4 sm:p-5 space-y-3.5">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-2.5">
           <div className="flex items-center gap-2">
             <Shield className="w-5 h-5 text-emerald-400" />
@@ -3223,24 +3223,24 @@ export default function TacticalVirtualMap() {
               </p>
             </div>
           </div>
-          <div className="flex items-center gap-2 self-end sm:self-auto text-[11px] font-mono text-emerald-400 bg-emerald-950/60 border border-emerald-800/60 px-2.5 py-1 rounded-lg">
+          <div className="float-3d-tile flex items-center gap-2 self-end sm:self-auto text-[11px] font-mono text-emerald-300 bg-gradient-to-b from-emerald-950/80 to-[#06241B] border border-emerald-700/60 px-2.5 py-1 rounded-lg">
             <Sparkles className="w-3.5 h-3.5 animate-pulse" />
             <span>قابلة للتعديل والتحريك الحر 100%</span>
           </div>
         </div>
 
         {/* Formations Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
           {tacticalFormationPresets.map((preset) => {
             const isActive = activeFormation === preset.id;
             return (
               <div
                 key={preset.id}
                 onClick={() => handleSelectFormation(preset.id)}
-                className={`p-3 rounded-xl border text-right cursor-pointer transition-all relative overflow-hidden flex flex-col justify-between ${
+                className={`float-3d-card p-3.5 rounded-xl border text-right cursor-pointer relative overflow-hidden flex flex-col justify-between ${
                   isActive
-                    ? "bg-slate-950 border-emerald-400 ring-1 ring-emerald-400/40 shadow-lg shadow-emerald-950/40"
-                    : "bg-slate-950/70 border-slate-800 hover:border-slate-700 hover:bg-slate-950"
+                    ? "bg-gradient-to-b from-emerald-950/70 to-[#071813] border-emerald-400/80 ring-1 ring-emerald-400/40"
+                    : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 hover:border-emerald-500/50"
                 }`}
               >
                 {isActive && (
@@ -3279,29 +3279,29 @@ export default function TacticalVirtualMap() {
       {/* 3. Main 3D Viewport & Tactical Sidebars */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left: Interactive 3D Canvas Viewport (8 Cols) */}
-        <div className="lg:col-span-8 bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between relative overflow-hidden shadow-2xl">
+        <div className="float-3d-panel lg:col-span-8 bg-gradient-to-b from-[#0E172A] to-[#070C17] border border-slate-700/80 rounded-2xl p-4 flex flex-col justify-between relative overflow-hidden">
           {/* Top Info Bar */}
           <div className="flex flex-wrap items-center justify-between border-b border-slate-800 pb-3 mb-3 text-xs gap-2">
             <div className="flex items-center gap-2 text-slate-300">
               <MapPin className="w-4 h-4 text-emerald-400" />
               <span className="font-bold text-white text-xs sm:text-sm">{selectedFacility.name}</span>
-              <span className="text-[10px] text-slate-400 bg-slate-900 px-2 py-0.5 rounded border border-slate-800">
+              <span className="float-3d-tile text-[10px] text-slate-300 bg-[#121D34] px-2 py-0.5 rounded-lg border border-slate-700/80">
                 {selectedFacility.region} (ارتفاع القاعدة: {selectedFacility.baseAltitudeM}م)
               </span>
             </div>
 
             {/* Quick Action Tools Bar */}
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-2">
               <button
                 onClick={() => setShowAddModal(true)}
-                className="px-2.5 py-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded flex items-center gap-1 shadow-sm text-[11px]"
+                className="float-3d-btn float-3d-btn-emerald px-3 py-1.5 bg-gradient-to-b from-emerald-500 to-emerald-700 hover:from-emerald-400 hover:to-emerald-600 text-slate-950 font-bold rounded-lg flex items-center gap-1 text-[11px] cursor-pointer"
               >
                 <Plus className="w-3.5 h-3.5" />
                 <span>إضافة منظومة</span>
               </button>
               <button
                 onClick={handleResetLayout}
-                className="px-2 py-1 bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded text-slate-300 flex items-center gap-1 text-[11px]"
+                className="float-3d-btn px-2.5 py-1.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] hover:from-[#1B2B4B] hover:to-[#101A30] border border-slate-700/80 rounded-lg text-slate-200 flex items-center gap-1 text-[11px] cursor-pointer"
                 title="إعادة توزيع المنظومة للمخطط الاستراتيجي المثالي"
               >
                 <RotateCcw className="w-3.5 h-3.5" />
@@ -3371,14 +3371,14 @@ export default function TacticalVirtualMap() {
             />
 
             {/* FLOATING TOP-LEFT TOOLBAR: 3D Camera Rotation, Free Unit Dragging, Zoom In/Out, Reset & View Presets */}
-            <div className="absolute top-3 left-3 z-20 flex flex-wrap items-center gap-1.5 p-1.5 bg-slate-950/90 backdrop-blur-md border border-slate-800/90 rounded-xl shadow-2xl max-w-[calc(100%-24px)]">
+            <div className="float-3d-tile absolute top-3 left-3 z-20 flex flex-wrap items-center gap-1.5 p-1.5 bg-[#0A1120]/90 backdrop-blur-md border border-slate-700/90 rounded-xl max-w-[calc(100%-24px)]">
               {/* Button 1: 3D Camera Orbit */}
               <button
                 onClick={() => setInteractionMode("orbit")}
-                className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 border whitespace-nowrap ${
+                className={`float-3d-nav px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 border whitespace-nowrap cursor-pointer ${
                   interactionMode === "orbit"
-                    ? "bg-sky-600 border-sky-400 text-white shadow-md ring-1 ring-sky-400/50"
-                    : "bg-slate-900/80 border-slate-800 text-slate-300 hover:text-white hover:bg-slate-800"
+                    ? "float-3d-nav-active bg-gradient-to-b from-sky-500 to-sky-700 border-sky-300 text-white"
+                    : "bg-gradient-to-b from-[#15223C] to-[#0C1426] border-slate-700/80 text-slate-300 hover:text-white"
                 }`}
                 title="تدوير المنظور ثلاثي الأبعاد بالفأرة"
               >
@@ -3389,10 +3389,10 @@ export default function TacticalVirtualMap() {
               {/* Button 2: Free Movement of Units */}
               <button
                 onClick={() => setInteractionMode("move_unit")}
-                className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 border whitespace-nowrap ${
+                className={`float-3d-nav px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 border whitespace-nowrap cursor-pointer ${
                   interactionMode === "move_unit"
-                    ? "bg-emerald-500 border-emerald-300 text-slate-950 font-bold shadow-md ring-1 ring-emerald-400/50"
-                    : "bg-slate-900/80 border-slate-800 text-slate-300 hover:text-white hover:bg-slate-800"
+                    ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 border-emerald-300 text-slate-950 font-bold"
+                    : "bg-gradient-to-b from-[#15223C] to-[#0C1426] border-slate-700/80 text-slate-300 hover:text-white"
                 }`}
                 title="سحب ونقل العناصر والأبراج والبطاريات بحرية دون لاق"
               >
@@ -3406,21 +3406,21 @@ export default function TacticalVirtualMap() {
               <div className="flex items-center gap-1">
                 <button
                   onClick={() => setCamera((prev) => ({ ...prev, zoom: Math.min(2.5, prev.zoom + 0.2) }))}
-                  className="w-7 h-7 flex items-center justify-center font-bold text-white bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-lg text-sm transition-colors"
+                  className="float-3d-nav w-7 h-7 flex items-center justify-center font-bold text-white bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 rounded-lg text-sm cursor-pointer"
                   title="تكبير (Zoom In)"
                 >
                   +
                 </button>
                 <button
                   onClick={() => setCamera((prev) => ({ ...prev, zoom: Math.max(0.65, prev.zoom - 0.2) }))}
-                  className="w-7 h-7 flex items-center justify-center font-bold text-white bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-lg text-sm transition-colors"
+                  className="float-3d-nav w-7 h-7 flex items-center justify-center font-bold text-white bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 rounded-lg text-sm cursor-pointer"
                   title="تصغير (Zoom Out)"
                 >
                   -
                 </button>
                 <button
                   onClick={() => setCamera({ yaw: 220, pitch: 42, zoom: 1.15, panX: 0, panY: 15 })}
-                  className="w-7 h-7 flex items-center justify-center text-slate-300 bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-lg text-xs transition-colors"
+                  className="float-3d-nav w-7 h-7 flex items-center justify-center text-slate-200 bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 rounded-lg text-xs cursor-pointer"
                   title="إعادة ضبط الزاوية"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
@@ -3431,14 +3431,14 @@ export default function TacticalVirtualMap() {
               <div className="hidden md:flex items-center gap-1 border-r border-slate-800 pr-1.5 mr-0.5 text-[10px] font-mono">
                 <button
                   onClick={() => setCamera((prev) => ({ ...prev, pitch: 84, yaw: 0 }))}
-                  className="px-2 py-1 bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded text-slate-400 hover:text-white"
+                  className="float-3d-nav px-2 py-1 bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 rounded text-slate-300 hover:text-white cursor-pointer"
                   title="مسقط رأسي 2D علوي"
                 >
                   علوي 2D
                 </button>
                 <button
                   onClick={() => setCamera((prev) => ({ ...prev, pitch: 42, yaw: 220 }))}
-                  className="px-2 py-1 bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded text-slate-400 hover:text-white"
+                  className="float-3d-nav px-2 py-1 bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 rounded text-slate-300 hover:text-white cursor-pointer"
                   title="منظور أيزومتري 3D"
                 >
                   مائل 3D
@@ -3447,7 +3447,7 @@ export default function TacticalVirtualMap() {
             </div>
 
             {/* Interaction State Hint Floating Badge (Bottom-Left) */}
-            <div className="absolute bottom-3 left-3 bg-slate-950/90 backdrop-blur border border-slate-800 px-3 py-1.5 rounded-lg text-[10px] text-slate-300 font-mono flex items-center gap-2 pointer-events-none z-10">
+            <div className="float-3d-tile absolute bottom-3 left-3 bg-[#0A1120]/90 backdrop-blur border border-slate-700/80 px-3 py-1.5 rounded-lg text-[10px] text-slate-200 font-mono flex items-center gap-2 pointer-events-none z-10">
               {interactionMode === "move_unit" ? (
                 <>
                   <Move className="w-3.5 h-3.5 text-emerald-400 animate-pulse" />
@@ -3479,21 +3479,21 @@ export default function TacticalVirtualMap() {
               </select>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2.5">
               {/* Reinforce & Retest Button */}
               <button
                 onClick={handleReinforcePositionsAndRetest}
-                className="px-3.5 py-2 bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-xs rounded-lg transition-all flex items-center gap-2 shadow-lg shadow-emerald-950/50 border border-emerald-400/40 active:scale-95"
+                className="float-3d-btn float-3d-btn-emerald px-3.5 py-2 bg-gradient-to-b from-emerald-500 via-teal-600 to-emerald-700 hover:from-emerald-400 hover:to-teal-500 text-slate-950 font-extrabold text-xs rounded-xl flex items-center gap-2 cursor-pointer"
                 title="إعادة توزيع القطع الدفاعية لسد ثغرات الحجب التضاريسي وإطلاق اختبار جديد"
               >
-                <Sparkles className="w-4 h-4 text-emerald-200 animate-pulse" />
+                <Sparkles className="w-4 h-4 text-slate-950 animate-pulse" />
                 <span>إعادة الاختبار وتحصين المواقع (إقفال الثغرات)</span>
               </button>
 
               {isSimulating ? (
                 <button
                   onClick={handleStopSimulation}
-                  className="px-3.5 py-2 bg-slate-800 hover:bg-slate-700 text-amber-300 font-bold text-xs rounded-lg transition-colors flex items-center gap-2 border border-slate-700"
+                  className="float-3d-btn float-3d-btn-amber px-3.5 py-2 bg-gradient-to-b from-amber-500/90 to-amber-700 text-slate-950 font-bold text-xs rounded-xl flex items-center gap-2 cursor-pointer"
                 >
                   <Square className="w-3.5 h-3.5 fill-current" />
                   <span>إيقاف الاختبار</span>
@@ -3501,7 +3501,7 @@ export default function TacticalVirtualMap() {
               ) : (
                 <button
                   onClick={handleStartSimulation}
-                  className="px-3.5 py-2 bg-red-600 hover:bg-red-500 text-white font-bold text-xs rounded-lg transition-colors flex items-center gap-2 shadow-lg shadow-red-950/50 active:scale-95"
+                  className="float-3d-btn px-3.5 py-2 bg-gradient-to-b from-red-500 to-red-700 hover:from-red-400 hover:to-red-600 text-white font-bold text-xs rounded-xl flex items-center gap-2 border border-red-400/50 cursor-pointer"
                 >
                   <Crosshair className="w-4 h-4 animate-spin" />
                   <span>بدء اختبار جديد</span>
@@ -3514,7 +3514,7 @@ export default function TacticalVirtualMap() {
         {/* Right: Tower Positioning & Vulnerability Analysis Panel (4 Cols) */}
         <div className="lg:col-span-4 space-y-4">
           {/* Active Unit 3D Coordinates & Manual Adjustment */}
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 space-y-3">
             <div className="flex items-center justify-between border-b border-slate-800 pb-2">
               <h3 className="font-bold font-display text-white text-sm flex items-center gap-1.5">
                 <Move className="w-4 h-4 text-emerald-400" />
@@ -3524,7 +3524,7 @@ export default function TacticalVirtualMap() {
                 {activeUnit && (
                   <button
                     onClick={() => handleDeleteUnit(activeUnit.id)}
-                    className="p-1 hover:bg-red-950/80 text-red-400 hover:text-red-300 rounded border border-transparent hover:border-red-800 text-xs"
+                    className="float-3d-nav p-1.5 bg-[#15223C] hover:bg-red-950/80 text-red-400 hover:text-red-300 rounded-lg border border-slate-700/80 hover:border-red-700 text-xs cursor-pointer"
                     title="حذف هذه المنظومة"
                   >
                     <Trash2 className="w-3.5 h-3.5" />
@@ -3534,15 +3534,15 @@ export default function TacticalVirtualMap() {
             </div>
 
             {/* Unit Selection Pills */}
-            <div className="grid grid-cols-3 gap-1 text-[10.5px] max-h-[110px] overflow-y-auto pr-0.5">
+            <div className="grid grid-cols-3 gap-1.5 text-[10.5px] max-h-[115px] overflow-y-auto p-0.5">
               {units.map((u) => (
                 <button
                   key={u.id}
                   onClick={() => setSelectedUnitId(u.id)}
-                  className={`py-1 px-1 rounded border text-center truncate transition-all ${
+                  className={`float-3d-nav py-1.5 px-1.5 rounded-lg border text-center truncate cursor-pointer ${
                     selectedUnitId === u.id
-                      ? "bg-emerald-500 text-slate-950 font-bold border-emerald-400 shadow-sm"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:text-white"
+                      ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 font-bold border-emerald-300"
+                      : "bg-gradient-to-b from-[#15223C] to-[#0C1426] border-slate-700/80 text-slate-300 hover:text-white"
                   }`}
                 >
                   {u.name.split("-")[0]}
@@ -3552,7 +3552,7 @@ export default function TacticalVirtualMap() {
 
             {activeUnit && (
               <div className="space-y-3 pt-1 text-xs">
-                <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1.5 font-mono text-[11px]">
+                <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1.5 font-mono text-[11px]">
                   <div className="flex justify-between text-slate-300">
                     <span>الوحدة المحددة:</span>
                     <strong className="text-white font-sans truncate max-w-[180px]">{activeUnit.name}</strong>
@@ -3810,7 +3810,7 @@ export default function TacticalVirtualMap() {
           </div>
 
           {/* High-Precision Vulnerability Audit Report */}
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 space-y-3">
             <div className="flex items-center justify-between border-b border-slate-800 pb-2">
               <h3 className="font-bold font-display text-white text-sm flex items-center gap-1.5">
                 <ShieldAlert className="w-4 h-4 text-amber-400" />
@@ -3823,12 +3823,12 @@ export default function TacticalVirtualMap() {
               {vulnerabilities.map((v) => (
                 <div
                   key={v.id}
-                  className={`p-3 rounded-lg border text-xs space-y-1.5 ${
+                  className={`float-3d-tile p-3 rounded-xl border text-xs space-y-1.5 ${
                     v.severity === "critical"
-                      ? "bg-red-950/50 border-red-800 text-red-200"
+                      ? "bg-gradient-to-b from-red-950/60 to-[#18080A] border-red-700/80 text-red-200"
                       : v.severity === "warning"
-                      ? "bg-amber-950/50 border-amber-800 text-amber-200"
-                      : "bg-emerald-950/50 border-emerald-800 text-emerald-200"
+                      ? "bg-gradient-to-b from-amber-950/60 to-[#181108] border-amber-700/80 text-amber-200"
+                      : "bg-gradient-to-b from-emerald-950/60 to-[#071813] border-emerald-700/80 text-emerald-200"
                   }`}
                 >
                   <div className="flex items-center justify-between font-bold">
@@ -3860,7 +3860,7 @@ export default function TacticalVirtualMap() {
 
           {/* Real-time Combat Simulation Log */}
           {simAuditLogs.length > 0 && (
-            <div className="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-2 text-xs font-mono">
+            <div className="float-3d-panel bg-gradient-to-b from-[#0E172A] to-[#070C17] border border-slate-700/80 rounded-2xl p-4 space-y-2 text-xs font-mono">
               <div className="flex items-center justify-between text-slate-400 border-b border-slate-800 pb-1">
                 <span>سجل أحداث النشر والاشتباك الميداني:</span>
                 <span className="text-[10px] text-emerald-400 animate-pulse">● متصل مباشر</span>
@@ -3880,7 +3880,7 @@ export default function TacticalVirtualMap() {
       {/* Modal: Add Defense Unit Drawer */}
       {showAddModal && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-[#0B1221] border border-slate-700 rounded-2xl max-w-lg w-full p-6 space-y-5 shadow-2xl">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#080E1C] border border-slate-700/90 rounded-2xl max-w-lg w-full p-6 space-y-5">
             <div className="flex items-center justify-between border-b border-slate-800 pb-3">
               <h3 className="text-lg font-bold font-display text-white flex items-center gap-2">
                 <Plus className="w-5 h-5 text-emerald-400" />
@@ -3888,7 +3888,7 @@ export default function TacticalVirtualMap() {
               </h3>
               <button
                 onClick={() => setShowAddModal(false)}
-                className="text-slate-400 hover:text-white text-sm"
+                className="text-slate-400 hover:text-white text-sm cursor-pointer"
               >
                 ✕
               </button>
@@ -3897,14 +3897,14 @@ export default function TacticalVirtualMap() {
             <div className="space-y-4 text-xs">
               <span className="text-slate-300 font-semibold block">اختر نوع المنظومة الدفاعية المراد نشرها:</span>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-[55vh] overflow-y-auto p-0.5">
                 {/* 1. Pylon Cluster Options */}
                 <div
                   onClick={() => setNewUnitType("radar")}
-                  className={`p-3 rounded-xl border cursor-pointer transition-all ${
+                  className={`float-3d-card p-3 rounded-xl border cursor-pointer ${
                     newUnitType === "radar"
-                      ? "bg-emerald-950/60 border-emerald-500 text-white"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700"
+                      ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 text-white"
+                      : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 text-slate-400 hover:border-slate-500"
                   }`}
                 >
                   <div className="font-bold flex items-center gap-1.5 text-emerald-400 mb-1">
@@ -3916,10 +3916,10 @@ export default function TacticalVirtualMap() {
 
                 <div
                   onClick={() => setNewUnitType("ciws")}
-                  className={`p-3 rounded-xl border cursor-pointer transition-all ${
+                  className={`float-3d-card p-3 rounded-xl border cursor-pointer ${
                     newUnitType === "ciws"
-                      ? "bg-emerald-950/60 border-emerald-500 text-white"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700"
+                      ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 text-white"
+                      : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 text-slate-400 hover:border-slate-500"
                   }`}
                 >
                   <div className="font-bold flex items-center gap-1.5 text-amber-400 mb-1">
@@ -3931,10 +3931,10 @@ export default function TacticalVirtualMap() {
 
                 <div
                   onClick={() => setNewUnitType("laser")}
-                  className={`p-3 rounded-xl border cursor-pointer transition-all ${
+                  className={`float-3d-card p-3 rounded-xl border cursor-pointer ${
                     newUnitType === "laser"
-                      ? "bg-emerald-950/60 border-emerald-500 text-white"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700"
+                      ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 text-white"
+                      : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 text-slate-400 hover:border-slate-500"
                   }`}
                 >
                   <div className="font-bold flex items-center gap-1.5 text-sky-400 mb-1">
@@ -3947,10 +3947,10 @@ export default function TacticalVirtualMap() {
                 {/* 2. Stationary Standard Batteries */}
                 <div
                   onClick={() => setNewUnitType("patriot_sam")}
-                  className={`p-3 rounded-xl border cursor-pointer transition-all ${
+                  className={`float-3d-card p-3 rounded-xl border cursor-pointer ${
                     newUnitType === "patriot_sam"
-                      ? "bg-emerald-950/60 border-emerald-500 text-white"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700"
+                      ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 text-white"
+                      : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 text-slate-400 hover:border-slate-500"
                   }`}
                 >
                   <div className="font-bold flex items-center gap-1.5 text-purple-400 mb-1">
@@ -3962,10 +3962,10 @@ export default function TacticalVirtualMap() {
 
                 <div
                   onClick={() => setNewUnitType("thaad_battery")}
-                  className={`p-3 rounded-xl border cursor-pointer transition-all ${
+                  className={`float-3d-card p-3 rounded-xl border cursor-pointer ${
                     newUnitType === "thaad_battery"
-                      ? "bg-emerald-950/60 border-emerald-500 text-white"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700"
+                      ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 text-white"
+                      : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 text-slate-400 hover:border-slate-500"
                   }`}
                 >
                   <div className="font-bold flex items-center gap-1.5 text-indigo-400 mb-1">
@@ -3978,10 +3978,10 @@ export default function TacticalVirtualMap() {
                 {/* 3. Mobile Units */}
                 <div
                   onClick={() => setNewUnitType("mobile_pantsir")}
-                  className={`p-3 rounded-xl border cursor-pointer transition-all ${
+                  className={`float-3d-card p-3 rounded-xl border cursor-pointer ${
                     newUnitType === "mobile_pantsir"
-                      ? "bg-emerald-950/60 border-emerald-500 text-white"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700"
+                      ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 text-white"
+                      : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 text-slate-400 hover:border-slate-500"
                   }`}
                 >
                   <div className="font-bold flex items-center gap-1.5 text-rose-400 mb-1">
@@ -3993,10 +3993,10 @@ export default function TacticalVirtualMap() {
 
                 <div
                   onClick={() => setNewUnitType("mobile_crotale")}
-                  className={`p-3 rounded-xl border cursor-pointer transition-all ${
+                  className={`float-3d-card p-3 rounded-xl border cursor-pointer ${
                     newUnitType === "mobile_crotale"
-                      ? "bg-emerald-950/60 border-emerald-500 text-white"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700"
+                      ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 text-white"
+                      : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 text-slate-400 hover:border-slate-500"
                   }`}
                 >
                   <div className="font-bold flex items-center gap-1.5 text-orange-400 mb-1">
@@ -4008,10 +4008,10 @@ export default function TacticalVirtualMap() {
 
                 <div
                   onClick={() => setNewUnitType("mobile_radar")}
-                  className={`p-3 rounded-xl border cursor-pointer transition-all ${
+                  className={`float-3d-card p-3 rounded-xl border cursor-pointer ${
                     newUnitType === "mobile_radar"
-                      ? "bg-emerald-950/60 border-emerald-500 text-white"
-                      : "bg-slate-950 border-slate-800 text-slate-400 hover:border-slate-700"
+                      ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 text-white"
+                      : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 text-slate-400 hover:border-slate-500"
                   }`}
                 >
                   <div className="font-bold flex items-center gap-1.5 text-teal-400 mb-1">
@@ -4023,16 +4023,16 @@ export default function TacticalVirtualMap() {
               </div>
             </div>
 
-            <div className="flex items-center justify-end gap-2 border-t border-slate-800 pt-3">
+            <div className="flex items-center justify-end gap-2.5 border-t border-slate-800 pt-3">
               <button
                 onClick={() => setShowAddModal(false)}
-                className="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-xs"
+                className="float-3d-btn px-4 py-2 bg-gradient-to-b from-[#1A2947] to-[#0F192E] border border-slate-700/80 text-slate-200 rounded-xl text-xs cursor-pointer"
               >
                 إلغاء
               </button>
               <button
                 onClick={handleAddUnit}
-                className="px-5 py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold rounded-lg text-xs flex items-center gap-1.5 shadow-md"
+                className="float-3d-btn float-3d-btn-emerald px-5 py-2 bg-gradient-to-b from-emerald-400 to-emerald-600 hover:from-emerald-300 hover:to-emerald-500 text-slate-950 font-extrabold rounded-xl text-xs flex items-center gap-1.5 cursor-pointer"
               >
                 <Plus className="w-4 h-4" />
                 <span>تأكيد النشر على الخريطة</span>

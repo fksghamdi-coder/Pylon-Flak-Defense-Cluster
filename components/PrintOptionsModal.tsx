@@ -85,11 +85,11 @@ export default function PrintOptionsModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-slate-950/85 backdrop-blur-md animate-in fade-in duration-200">
-      <div className="bg-slate-900 border border-slate-700/80 rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#080E1C] border border-slate-700/90 rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col overflow-hidden">
         {/* Header */}
-        <div className="p-4 sm:p-5 border-b border-slate-800 bg-slate-950 flex items-center justify-between">
+        <div className="p-4 sm:p-5 border-b border-slate-800 bg-[#0A1120] flex items-center justify-between">
           <div className="flex items-center gap-2.5 text-right">
-            <div className="w-9 h-9 rounded-xl bg-emerald-950/80 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
+            <div className="float-3d-tile w-9 h-9 rounded-xl bg-gradient-to-b from-emerald-950/90 to-[#06241B] border border-emerald-500/50 flex items-center justify-center text-emerald-400">
               <Printer className="w-5 h-5" />
             </div>
             <div>
@@ -103,7 +103,7 @@ export default function PrintOptionsModal({
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 text-slate-400 hover:text-white rounded-lg hover:bg-slate-800 transition-colors"
+            className="float-3d-nav p-1.5 text-slate-300 hover:text-white rounded-lg bg-[#15223C] border border-slate-700/80 cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -116,7 +116,7 @@ export default function PrintOptionsModal({
             <label className="text-xs font-mono text-emerald-400 font-bold block">
               اختر صيغة ومحتوى المخطط للطباعة:
             </label>
-            <div className="grid grid-cols-1 gap-2.5">
+            <div className="grid grid-cols-1 gap-3">
               {printOptionsList.map((opt) => {
                 const isSelected = selectedOption === opt.id;
                 const Icon = opt.icon;
@@ -124,16 +124,16 @@ export default function PrintOptionsModal({
                   <div
                     key={opt.id}
                     onClick={() => setSelectedOption(opt.id)}
-                    className={`p-3.5 rounded-xl border cursor-pointer transition-all flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 ${
+                    className={`float-3d-card p-3.5 rounded-xl border cursor-pointer flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 ${
                       isSelected
-                        ? "bg-slate-950 border-emerald-500/80 ring-1 ring-emerald-500/40 shadow-lg"
-                        : "bg-slate-950/60 border-slate-800 hover:border-slate-700 hover:bg-slate-950"
+                        ? "bg-gradient-to-b from-emerald-950/70 to-[#071813] border-emerald-400/80 ring-1 ring-emerald-400/40"
+                        : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 hover:border-slate-500"
                     }`}
                   >
                     <div className="flex items-start gap-3">
                       <div
-                        className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 mt-0.5 ${
-                          isSelected ? "bg-emerald-500 text-slate-950 font-bold" : "bg-slate-800 text-slate-400"
+                        className={`float-3d-tile w-8 h-8 rounded-lg flex items-center justify-center shrink-0 mt-0.5 ${
+                          isSelected ? "bg-emerald-500 text-slate-950 font-bold" : "bg-[#15223C] text-slate-300 border border-slate-700/80"
                         }`}
                       >
                         <Icon className="w-4 h-4" />
@@ -167,7 +167,7 @@ export default function PrintOptionsModal({
           </div>
 
           {/* 2. Print Settings & Customization */}
-          <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3">
+          <div className="float-3d-tile bg-gradient-to-b from-[#15223C] to-[#0C1426] p-4 rounded-xl border border-slate-700/80 space-y-3">
             <div className="flex items-center justify-between border-b border-slate-800/80 pb-2">
               <span className="text-xs font-bold text-slate-300 flex items-center gap-1.5">
                 <Settings2 className="w-3.5 h-3.5 text-emerald-400" />
@@ -229,14 +229,14 @@ export default function PrintOptionsModal({
         </div>
 
         {/* Footer Actions */}
-        <div className="p-4 border-t border-slate-800 bg-slate-950 flex flex-col sm:flex-row items-center justify-between sm:justify-end gap-3">
-          <div className="flex items-center gap-2 w-full sm:w-auto justify-end">
+        <div className="p-4 border-t border-slate-800 bg-[#0A1120] flex flex-col sm:flex-row items-center justify-between sm:justify-end gap-3">
+          <div className="flex items-center gap-2.5 w-full sm:w-auto justify-end">
             <button
               onClick={handleDownloadPDF}
-              className={`px-5 py-2.5 rounded-xl font-bold text-xs transition-all flex items-center gap-2 shadow-md cursor-pointer ${
+              className={`float-3d-btn float-3d-btn-emerald px-5 py-2.5 rounded-xl font-extrabold text-xs flex items-center gap-2 cursor-pointer ${
                 pdfDownloaded
-                  ? "bg-emerald-600 text-white"
-                  : "bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950"
+                  ? "bg-gradient-to-b from-emerald-500 to-emerald-700 text-white"
+                  : "bg-gradient-to-b from-emerald-400 to-teal-600 hover:from-emerald-300 hover:to-teal-500 text-slate-950"
               }`}
               title="توليد وتنزيل ملف PDF للتصور المقترح"
             >
@@ -250,7 +250,7 @@ export default function PrintOptionsModal({
                   onClose();
                   onNavigateToFullDossier();
                 }}
-                className="px-3.5 py-2.5 bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 rounded-xl text-xs font-semibold transition-colors flex items-center gap-1.5"
+                className="float-3d-btn px-3.5 py-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 text-slate-200 rounded-xl text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
               >
                 <Eye className="w-3.5 h-3.5 text-amber-400" />
                 <span>معاينة المستند الكامل</span>

@@ -193,7 +193,7 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
   return (
     <div className="space-y-6">
       {/* 1. Action Header & Multiple Print Controls Bar (Hidden during printing) */}
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 space-y-4 print:hidden shadow-xl">
+      <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 sm:p-6 space-y-4 print:hidden">
         <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2 text-xs font-mono text-emerald-400 mb-1">
@@ -212,10 +212,10 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
           <div className="flex flex-wrap items-center gap-2.5">
             <button
               onClick={handleDownloadPDF}
-              className={`px-4 py-2.5 rounded-xl font-bold text-xs transition-all flex items-center gap-2 shadow-lg ${
+              className={`float-3d-btn float-3d-btn-emerald px-4 py-2.5 rounded-xl font-extrabold text-xs flex items-center gap-2 cursor-pointer ${
                 pdfDownloaded
-                  ? "bg-emerald-600 text-white"
-                  : "bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950 font-bold active:scale-95"
+                  ? "bg-gradient-to-b from-emerald-500 to-emerald-700 text-white"
+                  : "bg-gradient-to-b from-emerald-400 to-teal-600 hover:from-emerald-300 hover:to-teal-500 text-slate-950"
               }`}
               title="توليد وتنزيل ملف PDF للتصور الهندسي المقترح"
             >
@@ -225,7 +225,7 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
 
             <button
               onClick={() => setShowOptionsModal(true)}
-              className="px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-emerald-500/40 font-bold text-xs rounded-xl transition-all flex items-center gap-2 shadow-sm cursor-pointer"
+              className="float-3d-btn px-4 py-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] hover:from-emerald-950/80 hover:to-[#071813] text-emerald-300 border border-emerald-500/50 font-bold text-xs rounded-xl flex items-center gap-2 cursor-pointer"
               title="فتح خيارات الطباعة المتقدمة وتخصيص الصفحات"
             >
               <Settings2 className="w-4 h-4 text-emerald-400" />
@@ -252,10 +252,10 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
               <button
                 key={tab.id}
                 onClick={() => setActivePrintView(tab.id as any)}
-                className={`px-2.5 py-1 rounded-lg border text-[11px] font-semibold transition-all ${
+                className={`float-3d-nav px-2.5 py-1.5 rounded-lg border text-[11px] font-semibold cursor-pointer ${
                   activePrintView === tab.id
-                    ? "bg-emerald-500/20 border-emerald-500 text-emerald-300 font-bold shadow-sm"
-                    : "bg-slate-950 border-slate-800 text-slate-400 hover:text-slate-200"
+                    ? "float-3d-nav-active bg-gradient-to-b from-emerald-950/90 to-[#071D17] border-emerald-400/80 text-emerald-200 font-bold"
+                    : "bg-gradient-to-b from-[#15223C] to-[#0C1426] border-slate-700/80 text-slate-300 hover:text-white"
                 }`}
               >
                 {tab.label}
@@ -266,7 +266,7 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
           <div className="flex items-center gap-2">
             <button
               onClick={handleCopyText}
-              className="px-2.5 py-1 bg-slate-950 hover:bg-slate-800 border border-slate-800 rounded-lg text-slate-300 text-[11px] flex items-center gap-1 transition-colors"
+              className="float-3d-btn px-3 py-1.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 rounded-lg text-slate-200 text-[11px] flex items-center gap-1 cursor-pointer"
             >
               {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
               <span>{copied ? "تم النسخ!" : "نسخ النص"}</span>
@@ -274,7 +274,7 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
 
             <button
               onClick={handleDownloadReport}
-              className="px-2.5 py-1 bg-slate-950 hover:bg-slate-800 border border-slate-800 rounded-lg text-slate-300 text-[11px] flex items-center gap-1 transition-colors"
+              className="float-3d-btn px-3 py-1.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 rounded-lg text-slate-200 text-[11px] flex items-center gap-1 cursor-pointer"
             >
               <Download className="w-3.5 h-3.5 text-sky-400" />
               <span>تنزيل ملف HTML</span>
@@ -286,7 +286,7 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
       {/* 3. Main Printable Document Canvas */}
       <div
         id="printable-dossier-root"
-        className="bg-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-10 space-y-8 text-slate-200 print:bg-white print:text-black print:p-0 print:border-none print:shadow-none print:m-0"
+        className="float-3d-panel bg-gradient-to-b from-[#0E172A] to-[#070C17] border border-slate-700/80 rounded-2xl p-6 sm:p-10 space-y-8 text-slate-200 print:bg-white print:text-black print:p-0 print:border-none print:shadow-none print:transform-none print:m-0"
       >
         {/* Document Header with Conceptual Initiative Classification */}
         <div className="border-b-2 border-emerald-500/80 pb-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">

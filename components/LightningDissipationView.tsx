@@ -28,7 +28,7 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
   return (
     <div className="space-y-6">
       {/* Banner */}
-      <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-6 relative overflow-hidden">
+      <div className="float-3d-panel bg-gradient-to-b from-[#121D34] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 relative overflow-hidden">
         <div className="w-full flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
           <div className="space-y-2 flex-1 w-full">
             <div className="flex items-center gap-2 text-xs font-mono text-sky-400">
@@ -47,11 +47,11 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
 
           <div className="flex items-center gap-3 shrink-0">
             <motion.button
-              whileHover={{ scale: 1.04 }}
-              whileTap={{ scale: 0.96 }}
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
               onClick={triggerLightningStrike}
               disabled={isLightningActive}
-              className="px-4 py-2 bg-sky-500 hover:bg-sky-400 disabled:bg-slate-700 text-slate-950 font-bold text-xs rounded-lg transition-colors shadow-sm flex items-center gap-2 cursor-pointer"
+              className="float-3d-btn float-3d-btn-sky px-4 py-2.5 bg-gradient-to-b from-sky-400 to-sky-600 hover:from-sky-300 hover:to-sky-500 disabled:bg-slate-700 text-slate-950 font-bold text-xs rounded-xl border border-sky-300/60 flex items-center gap-2 cursor-pointer"
             >
               <Zap className="w-4 h-4" />
               <span>{isLightningActive ? "تفريغ تيار الصاعقة..." : "اختبار محاكاة صاعقة 200 kA"}</span>
@@ -63,7 +63,7 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
       {/* Main Grid: Interactive Lightning & Grounding Schematic */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left: Interactive Dissipation Graphic (7 Cols) */}
-        <div className="lg:col-span-7 bg-[#070D1A] border border-slate-800/90 rounded-xl p-5 flex flex-col justify-between">
+        <div className="float-3d-panel lg:col-span-7 bg-gradient-to-b from-[#0E172A] to-[#070C18] border border-slate-700/80 rounded-2xl p-5 flex flex-col justify-between">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3 mb-4">
             <div className="flex items-center gap-2">
               <Shield className="w-4 h-4 text-sky-400" />
@@ -173,20 +173,20 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
           </div>
 
           {/* Real-time Telemetry Metrics */}
-          <div className="mt-4 pt-3 border-t border-slate-800 grid grid-cols-3 gap-2.5 text-center text-xs">
-            <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800/90 space-y-0.5">
+          <div className="mt-4 pt-3 border-t border-slate-800 grid grid-cols-3 gap-3 text-center text-xs">
+            <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-0.5">
               <span className="text-slate-300 block">أقصى تيار صدمة:</span>
               <span className="font-mono font-bold text-sky-400 text-sm">{strikeCurrent} kA</span>
               <span className="text-[11px] text-slate-400 block">تفريغ فوري في 25 µs</span>
             </div>
 
-            <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800/90 space-y-0.5">
+            <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-0.5">
               <span className="text-slate-300 block">مقاومة شبكة التأريض:</span>
               <span className="font-mono font-bold text-emerald-400 text-sm">{groundResistance} Ω</span>
               <span className="text-[11px] text-slate-400 block">آبار كيميائية نشطة</span>
             </div>
 
-            <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800/90 space-y-0.5">
+            <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-0.5">
               <span className="text-slate-300 block">كفاءة حجب النبضة EMP:</span>
               <span className="font-mono font-bold text-emerald-400 text-sm">{shieldingEfficiency}%</span>
               <span className="text-[11px] text-slate-400 block">عزل تام للحواسيب النارية</span>
@@ -196,7 +196,7 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
 
         {/* Right: Technical Protection Protocol Details (5 Cols) */}
         <div className="lg:col-span-5 space-y-4">
-          <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-4">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 space-y-4">
             <h3 className="font-bold font-display text-white text-base border-b border-slate-800 pb-3 flex items-center gap-2">
               <Shield className="w-4 h-4 text-sky-400" />
               <span>استراتيجية الحماية الكهربائية المتعددة الطبقات</span>
@@ -241,7 +241,7 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
             </div>
           </div>
 
-          <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-4 text-xs sm:text-[13px] space-y-2">
+          <div className="float-3d-card bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-4 text-xs sm:text-[13px] space-y-2">
             <span className="text-slate-100 font-bold block">
               الربط البصري العازل (Dielectric Fiber-Optic Links):
             </span>

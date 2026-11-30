@@ -57,7 +57,7 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
   return (
     <div className="space-y-6">
       {/* Overview & Engineering Philosophy Banner */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-6 relative overflow-hidden">
+      <div className="float-3d-panel bg-gradient-to-b from-[#121D34] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 relative overflow-hidden">
         <div className="w-full flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
           <div className="space-y-2 flex-1 w-full">
             <div className="flex items-center gap-2 text-xs font-mono text-emerald-400">
@@ -77,13 +77,13 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
 
           <div className="flex items-center gap-3 shrink-0">
             <motion.button
-              whileHover={{ scale: 1.04 }}
-              whileTap={{ scale: 0.96 }}
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
               onClick={() => setIsDampingActive(!isDampingActive)}
-              className={`px-3.5 py-2 text-xs font-semibold rounded-lg border transition-colors whitespace-nowrap cursor-pointer ${
+              className={`float-3d-btn px-4 py-2.5 text-xs font-bold rounded-xl border whitespace-nowrap cursor-pointer ${
                 isDampingActive
-                  ? "bg-emerald-950/60 border-emerald-500/50 text-emerald-300"
-                  : "bg-red-950/60 border-red-500/50 text-red-300"
+                  ? "float-3d-btn-emerald bg-gradient-to-b from-emerald-900/90 to-emerald-950 border-emerald-500/60 text-emerald-200"
+                  : "bg-gradient-to-b from-red-900/90 to-red-950 border-red-500/60 text-red-200"
               }`}
             >
               {isDampingActive ? "المخمدات الهيدروليكية: مفعّلة" : "المخمدات: معطلة (للمقارنة)"}
@@ -95,7 +95,7 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
       {/* Main Grid: Interactive Shock Test Visualizer & Engineering Pillars */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left: Dynamic Recoil & Shock Absorption Simulator (7 Cols) */}
-        <div className="lg:col-span-7 bg-slate-950 border border-slate-800 rounded-xl p-5 flex flex-col justify-between">
+        <div className="float-3d-panel lg:col-span-7 bg-gradient-to-b from-[#0E172A] to-[#070C18] border border-slate-700/80 rounded-2xl p-5 flex flex-col justify-between">
           <div className="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
             <div className="flex items-center gap-2">
               <Gauge className="w-4 h-4 text-emerald-400" />
@@ -178,8 +178,8 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
 
           {/* Test Controls & Quantitative Live Metrics */}
           <div className="mt-4 pt-3 border-t border-slate-800 space-y-3">
-            <div className="grid grid-cols-3 gap-2.5 text-center">
-              <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800">
+            <div className="grid grid-cols-3 gap-3 text-center">
+              <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
                 <span className="text-slate-300 text-xs block">قوة الارتداد القصوى:</span>
                 <span className={`text-base font-bold font-mono ${isDampingActive ? "text-emerald-400" : "text-red-400"}`}>
                   {isDampingActive ? "38.4 kN" : "320.0 kN"}
@@ -187,7 +187,7 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
                 <span className="text-[11px] text-slate-400 block">{isDampingActive ? "تخفيض 88%" : "خطر إجهاد الفولاذ"}</span>
               </div>
 
-              <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800">
+              <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
                 <span className="text-slate-300 text-xs block">أقصى إزاحة للهيكل:</span>
                 <span className={`text-base font-bold font-mono ${swayDisplacement > 50 ? "text-red-400" : "text-emerald-400"}`}>
                   {swayDisplacement} ملم
@@ -195,7 +195,7 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
                 <span className="text-[11px] text-slate-400 block">{swayDisplacement <= 15 ? "ضمن الحدود الآمنة" : "تجاوز حد الخطر"}</span>
               </div>
 
-              <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800">
+              <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
                 <span className="text-slate-300 text-xs block">زمن تلاشي التذبذب:</span>
                 <span className={`text-base font-bold font-mono ${isDampingActive ? "text-emerald-400" : "text-red-400"}`}>
                   {isDampingActive ? "0.35 ثانية" : "5.80 ثوانٍ"}
@@ -211,11 +211,11 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
               </div>
 
               <motion.button
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.97 }}
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
                 onClick={triggerRecoilTest}
                 disabled={isSimulatingRecoil}
-                className="px-4 py-2 bg-amber-500 hover:bg-amber-400 disabled:bg-slate-700 text-slate-950 font-bold text-xs rounded-lg transition-colors shadow-sm cursor-pointer"
+                className="float-3d-btn float-3d-btn-amber px-4 py-2.5 bg-gradient-to-b from-amber-400 to-amber-600 hover:from-amber-300 hover:to-amber-500 disabled:bg-slate-700 text-slate-950 font-bold text-xs rounded-xl border border-amber-300/60 cursor-pointer"
               >
                 {isSimulatingRecoil ? "جارٍ اختبار قوى الصدمة..." : "إجراء اختبار صدمة الارتداد"}
               </motion.button>
@@ -225,7 +225,7 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
 
         {/* Right: Structural Engineering Pillars & Foundations (5 Cols) */}
         <div className="lg:col-span-5 space-y-4">
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 space-y-4">
             <h3 className="font-bold font-display text-white text-base border-b border-slate-800 pb-3 flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-emerald-400" />
               <span>الركائز الهندسية الأربع لتثبيت المنظومة على أبراج الطاقة</span>
@@ -279,7 +279,7 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
           </div>
 
           {/* Geological & Soil Anchorage Box */}
-          <div className="bg-[#0B1221] border border-slate-800 rounded-xl p-4 text-xs sm:text-sm space-y-2">
+          <div className="float-3d-card bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-4 text-xs sm:text-sm space-y-2">
             <span className="text-white font-semibold block">
               تثبيت الأساسات في التربة السعودية (Micro-Piling Foundation):
             </span>

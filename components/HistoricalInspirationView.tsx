@@ -222,7 +222,7 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
   return (
     <div className="space-y-8">
       {/* Hero Banner: Historical Doctrine to Modern Saudi Engineering */}
-      <div className="relative bg-gradient-to-br from-slate-950 via-slate-900 to-amber-950/40 border border-amber-500/30 rounded-2xl p-0 overflow-hidden shadow-2xl ring-1 ring-slate-800">
+      <div className="float-3d-panel relative bg-gradient-to-br from-[#121D34] via-[#0B1325] to-amber-950/40 border border-amber-500/35 rounded-2xl p-0 overflow-hidden ring-1 ring-slate-800">
         <div className="absolute top-0 right-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
         <div className="relative z-10 w-full h-full bg-slate-950/55 backdrop-blur-md p-6 sm:p-8 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-amber-400 border-b border-slate-800/80 pb-3">
@@ -230,7 +230,7 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
               <History className="w-4 h-4 animate-spin [animation-duration:20s] shrink-0" />
               <span>دراسة توثيقية تاريخية ومعاصرة · من حصون برلين 1940 وأبراج روسيا 2024 إلى الابتكار السعودي 2026</span>
             </div>
-            <span className="px-2.5 py-0.5 rounded-full bg-amber-950/80 border border-amber-500/40 text-amber-300 text-[11px]">
+            <span className="float-3d-tile px-3 py-1 rounded-full bg-amber-950/85 border border-amber-500/45 text-amber-200 text-[11px]">
               توثيق هندسي ومعماري مقارن
             </span>
           </div>
@@ -244,7 +244,7 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
             </p>
           </div>
 
-          <p className="w-full text-slate-200 text-xs sm:text-sm leading-relaxed bg-[#0B1221]/80 border border-slate-800/90 rounded-xl p-4">
+          <p className="float-3d-tile w-full text-slate-200 text-xs sm:text-sm leading-relaxed bg-gradient-to-b from-[#131F38]/90 to-[#0A1120]/95 border border-slate-700/80 rounded-xl p-4">
             في عام 1940، شيّدت ألمانيا <strong className="text-white">أبراج الفلاك الخرسانية الشاهقة</strong> في برلين وفيينا وهامبورغ لتجاوز حجب التضاريس.
             وفي عامي 2023 و2024، كررت روسيا المفهوم العملياتي ذاته عبر <strong className="text-amber-300">بناء أبراج صلب شبكية لرفع منظومات «بانتسير-S1» فوق مصافي النفط وخزانات الوقود</strong>{" "}
             لحمايتها من هجمات المسيّرات الانتحارية منخفضة التحليق.
@@ -256,14 +256,14 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
             <div className="flex flex-wrap items-center gap-3">
               <button
                 onClick={() => onNavigateTab ? onNavigateTab("blueprint") : null}
-                className="px-4 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm rounded-xl transition-colors flex items-center gap-2 shadow-sm cursor-pointer"
+                className="float-3d-btn float-3d-btn-emerald px-4 py-2.5 bg-gradient-to-b from-emerald-400 to-teal-600 hover:from-emerald-300 hover:to-teal-500 text-slate-950 font-bold text-xs sm:text-sm rounded-xl border border-emerald-300/60 flex items-center gap-2 cursor-pointer"
               >
                 <span>استعراض المخطط الهيكلي للمنظومة السعودية</span>
                 <ArrowRight className="w-4 h-4 rotate-180" />
               </button>
               <button
                 onClick={() => onNavigateTab ? onNavigateTab("tactical_map") : null}
-                className="px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs sm:text-sm font-semibold rounded-xl border border-slate-700 transition-colors cursor-pointer"
+                className="float-3d-btn px-4 py-2.5 bg-gradient-to-b from-[#17233D] to-[#0B1222] hover:from-[#1E2E50] hover:to-[#101B32] text-slate-100 text-xs sm:text-sm font-semibold rounded-xl border border-slate-700/90 hover:border-sky-500/50 cursor-pointer"
               >
                 الخريطة الافتراضية ثلاثية الأبعاد
               </button>
@@ -281,8 +281,8 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
       {/* 3 Doctrine Comparison Pillars */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {/* Pillar 1: Germany 1940 */}
-        <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-3">
-          <div className="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
+        <div className="float-3d-card bg-gradient-to-b from-[#121D34] to-[#0A1120] border border-slate-700/80 hover:border-amber-500/50 rounded-2xl p-5 space-y-3">
+          <div className="float-3d-tile w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/40 flex items-center justify-center text-amber-400">
             <Castle className="w-5 h-5" />
           </div>
           <span className="text-[11px] font-mono text-amber-300 block font-bold">1940 - 1945 · الحرب العالمية الثانية</span>
@@ -298,8 +298,8 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
         </div>
 
         {/* Pillar 2: Russia 2023-2024 */}
-        <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-3">
-          <div className="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400">
+        <div className="float-3d-card bg-gradient-to-b from-[#121D34] to-[#0A1120] border border-slate-700/80 hover:border-sky-500/50 rounded-2xl p-5 space-y-3">
+          <div className="float-3d-tile w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/40 flex items-center justify-center text-sky-400">
             <Factory className="w-5 h-5" />
           </div>
           <span className="text-[11px] font-mono text-sky-300 block font-bold">2023 - 2024 · الحرب الروسية الأوكرانية</span>
@@ -315,8 +315,8 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
         </div>
 
         {/* Pillar 3: Saudi Arabia 2026 */}
-        <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-3">
-          <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+        <div className="float-3d-card bg-gradient-to-b from-[#121D34] to-[#0A1120] border border-slate-700/80 hover:border-emerald-500/50 rounded-2xl p-5 space-y-3">
+          <div className="float-3d-tile w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-400">
             <Zap className="w-5 h-5" />
           </div>
           <span className="text-[11px] font-mono text-emerald-300 block font-bold">2026 · مبادرة بحثية ومفهوم هندسي مقترح</span>
@@ -333,7 +333,7 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
       </div>
 
       {/* Gallery Section with Category Tabs */}
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
+      <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 sm:p-8 space-y-6">
         <div className="flex flex-col md:flex-row md:items-center justify-between border-b border-slate-800 pb-4 gap-4">
           <div>
             <div className="flex items-center gap-2 text-xs font-mono text-amber-400 mb-1">
@@ -346,35 +346,43 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
           </div>
 
           {/* Filter Tabs */}
-          <div className="flex flex-wrap items-center gap-1.5 p-1 bg-slate-950 rounded-xl border border-slate-800 text-xs font-semibold">
+          <div className="float-3d-tile flex flex-wrap items-center gap-2 p-1.5 bg-[#080E1C] rounded-xl border border-slate-700/80 text-xs font-semibold">
             <button
               onClick={() => setSelectedCategory("all")}
-              className={`px-3 py-1.5 rounded-lg transition-colors ${
-                selectedCategory === "all" ? "bg-amber-600 text-white font-bold" : "text-slate-400 hover:text-white"
+              className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                selectedCategory === "all"
+                  ? "bg-gradient-to-b from-amber-500 to-amber-700 border-amber-400/60 text-white font-bold"
+                  : "bg-gradient-to-b from-[#142038] to-[#0B1222] border-slate-800 text-slate-300 hover:text-white"
               }`}
             >
               الكل ({historicalAndModernBastions.length})
             </button>
             <button
               onClick={() => setSelectedCategory("german_ww2")}
-              className={`px-3 py-1.5 rounded-lg transition-colors ${
-                selectedCategory === "german_ww2" ? "bg-amber-600 text-white font-bold" : "text-slate-400 hover:text-white"
+              className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                selectedCategory === "german_ww2"
+                  ? "bg-gradient-to-b from-amber-500 to-amber-700 border-amber-400/60 text-white font-bold"
+                  : "bg-gradient-to-b from-[#142038] to-[#0B1222] border-slate-800 text-slate-300 hover:text-white"
               }`}
             >
               حصون الخرسانة الألمانية (WW2)
             </button>
             <button
               onClick={() => setSelectedCategory("russian_modern")}
-              className={`px-3 py-1.5 rounded-lg transition-colors ${
-                selectedCategory === "russian_modern" ? "bg-sky-600 text-white font-bold" : "text-slate-400 hover:text-white"
+              className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                selectedCategory === "russian_modern"
+                  ? "bg-gradient-to-b from-sky-500 to-sky-700 border-sky-400/60 text-white font-bold"
+                  : "bg-gradient-to-b from-[#142038] to-[#0B1222] border-slate-800 text-slate-300 hover:text-white"
               }`}
             >
               الأبراج الروسية لمصافي النفط (2024)
             </button>
             <button
               onClick={() => setSelectedCategory("saudi_innovation")}
-              className={`px-3 py-1.5 rounded-lg transition-colors ${
-                selectedCategory === "saudi_innovation" ? "bg-emerald-600 text-white font-bold" : "text-slate-400 hover:text-white"
+              className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                selectedCategory === "saudi_innovation"
+                  ? "bg-gradient-to-b from-emerald-500 to-teal-700 border-emerald-400/60 text-white font-bold"
+                  : "bg-gradient-to-b from-[#142038] to-[#0B1222] border-slate-800 text-slate-300 hover:text-white"
               }`}
             >
               المقارنة والابتكار السعودي
@@ -395,7 +403,7 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
                   setSelectedImage(item);
                   setModalOpen(true);
                 }}
-                className="bg-slate-950 rounded-xl border border-slate-800 overflow-hidden hover:border-amber-500/60 transition-all cursor-pointer group flex flex-col shadow-lg hover:shadow-amber-950/20"
+                className="float-3d-card bg-gradient-to-b from-[#0F192E] to-[#070C18] rounded-2xl border border-slate-700/85 overflow-hidden hover:border-amber-400/65 cursor-pointer group flex flex-col"
               >
                 {/* Image Container */}
                 <div className="relative w-full h-52 bg-slate-900 overflow-hidden">

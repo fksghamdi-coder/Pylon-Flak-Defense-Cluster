@@ -75,7 +75,7 @@ export default function LoadCalculatorView({
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div className="float-3d-panel bg-gradient-to-b from-[#121D34] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <h2 className="text-xl sm:text-2xl font-bold font-display text-white flex items-center gap-2">
             <Calculator className="w-5 h-5 text-emerald-400" />
@@ -88,15 +88,15 @@ export default function LoadCalculatorView({
       </div>
 
       {/* Preset Region Buttons */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
         <motion.button
-          whileHover={{ scale: 1.03 }}
-          whileTap={{ scale: 0.97 }}
+          whileHover={{ scale: 1.02 }}
+          whileTap={{ scale: 0.98 }}
           onClick={() => applyPreset("eastern")}
-          className={`p-3 rounded-xl border text-right transition-all cursor-pointer ${
+          className={`float-3d-btn p-3.5 rounded-xl border text-right cursor-pointer ${
             selectedPreset === "eastern"
-              ? "bg-emerald-950/60 border-emerald-500/60 text-white shadow-md ring-1 ring-emerald-500/40"
-              : "bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700"
+              ? "float-3d-btn-emerald bg-gradient-to-b from-emerald-900/80 to-emerald-950 border-emerald-400/70 text-white"
+              : "bg-gradient-to-b from-[#15223C] to-[#0B1222] border-slate-700/80 text-slate-200 hover:border-emerald-500/50"
           }`}
         >
           <div className="flex items-center justify-between mb-1">
@@ -107,13 +107,13 @@ export default function LoadCalculatorView({
         </motion.button>
 
         <motion.button
-          whileHover={{ scale: 1.03 }}
-          whileTap={{ scale: 0.97 }}
+          whileHover={{ scale: 1.02 }}
+          whileTap={{ scale: 0.98 }}
           onClick={() => applyPreset("western")}
-          className={`p-3 rounded-xl border text-right transition-all cursor-pointer ${
+          className={`float-3d-btn p-3.5 rounded-xl border text-right cursor-pointer ${
             selectedPreset === "western"
-              ? "bg-sky-950/60 border-sky-500/60 text-white shadow-md ring-1 ring-sky-500/40"
-              : "bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700"
+              ? "float-3d-btn-sky bg-gradient-to-b from-sky-900/80 to-sky-950 border-sky-400/70 text-white"
+              : "bg-gradient-to-b from-[#15223C] to-[#0B1222] border-slate-700/80 text-slate-200 hover:border-sky-500/50"
           }`}
         >
           <div className="flex items-center justify-between mb-1">
@@ -124,13 +124,13 @@ export default function LoadCalculatorView({
         </motion.button>
 
         <motion.button
-          whileHover={{ scale: 1.03 }}
-          whileTap={{ scale: 0.97 }}
+          whileHover={{ scale: 1.02 }}
+          whileTap={{ scale: 0.98 }}
           onClick={() => applyPreset("southern")}
-          className={`p-3 rounded-xl border text-right transition-all cursor-pointer ${
+          className={`float-3d-btn p-3.5 rounded-xl border text-right cursor-pointer ${
             selectedPreset === "southern"
-              ? "bg-purple-950/60 border-purple-500/60 text-white shadow-md ring-1 ring-purple-500/40"
-              : "bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700"
+              ? "bg-gradient-to-b from-purple-900/80 to-purple-950 border-purple-400/70 text-white"
+              : "bg-gradient-to-b from-[#15223C] to-[#0B1222] border-slate-700/80 text-slate-200 hover:border-purple-500/50"
           }`}
         >
           <div className="flex items-center justify-between mb-1">
@@ -141,13 +141,13 @@ export default function LoadCalculatorView({
         </motion.button>
 
         <motion.button
-          whileHover={{ scale: 1.03 }}
-          whileTap={{ scale: 0.97 }}
+          whileHover={{ scale: 1.02 }}
+          whileTap={{ scale: 0.98 }}
           onClick={() => applyPreset("neom")}
-          className={`p-3 rounded-xl border text-right transition-all cursor-pointer ${
+          className={`float-3d-btn p-3.5 rounded-xl border text-right cursor-pointer ${
             selectedPreset === "neom"
-              ? "bg-amber-950/60 border-amber-500/60 text-white shadow-md ring-1 ring-amber-500/40"
-              : "bg-slate-900 border-slate-800 text-slate-300 hover:border-slate-700"
+              ? "float-3d-btn-amber bg-gradient-to-b from-amber-900/80 to-amber-950 border-amber-400/70 text-white"
+              : "bg-gradient-to-b from-[#15223C] to-[#0B1222] border-slate-700/80 text-slate-200 hover:border-amber-500/50"
           }`}
         >
           <div className="flex items-center justify-between mb-1">
@@ -161,7 +161,7 @@ export default function LoadCalculatorView({
       {/* Main Parameters & Results Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left: Interactive Input Sliders (6 Cols) */}
-        <div className="lg:col-span-6 bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-5">
+        <div className="float-3d-panel lg:col-span-6 bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 space-y-5">
           <h3 className="font-bold font-display text-white text-base border-b border-slate-800 pb-3 flex items-center gap-2">
             <Sliders className="w-4 h-4 text-emerald-400" />
             <span>متغيرات الموقع والتصميم الإنشائي</span>
@@ -212,14 +212,14 @@ export default function LoadCalculatorView({
           {/* Soil Type */}
           <div className="space-y-1.5">
             <label className="text-xs text-slate-300 block">طبيعة التربة والأساسات الجيولوجية</label>
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-3 gap-2.5">
               <button
                 type="button"
                 onClick={() => setSoilType("rock")}
-                className={`py-2 px-2 text-xs font-semibold rounded-lg border transition-colors ${
+                className={`float-3d-nav py-2.5 px-2 text-xs font-semibold rounded-xl border cursor-pointer ${
                   soilType === "rock"
-                    ? "bg-emerald-950/80 border-emerald-500 text-emerald-300"
-                    : "bg-slate-950 border-slate-800 text-slate-400"
+                    ? "bg-gradient-to-b from-emerald-900/85 to-emerald-950 border-emerald-400/70 text-emerald-200"
+                    : "bg-gradient-to-b from-[#142038] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white"
                 }`}
               >
                 صخور جبلية صلبة
@@ -227,10 +227,10 @@ export default function LoadCalculatorView({
               <button
                 type="button"
                 onClick={() => setSoilType("sand")}
-                className={`py-2 px-2 text-xs font-semibold rounded-lg border transition-colors ${
+                className={`float-3d-nav py-2.5 px-2 text-xs font-semibold rounded-xl border cursor-pointer ${
                   soilType === "sand"
-                    ? "bg-emerald-950/80 border-emerald-500 text-emerald-300"
-                    : "bg-slate-950 border-slate-800 text-slate-400"
+                    ? "bg-gradient-to-b from-emerald-900/85 to-emerald-950 border-emerald-400/70 text-emerald-200"
+                    : "bg-gradient-to-b from-[#142038] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white"
                 }`}
               >
                 كثبان رملية صحراوية
@@ -238,10 +238,10 @@ export default function LoadCalculatorView({
               <button
                 type="button"
                 onClick={() => setSoilType("coastal")}
-                className={`py-2 px-2 text-xs font-semibold rounded-lg border transition-colors ${
+                className={`float-3d-nav py-2.5 px-2 text-xs font-semibold rounded-xl border cursor-pointer ${
                   soilType === "coastal"
-                    ? "bg-emerald-950/80 border-emerald-500 text-emerald-300"
-                    : "bg-slate-950 border-slate-800 text-slate-400"
+                    ? "bg-gradient-to-b from-emerald-900/85 to-emerald-950 border-emerald-400/70 text-emerald-200"
+                    : "bg-gradient-to-b from-[#142038] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white"
                 }`}
               >
                 سبخة ساحلية رطبة
@@ -252,16 +252,16 @@ export default function LoadCalculatorView({
           {/* Grid Voltage */}
           <div className="space-y-1.5">
             <label className="text-xs text-slate-300 block">جهد خط النقل الكهربائي المار بالبرج</label>
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-3 gap-2.5">
               {[220, 380, 500].map((v) => (
                 <button
                   key={v}
                   type="button"
                   onClick={() => setGridVoltage(v)}
-                  className={`py-2 px-2 text-xs font-semibold rounded-lg border transition-colors ${
+                  className={`float-3d-nav py-2.5 px-2 text-xs font-semibold rounded-xl border cursor-pointer ${
                     gridVoltage === v
-                      ? "bg-sky-950/80 border-sky-500 text-sky-300"
-                      : "bg-slate-950 border-slate-800 text-slate-400"
+                      ? "bg-gradient-to-b from-sky-900/85 to-sky-950 border-sky-400/70 text-sky-200"
+                      : "bg-gradient-to-b from-[#142038] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white"
                   }`}
                 >
                   {v} كيلو فولت
@@ -273,7 +273,7 @@ export default function LoadCalculatorView({
 
         {/* Right: Real-time Mathematical Output Cards (6 Cols) */}
         <div className="lg:col-span-6 space-y-4">
-          <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-4">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 space-y-4">
             <h3 className="font-bold font-display text-white text-base border-b border-slate-800 pb-3 flex flex-wrap items-center justify-between gap-2">
               <span className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400" />
@@ -285,31 +285,31 @@ export default function LoadCalculatorView({
             </h3>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1">
                 <span className="text-slate-300 block">الوزن الساكن الإجمالي:</span>
                 <span className="text-xl font-bold font-mono text-emerald-400">{totalWeightTons} طناً</span>
                 <span className="text-[11px] text-slate-400 block">شاملاً المنصة والأسلحة والرادار</span>
               </div>
 
-              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1">
                 <span className="text-slate-300 block">عزم انحناء الرياح (Bending Moment):</span>
                 <span className="text-xl font-bold font-mono text-amber-400">{bendingMomentKnM} kN.m</span>
                 <span className="text-[11px] text-slate-400 block">يُشتَّت عبر العمود الفولاذي الداخلي</span>
               </div>
 
-              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1">
                 <span className="text-slate-300 block">قوة ارتداد المدافع المخمّدة:</span>
                 <span className="text-xl font-bold font-mono text-emerald-400">{recoilForceKn} kN</span>
                 <span className="text-[11px] text-slate-400 block">تخفيض 88% عبر الأسطوانات الهيدروليكية</span>
               </div>
 
-              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1">
                 <span className="text-slate-300 block">عمق أوتاد الأساسات المطلوبة:</span>
                 <span className="text-xl font-bold font-mono text-sky-400">{foundationDepthM} متراً</span>
                 <span className="text-[11px] text-slate-400 block">حقن خرسانة مسلحة وأنابيب فولاذية</span>
               </div>
 
-              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1">
                 <span className="text-slate-300 block">معامل الأمان الإنشائي (Safety Factor):</span>
                 <span className={`text-xl font-bold font-mono ${safetyFactor >= 2.0 ? "text-emerald-400" : "text-amber-400"}`}>
                   {safetyFactor}
@@ -317,7 +317,7 @@ export default function LoadCalculatorView({
                 <span className="text-[11px] text-slate-400 block">المعيار الهندسي الأدنى المقترح: 2.00</span>
               </div>
 
-              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1">
                 <span className="text-slate-300 block">مساحة المظلة النارية المحمية:</span>
                 <span className="text-xl font-bold font-mono text-purple-400">{coverageAreaSqKm} كم²</span>
                 <span className="text-[11px] text-slate-400 block">نصف قطر الرصد: {coverageRadiusKm} كم</span>
@@ -325,7 +325,7 @@ export default function LoadCalculatorView({
             </div>
           </div>
 
-          <div className="bg-amber-950/25 border border-amber-500/35 rounded-xl p-4 text-xs space-y-2">
+          <div className="float-3d-card bg-gradient-to-b from-amber-950/45 to-[#16110A]/90 border border-amber-500/40 rounded-2xl p-4 text-xs space-y-2">
             <span className="text-amber-300 font-semibold block">
               تأطير الفرضيات الهندسية (تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك):
             </span>

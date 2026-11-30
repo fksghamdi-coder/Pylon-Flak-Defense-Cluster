@@ -39,15 +39,15 @@ export default function SecurityAuthGate({ onAuthenticate, soundEnabled }: Secur
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/40 to-slate-950/65" />
       </div>
 
-      {/* بطاقة الغلاف الزجاجية */}
-      <div className="relative z-10 max-w-lg w-full bg-gradient-to-b from-slate-900/60 via-slate-900/75 to-slate-950/85 backdrop-blur-xl border border-emerald-400/40 rounded-2xl shadow-[0_0_50px_rgba(16,185,129,0.22)] overflow-hidden">
-        <div className="h-1.5 bg-gradient-to-r from-emerald-400 via-teal-300 to-sky-400" />
+      {/* بطاقة الغلاف الزجاجية ثلاثية الأبعاد العائمة */}
+      <div className="float-3d-panel relative z-10 max-w-lg w-full bg-gradient-to-b from-[#13203A]/80 via-[#0C1528]/88 to-[#070D1A]/94 backdrop-blur-xl border border-emerald-400/45 rounded-2xl overflow-hidden">
+        <div className="h-2 bg-gradient-to-r from-emerald-400 via-teal-300 to-sky-400 shadow-[0_2px_14px_rgba(52,211,153,0.45)]" />
 
         <div className="p-6 sm:p-8 text-center space-y-5">
           <div className="relative w-16 h-16 mx-auto flex items-center justify-center">
             <div className="absolute inset-0 rounded-2xl bg-emerald-500/30 blur-md" />
-            <div className="relative w-full h-full rounded-2xl bg-slate-950/60 border border-emerald-400/70 flex items-center justify-center text-emerald-300">
-              <ShieldCheck className="w-9 h-9" />
+            <div className="float-3d-tile relative w-full h-full rounded-2xl bg-gradient-to-b from-[#162845] to-[#091224] border border-emerald-400/75 flex items-center justify-center text-emerald-300">
+              <ShieldCheck className="w-9 h-9 drop-shadow-[0_2px_8px_rgba(52,211,153,0.45)]" />
             </div>
           </div>
 
@@ -65,7 +65,7 @@ export default function SecurityAuthGate({ onAuthenticate, soundEnabled }: Secur
             </p>
           </div>
 
-          <div className="p-3.5 rounded-xl bg-slate-950/75 border border-slate-700/80 text-right text-xs text-slate-300 leading-relaxed flex items-start gap-2.5">
+          <div className="float-3d-tile p-4 rounded-xl bg-gradient-to-b from-[#131E36]/95 to-[#091020]/95 border border-slate-600/80 text-right text-xs text-slate-200 leading-relaxed flex items-start gap-2.5">
             <Info className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
             <span>
               <strong>تنويه:</strong> هذه المنصة نموذج رقمي توضيحي مُقدَّم للاستئناس أمام المختصين؛ جميع الأرقام والمواصفات والمحاكاة الواردة فيه افتراضات أولية لا تُعدّ دراسة عسكرية أو هندسية معتمدة.
@@ -75,7 +75,7 @@ export default function SecurityAuthGate({ onAuthenticate, soundEnabled }: Secur
           <button
             type="button"
             onClick={handleEnter}
-            className="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-bold text-sm sm:text-base shadow-lg shadow-emerald-950/50 transition-all flex items-center justify-center gap-2 cursor-pointer"
+            className="float-3d-btn float-3d-btn-emerald w-full py-3.5 px-5 rounded-xl bg-gradient-to-b from-emerald-400 via-emerald-500 to-teal-600 hover:from-emerald-300 hover:via-emerald-400 hover:to-teal-500 text-slate-950 font-bold text-sm sm:text-base border border-emerald-300/60 flex items-center justify-center gap-2 cursor-pointer"
           >
             <span>الدخول لاستعراض المبادرة</span>
             <ArrowLeft className="w-4 h-4" />

@@ -545,13 +545,13 @@ export default function UnifiedBlueprintAndSpecsView({
   return (
     <div className="space-y-6">
       {/* Top Banner & Main Integrated Navigator */}
-      <div className="bg-[#0B1221] border border-slate-800/90 rounded-2xl p-6 relative overflow-hidden shadow-2xl">
+      <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 relative overflow-hidden">
         <div className="absolute top-0 left-0 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl pointer-events-none" />
 
         <div className="w-full flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5 relative z-10">
           <div className="space-y-2 flex-1 min-w-0 w-full">
             <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-emerald-400">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-emerald-950/90 border border-emerald-700/50 text-emerald-300 font-bold">
+              <span className="float-3d-tile inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-gradient-to-b from-emerald-950/90 to-[#06241B] border border-emerald-600/60 text-emerald-300 font-bold">
                 <Shield className="w-3.5 h-3.5" />
                 <span>التبويب المدمج الشامل</span>
               </span>
@@ -569,7 +569,7 @@ export default function UnifiedBlueprintAndSpecsView({
 
           <button
             onClick={() => setShowPrintModal(true)}
-            className="px-4 py-2.5 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 font-extrabold text-xs rounded-xl transition-all shadow-lg flex items-center gap-2 shrink-0 active:scale-95 cursor-pointer"
+            className="float-3d-btn float-3d-btn-emerald px-4 py-2.5 bg-gradient-to-b from-emerald-400 to-teal-600 hover:from-emerald-300 hover:to-teal-500 text-slate-950 font-extrabold text-xs rounded-xl flex items-center gap-2 shrink-0 cursor-pointer"
           >
             <Printer className="w-4 h-4" />
             <span>طباعة وتصدير المخطط الهندسي (.pdf)</span>
@@ -577,13 +577,13 @@ export default function UnifiedBlueprintAndSpecsView({
         </div>
 
         {/* Primary Segment Navigation Bar (5 Modules) */}
-        <div className="mt-6 pt-4 border-t border-slate-800/80 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs font-semibold">
+        <div className="mt-6 pt-4 border-t border-slate-800/80 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs font-semibold">
           <button
             onClick={() => setActiveSegment("structural_architecture")}
-            className={`p-3 rounded-xl border transition-all text-right flex items-center justify-between cursor-pointer ${
+            className={`float-3d-nav p-3 rounded-xl border text-right flex items-center justify-between cursor-pointer ${
               activeSegment === "structural_architecture"
-                ? "bg-emerald-950/80 border-emerald-500 text-emerald-300 shadow-md ring-1 ring-emerald-500/50"
-                : "bg-slate-950/80 border-slate-800 text-slate-400 hover:text-white hover:border-slate-700"
+                ? "float-3d-nav-active bg-gradient-to-b from-emerald-950/90 to-[#071D17] border-emerald-400/80 text-emerald-200"
+                : "bg-gradient-to-b from-[#131F37] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white hover:border-slate-500"
             }`}
           >
             <div className="flex items-center gap-2">
@@ -598,10 +598,10 @@ export default function UnifiedBlueprintAndSpecsView({
 
           <button
             onClick={() => setActiveSegment("cad_blueprint")}
-            className={`p-3 rounded-xl border transition-all text-right flex items-center justify-between cursor-pointer ${
+            className={`float-3d-nav p-3 rounded-xl border text-right flex items-center justify-between cursor-pointer ${
               activeSegment === "cad_blueprint"
-                ? "bg-emerald-950/80 border-emerald-500 text-emerald-300 shadow-md ring-1 ring-emerald-500/50"
-                : "bg-slate-950/80 border-slate-800 text-slate-400 hover:text-white hover:border-slate-700"
+                ? "float-3d-nav-active bg-gradient-to-b from-emerald-950/90 to-[#071D17] border-emerald-400/80 text-emerald-200"
+                : "bg-gradient-to-b from-[#131F37] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white hover:border-slate-500"
             }`}
           >
             <div className="flex items-center gap-2">
@@ -616,10 +616,10 @@ export default function UnifiedBlueprintAndSpecsView({
 
           <button
             onClick={() => setActiveSegment("mechanical_kinematics")}
-            className={`p-3 rounded-xl border transition-all text-right flex items-center justify-between cursor-pointer ${
+            className={`float-3d-nav p-3 rounded-xl border text-right flex items-center justify-between cursor-pointer ${
               activeSegment === "mechanical_kinematics"
-                ? "bg-emerald-950/80 border-emerald-500 text-emerald-300 shadow-md ring-1 ring-emerald-500/50"
-                : "bg-slate-950/80 border-slate-800 text-slate-400 hover:text-white hover:border-slate-700"
+                ? "float-3d-nav-active bg-gradient-to-b from-emerald-950/90 to-[#071D17] border-emerald-400/80 text-emerald-200"
+                : "bg-gradient-to-b from-[#131F37] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white hover:border-slate-500"
             }`}
           >
             <div className="flex items-center gap-2">
@@ -634,10 +634,10 @@ export default function UnifiedBlueprintAndSpecsView({
 
           <button
             onClick={() => setActiveSegment("saudi_arsenal")}
-            className={`p-3 rounded-xl border transition-all text-right flex items-center justify-between cursor-pointer ${
+            className={`float-3d-nav p-3 rounded-xl border text-right flex items-center justify-between cursor-pointer ${
               activeSegment === "saudi_arsenal"
-                ? "bg-emerald-950/80 border-emerald-500 text-emerald-300 shadow-md ring-1 ring-emerald-500/50"
-                : "bg-slate-950/80 border-slate-800 text-slate-400 hover:text-white hover:border-slate-700"
+                ? "float-3d-nav-active bg-gradient-to-b from-emerald-950/90 to-[#071D17] border-emerald-400/80 text-emerald-200"
+                : "bg-gradient-to-b from-[#131F37] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white hover:border-slate-500"
             }`}
           >
             <div className="flex items-center gap-2">
@@ -652,10 +652,10 @@ export default function UnifiedBlueprintAndSpecsView({
 
           <button
             onClick={() => setActiveSegment("construction_specs")}
-            className={`p-3 rounded-xl border transition-all text-right flex items-center justify-between cursor-pointer ${
+            className={`float-3d-nav p-3 rounded-xl border text-right flex items-center justify-between cursor-pointer ${
               activeSegment === "construction_specs"
-                ? "bg-emerald-950/80 border-emerald-500 text-emerald-300 shadow-md ring-1 ring-emerald-500/50"
-                : "bg-slate-950/80 border-slate-800 text-slate-400 hover:text-white hover:border-slate-700"
+                ? "float-3d-nav-active bg-gradient-to-b from-emerald-950/90 to-[#071D17] border-emerald-400/80 text-emerald-200"
+                : "bg-gradient-to-b from-[#131F37] to-[#0A1120] border-slate-700/80 text-slate-300 hover:text-white hover:border-slate-500"
             }`}
           >
             <div className="flex items-center gap-2">
@@ -673,13 +673,13 @@ export default function UnifiedBlueprintAndSpecsView({
       {/* SEGMENT 0: STRUCTURAL ARCHITECTURE OF THE FORTRESS PYLONS */}
       {activeSegment === "structural_architecture" && (
         <div className="space-y-6">
-          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6">
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6">
               <div>
                 <span className="text-xs font-mono text-emerald-400 font-bold block mb-1">المخطط الهيكلي لمنظومة أبراج الحصن للدفاع الجوي</span>
                 <h2 className="text-xl font-bold text-white">العناصر الإنشائية والميكانيكية والمحمية للأبراج</h2>
               </div>
-              <div className="flex items-center gap-2 bg-slate-950 px-3 py-1.5 rounded-xl border border-slate-800 text-xs text-slate-300">
+              <div className="float-3d-tile flex items-center gap-2 bg-gradient-to-b from-[#15223C] to-[#0C1426] px-3 py-1.5 rounded-xl border border-slate-700/80 text-xs text-slate-200">
                 <Shield className="w-4 h-4 text-emerald-400" />
                 <span>معامل الأمان الإنشائي: <strong className="text-emerald-400 font-mono">98.4%</strong></span>
               </div>
@@ -693,15 +693,15 @@ export default function UnifiedBlueprintAndSpecsView({
                   <div
                     key={part.id}
                     onClick={() => setSelectedStructuralPartId(part.id)}
-                    className={`p-4 rounded-xl border transition-all cursor-pointer text-right flex flex-col justify-between ${
+                    className={`float-3d-card p-4 rounded-xl border cursor-pointer text-right flex flex-col justify-between ${
                       isSelected
-                        ? "bg-emerald-950/40 border-emerald-500 shadow-[0_0_15px_rgba(16,185,129,0.2)] ring-1 ring-emerald-500/50"
-                        : "bg-slate-950/60 border-slate-800 hover:border-slate-700 hover:bg-slate-950"
+                        ? "bg-gradient-to-b from-emerald-950/70 to-[#071813] border-emerald-400/80 ring-1 ring-emerald-400/40"
+                        : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 hover:border-emerald-500/50"
                     }`}
                   >
                     <div className="space-y-2">
                       <div className="flex items-center justify-between">
-                        <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 border border-slate-800 text-emerald-400 font-bold">
+                        <span className="float-3d-tile px-2 py-0.5 rounded text-[10px] font-mono bg-[#121D34] border border-slate-700/80 text-emerald-400 font-bold">
                           {part.code}
                         </span>
                         <span className="text-[10px] text-slate-400 font-mono">{part.elevation}</span>
@@ -724,16 +724,16 @@ export default function UnifiedBlueprintAndSpecsView({
 
           {/* Detailed Inspector for Selected Structural Part */}
           {selectedStructuralPart && (
-            <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-2xl grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
               <div className="lg:col-span-2 space-y-4">
                 <div className="flex items-center justify-between">
                   <div className="space-y-1">
-                    <span className="px-2.5 py-0.5 rounded-full text-xs font-mono bg-emerald-950 border border-emerald-700/50 text-emerald-300 font-bold">
+                    <span className="float-3d-tile inline-block px-2.5 py-0.5 rounded-lg text-xs font-mono bg-emerald-950/90 border border-emerald-600/60 text-emerald-300 font-bold">
                       {selectedStructuralPart.code}
                     </span>
                     <h3 className="text-xl font-bold text-white mt-1">{selectedStructuralPart.name}</h3>
                   </div>
-                  <div className="text-left font-mono">
+                  <div className="float-3d-tile px-3.5 py-2 rounded-xl bg-gradient-to-b from-[#15223C] to-[#0C1426] border border-slate-700/80 text-left font-mono">
                     <span className="text-xs text-slate-400 block">هامش الأمان</span>
                     <span className="text-lg font-extrabold text-emerald-400">{selectedStructuralPart.safetyMargin}%</span>
                   </div>
@@ -742,27 +742,33 @@ export default function UnifiedBlueprintAndSpecsView({
                 <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">{selectedStructuralPart.tagline}</p>
 
                 {/* SubTabs for Structural Details */}
-                <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
+                <div className="flex flex-wrap items-center gap-2 border-b border-slate-800 pb-3">
                   <button
                     onClick={() => setStructuralSubTab("specs")}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
-                      structuralSubTab === "specs" ? "bg-emerald-500 text-slate-950" : "bg-slate-800 text-slate-300 hover:bg-slate-700"
+                    className={`float-3d-nav px-3 py-1.5 rounded-lg text-xs font-bold border cursor-pointer ${
+                      structuralSubTab === "specs"
+                        ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                        : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80 hover:text-white"
                     }`}
                   >
                     المواصفات والقياسات الدقيقة
                   </button>
                   <button
                     onClick={() => setStructuralSubTab("capabilities")}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
-                      structuralSubTab === "capabilities" ? "bg-emerald-500 text-slate-950" : "bg-slate-800 text-slate-300 hover:bg-slate-700"
+                    className={`float-3d-nav px-3 py-1.5 rounded-lg text-xs font-bold border cursor-pointer ${
+                      structuralSubTab === "capabilities"
+                        ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                        : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80 hover:text-white"
                     }`}
                   >
                     الوظائف والقدرات التكتيكية
                   </button>
                   <button
                     onClick={() => setStructuralSubTab("evolution")}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
-                      structuralSubTab === "evolution" ? "bg-emerald-500 text-slate-950" : "bg-slate-800 text-slate-300 hover:bg-slate-700"
+                    className={`float-3d-nav px-3 py-1.5 rounded-lg text-xs font-bold border cursor-pointer ${
+                      structuralSubTab === "evolution"
+                        ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                        : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80 hover:text-white"
                     }`}
                   >
                     التطوير التاريخي (WW2 إلى 2030)
@@ -771,15 +777,15 @@ export default function UnifiedBlueprintAndSpecsView({
 
                 {structuralSubTab === "specs" && (
                   <div className="space-y-3 text-xs">
-                    <div className="p-3 bg-slate-950 rounded-xl border border-slate-800 space-y-1">
+                    <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1">
                       <span className="text-slate-400 text-[11px] block">الموقع والارتفاع الهيكلي:</span>
                       <span className="text-white font-medium">{selectedStructuralPart.elevation}</span>
                     </div>
-                    <div className="p-3 bg-slate-950 rounded-xl border border-slate-800 space-y-1">
+                    <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 space-y-1">
                       <span className="text-slate-400 text-[11px] block">المادة المصنعة والسبائك:</span>
                       <span className="text-emerald-300 font-medium">{selectedStructuralPart.material}</span>
                     </div>
-                    <div className="border border-slate-800 rounded-xl p-3 bg-slate-950/60 space-y-2">
+                    <div className="float-3d-tile border border-slate-700/80 rounded-xl p-3 bg-gradient-to-b from-[#121D34] to-[#09101E] space-y-2">
                       <span className="text-slate-300 font-bold block mb-1">جدول المواصفات الفنية:</span>
                       <div className="space-y-1.5 font-mono text-[11px]">
                         {Object.entries(selectedStructuralPart.specs).map(([k, v]) => (
@@ -798,7 +804,7 @@ export default function UnifiedBlueprintAndSpecsView({
                     <span className="text-slate-300 font-semibold block">المهام والقدرات الميدانية:</span>
                     <ul className="space-y-2.5">
                       {selectedStructuralPart.capabilities.map((cap, idx) => (
-                        <li key={idx} className="flex items-start gap-2.5 bg-slate-950 p-3 rounded-xl border border-slate-800">
+                        <li key={idx} className="float-3d-tile flex items-start gap-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] p-3 rounded-xl border border-slate-700/80">
                           <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                           <span className="text-slate-200 leading-relaxed">{cap}</span>
                         </li>
@@ -809,7 +815,7 @@ export default function UnifiedBlueprintAndSpecsView({
 
                 {structuralSubTab === "evolution" && (
                   <div className="space-y-3 text-xs leading-relaxed">
-                    <div className="p-4 bg-amber-950/30 border border-amber-700/50 rounded-xl space-y-2">
+                    <div className="float-3d-card p-4 bg-gradient-to-b from-amber-950/45 to-[#171109] border border-amber-600/50 rounded-xl space-y-2">
                       <div className="flex items-center gap-2 text-amber-400 font-bold text-xs">
                         <Sparkles className="w-4 h-4" />
                         <span>كيف تم التطوير من أبراج Flak في الحرب العالمية الثانية إلى أبراج الحصن السعودية؟</span>
@@ -823,22 +829,22 @@ export default function UnifiedBlueprintAndSpecsView({
               </div>
 
               {/* Side Summary Card */}
-              <div className="bg-slate-950 border border-slate-800 rounded-xl p-5 space-y-4 flex flex-col justify-between">
+              <div className="float-3d-card bg-gradient-to-b from-[#0F192E] to-[#070C18] border border-slate-700/85 rounded-xl p-5 space-y-4 flex flex-col justify-between">
                 <div className="space-y-3">
                   <span className="text-xs font-mono text-emerald-400 font-bold block">ملخص الخصائص الميكانيكية</span>
-                  <div className="space-y-2 text-xs font-mono">
-                    <div className="p-2.5 bg-slate-900 rounded-lg border border-slate-800">
+                  <div className="space-y-2.5 text-xs font-mono">
+                    <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-lg border border-slate-700/80">
                       <span className="text-slate-400 block text-[10px]">مقاومة الإجهاد القصوى:</span>
                       <span className="text-emerald-400 font-bold">{selectedStructuralPart.stressResistance}</span>
                     </div>
-                    <div className="p-2.5 bg-slate-900 rounded-lg border border-slate-800">
+                    <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-lg border border-slate-700/80">
                       <span className="text-slate-400 block text-[10px]">فئة العنصر:</span>
                       <span className="text-teal-400 font-bold uppercase">{selectedStructuralPart.category}</span>
                     </div>
                   </div>
                 </div>
 
-                <div className="p-3 bg-emerald-950/30 border border-emerald-800/40 rounded-xl text-xs text-slate-300 leading-relaxed">
+                <div className="float-3d-tile p-3 bg-gradient-to-b from-emerald-950/50 to-[#071813] border border-emerald-700/50 rounded-xl text-xs text-slate-200 leading-relaxed">
                   هذا العنصر مصمم وفق أعلى المعايير الهندسية العسكرية ومقاوم للظروف البيئية القاسية في الصحراء والساحل.
                 </div>
               </div>
@@ -850,7 +856,7 @@ export default function UnifiedBlueprintAndSpecsView({
       {/* SEGMENT 1: CAD STRUCTURAL BLUEPRINT & HOTSPOTS */}
       {activeSegment === "cad_blueprint" && (
         <div className="space-y-6">
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
             <span className="text-xs font-mono text-emerald-400 font-bold flex items-center gap-1.5">
               <Crosshair className="w-4 h-4" />
               <span>لوحات الرسم الهندسي CAD وتوزيع النقاط الحيوية</span>
@@ -860,24 +866,30 @@ export default function UnifiedBlueprintAndSpecsView({
             <div className="flex flex-wrap items-center gap-2">
               <button
                 onClick={() => setActiveLayer("cluster")}
-                className={`px-3 py-1.5 text-xs font-bold rounded-lg transition-colors ${
-                  activeLayer === "cluster" ? "bg-emerald-500 text-slate-950" : "bg-slate-800 text-slate-300 hover:bg-slate-700"
+                className={`float-3d-nav px-3 py-1.5 text-xs font-bold rounded-lg border cursor-pointer ${
+                  activeLayer === "cluster"
+                    ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                    : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80 hover:text-white"
                 }`}
               >
                 المجموعة الثلاثية التكتيكية
               </button>
               <button
                 onClick={() => setActiveLayer("cross_section")}
-                className={`px-3 py-1.5 text-xs font-bold rounded-lg transition-colors ${
-                  activeLayer === "cross_section" ? "bg-emerald-500 text-slate-950" : "bg-slate-800 text-slate-300 hover:bg-slate-700"
+                className={`float-3d-nav px-3 py-1.5 text-xs font-bold rounded-lg border cursor-pointer ${
+                  activeLayer === "cross_section"
+                    ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                    : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80 hover:text-white"
                 }`}
               >
                 مقطع تثبيت السلاح CAD
               </button>
               <button
                 onClick={() => setActiveLayer("kill_zone")}
-                className={`px-3 py-1.5 text-xs font-bold rounded-lg transition-colors ${
-                  activeLayer === "kill_zone" ? "bg-emerald-500 text-slate-950" : "bg-slate-800 text-slate-300 hover:bg-slate-700"
+                className={`float-3d-nav px-3 py-1.5 text-xs font-bold rounded-lg border cursor-pointer ${
+                  activeLayer === "kill_zone"
+                    ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                    : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80 hover:text-white"
                 }`}
               >
                 مضلع التغطية النارية 360°
@@ -887,7 +899,7 @@ export default function UnifiedBlueprintAndSpecsView({
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* Main Interactive CAD Diagram Canvas (8 Cols) */}
-            <div className="lg:col-span-8 bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between relative min-h-[500px]">
+            <div className="float-3d-panel lg:col-span-8 bg-gradient-to-b from-[#0E172A] to-[#070C17] border border-slate-700/80 rounded-2xl p-4 flex flex-col justify-between relative min-h-[500px]">
               <div className="flex items-center justify-between border-b border-slate-800/80 pb-2.5 mb-3 text-xs font-mono">
                 <span className="text-slate-300 font-bold">
                   {activeLayer === "cluster" && "المجموعة الثلاثية التكتيكية (3-TOWER CLUSTER INTERCONNECT)"}
@@ -1038,7 +1050,7 @@ export default function UnifiedBlueprintAndSpecsView({
             </div>
 
             {/* Hotspot Inspector Sidebar (4 Cols) */}
-            <div className="lg:col-span-4 bg-slate-900 border border-slate-800 rounded-xl p-5 flex flex-col justify-between space-y-4 shadow-xl">
+            <div className="float-3d-panel lg:col-span-4 bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 flex flex-col justify-between space-y-4">
               {currentHotspot ? (
                 <div className="space-y-3">
                   <div className="border-b border-slate-800 pb-2.5">
@@ -1055,7 +1067,7 @@ export default function UnifiedBlueprintAndSpecsView({
                   </p>
 
                   {/* Hotspot Specs Table */}
-                  <div className="bg-slate-950 p-3 rounded-lg border border-slate-800 space-y-2">
+                  <div className="float-3d-tile bg-gradient-to-b from-[#15223C] to-[#0C1426] p-3 rounded-xl border border-slate-700/80 space-y-2">
                     <span className="text-xs font-bold text-emerald-300 block">المواصفات والقياسات الحجمية:</span>
                     <div className="space-y-1.5 text-[11px] font-mono">
                       {currentHotspot.specs.map((item, idx) => (
@@ -1074,30 +1086,30 @@ export default function UnifiedBlueprintAndSpecsView({
                       <div className="grid grid-cols-3 gap-1.5 text-[11px] font-bold">
                         <button
                           onClick={() => setTowerThreeChoice("laser")}
-                          className={`py-1.5 px-2 rounded-lg border transition-all ${
+                          className={`float-3d-nav py-1.5 px-2 rounded-lg border cursor-pointer ${
                             towerThreeChoice === "laser"
-                              ? "bg-sky-500 text-slate-950 border-sky-400"
-                              : "bg-slate-950 text-slate-400 border-slate-800"
+                              ? "float-3d-nav-active bg-gradient-to-b from-sky-400 to-sky-600 text-slate-950 border-sky-300"
+                              : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80"
                           }`}
                         >
                           ليزر HEL
                         </button>
                         <button
                           onClick={() => setTowerThreeChoice("missiles")}
-                          className={`py-1.5 px-2 rounded-lg border transition-all ${
+                          className={`float-3d-nav py-1.5 px-2 rounded-lg border cursor-pointer ${
                             towerThreeChoice === "missiles"
-                              ? "bg-purple-600 text-white border-purple-400"
-                              : "bg-slate-950 text-slate-400 border-slate-800"
+                              ? "float-3d-nav-active bg-gradient-to-b from-purple-500 to-purple-700 text-white border-purple-300"
+                              : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80"
                           }`}
                         >
                           صواريخ VLS
                         </button>
                         <button
                           onClick={() => setTowerThreeChoice("ciws")}
-                          className={`py-1.5 px-2 rounded-lg border transition-all ${
+                          className={`float-3d-nav py-1.5 px-2 rounded-lg border cursor-pointer ${
                             towerThreeChoice === "ciws"
-                              ? "bg-amber-500 text-slate-950 border-amber-400"
-                              : "bg-slate-950 text-slate-400 border-slate-800"
+                              ? "float-3d-nav-active bg-gradient-to-b from-amber-400 to-amber-600 text-slate-950 border-amber-300"
+                              : "bg-gradient-to-b from-[#15223C] to-[#0C1426] text-slate-300 border-slate-700/80"
                           }`}
                         >
                           رشاش 35mm
@@ -1115,7 +1127,7 @@ export default function UnifiedBlueprintAndSpecsView({
               {onNavigateToSimulator && (
                 <button
                   onClick={onNavigateToSimulator}
-                  className="w-full py-2.5 bg-slate-950 hover:bg-slate-800 text-emerald-400 border border-emerald-500/40 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-2"
+                  className="float-3d-btn w-full py-2.5 bg-gradient-to-b from-[#15223C] to-[#0A1120] hover:from-emerald-950/80 hover:to-[#071813] text-emerald-300 border border-emerald-500/50 rounded-xl text-xs font-bold flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Compass className="w-4 h-4" />
                   <span>انتقل لمحاكاة الاشتباك التكتيكي الحي</span>
@@ -1128,7 +1140,7 @@ export default function UnifiedBlueprintAndSpecsView({
 
       {/* SEGMENT 2: MECHANICAL KINEMATICS & FIRING TEST */}
       {activeSegment === "mechanical_kinematics" && (
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-6 shadow-2xl">
+        <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 space-y-6">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-800 pb-4">
             <div>
               <div className="flex items-center gap-2 text-xs font-mono text-amber-400 mb-1">
@@ -1141,27 +1153,33 @@ export default function UnifiedBlueprintAndSpecsView({
             </div>
 
             {/* Tower Selection Buttons */}
-            <div className="flex items-center gap-2 bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs font-bold">
+            <div className="float-3d-tile flex flex-wrap items-center gap-2 bg-gradient-to-b from-[#131F37] to-[#0A1120] p-1.5 rounded-xl border border-slate-700/80 text-xs font-bold">
               <button
                 onClick={() => setSelectedTower("tower1")}
-                className={`px-3 py-1.5 rounded-lg transition-colors ${
-                  selectedTower === "tower1" ? "bg-emerald-500 text-slate-950" : "text-slate-400 hover:text-white"
+                className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                  selectedTower === "tower1"
+                    ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                    : "bg-[#121D34] border-slate-700/70 text-slate-300 hover:text-white"
                 }`}
               >
                 البرج 1 (AESA)
               </button>
               <button
                 onClick={() => setSelectedTower("tower2")}
-                className={`px-3 py-1.5 rounded-lg transition-colors ${
-                  selectedTower === "tower2" ? "bg-amber-500 text-slate-950" : "text-slate-400 hover:text-white"
+                className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                  selectedTower === "tower2"
+                    ? "float-3d-nav-active bg-gradient-to-b from-amber-400 to-amber-600 text-slate-950 border-amber-300"
+                    : "bg-[#121D34] border-slate-700/70 text-slate-300 hover:text-white"
                 }`}
               >
                 البرج 2 (الرشاش)
               </button>
               <button
                 onClick={() => setSelectedTower("tower3")}
-                className={`px-3 py-1.5 rounded-lg transition-colors ${
-                  selectedTower === "tower3" ? "bg-sky-500 text-slate-950" : "text-slate-400 hover:text-white"
+                className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                  selectedTower === "tower3"
+                    ? "float-3d-nav-active bg-gradient-to-b from-sky-400 to-sky-600 text-slate-950 border-sky-300"
+                    : "bg-[#121D34] border-slate-700/70 text-slate-300 hover:text-white"
                 }`}
               >
                 البرج 3 ({towerThreeChoice === "laser" ? "ليزر" : towerThreeChoice === "missiles" ? "صواريخ" : "رشاش"})
@@ -1171,7 +1189,7 @@ export default function UnifiedBlueprintAndSpecsView({
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             {/* Visual Kinematic Turret Render Viewport (7 Cols) */}
-            <div className="lg:col-span-7 bg-slate-950 border border-slate-800 rounded-xl p-5 flex flex-col items-center justify-center min-h-[360px] relative overflow-hidden">
+            <div className="float-3d-card lg:col-span-7 bg-gradient-to-b from-[#0E172A] to-[#060B15] border border-slate-700/85 rounded-xl p-5 flex flex-col items-center justify-center min-h-[360px] relative overflow-hidden">
               {/* Scanline Grid */}
               <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:100%_6px] pointer-events-none" />
 
@@ -1240,7 +1258,7 @@ export default function UnifiedBlueprintAndSpecsView({
               </div>
 
               {/* Angle Readouts Overlay */}
-              <div className="absolute top-3 right-3 text-xs font-mono text-emerald-400 bg-slate-900/90 p-2 rounded-lg border border-slate-800">
+              <div className="float-3d-tile absolute top-3 right-3 text-xs font-mono text-emerald-400 bg-gradient-to-b from-[#15223C]/95 to-[#0C1426]/95 p-2.5 rounded-xl border border-slate-700/80">
                 <div>السمت (Azimuth): {Math.round(turretAzimuth)}°</div>
                 <div>الارتفاع (Elevation): {Math.round(turretElevation)}°</div>
               </div>
@@ -1248,7 +1266,7 @@ export default function UnifiedBlueprintAndSpecsView({
 
             {/* Controls & Kinematics Slider Panel (5 Cols) */}
             <div className="lg:col-span-5 space-y-4">
-              <div className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3 text-xs">
+              <div className="float-3d-card bg-gradient-to-b from-[#0F192E] to-[#070C18] p-4 rounded-xl border border-slate-700/85 space-y-3 text-xs">
                 <span className="font-bold text-white block border-b border-slate-800 pb-2">
                   تحكم التوجيه والمسح الآلي:
                 </span>
@@ -1286,13 +1304,13 @@ export default function UnifiedBlueprintAndSpecsView({
                 </div>
 
                 {/* Action Buttons */}
-                <div className="grid grid-cols-2 gap-2 pt-2">
+                <div className="grid grid-cols-2 gap-2.5 pt-2">
                   <button
                     onClick={() => setAutoScanActive(!autoScanActive)}
-                    className={`py-2 px-3 rounded-lg font-bold transition-all flex items-center justify-center gap-1.5 ${
+                    className={`float-3d-btn py-2.5 px-3 rounded-xl font-bold flex items-center justify-center gap-1.5 cursor-pointer ${
                       autoScanActive
-                        ? "bg-amber-500 text-slate-950"
-                        : "bg-slate-800 text-slate-300 hover:bg-slate-700"
+                        ? "float-3d-btn-amber bg-gradient-to-b from-amber-400 to-amber-600 text-slate-950"
+                        : "bg-gradient-to-b from-[#1A2947] to-[#0F192E] text-slate-200 border border-slate-600/80"
                     }`}
                   >
                     {autoScanActive ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
@@ -1302,7 +1320,7 @@ export default function UnifiedBlueprintAndSpecsView({
                   <button
                     onClick={handleTestBurst}
                     disabled={testFiring}
-                    className="py-2 px-3 bg-red-600 hover:bg-red-500 text-white font-bold rounded-lg transition-all flex items-center justify-center gap-1.5 shadow-md active:scale-95"
+                    className="float-3d-btn py-2.5 px-3 bg-gradient-to-b from-red-500 to-red-700 hover:from-red-400 hover:to-red-600 text-white font-bold rounded-xl flex items-center justify-center gap-1.5 border border-red-400/50 cursor-pointer disabled:opacity-60"
                   >
                     <Flame className="w-3.5 h-3.5" />
                     <span>إطلاق رشقة تجريبية</span>
@@ -1317,7 +1335,7 @@ export default function UnifiedBlueprintAndSpecsView({
       {/* SEGMENT 3: SAUDI MILITARY ARSENAL & LOCALIZATION (% Vision 2030) */}
       {activeSegment === "saudi_arsenal" && (
         <div className="space-y-6">
-          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4 shadow-xl">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 space-y-5">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
               <div>
                 <div className="flex items-center gap-2 text-xs font-mono text-emerald-400 mb-1">
@@ -1330,27 +1348,33 @@ export default function UnifiedBlueprintAndSpecsView({
               </div>
 
               {/* Filter Tabs */}
-              <div className="flex items-center gap-1.5 bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs font-bold">
+              <div className="float-3d-tile flex flex-wrap items-center gap-1.5 bg-gradient-to-b from-[#131F37] to-[#0A1120] p-1.5 rounded-xl border border-slate-700/80 text-xs font-bold">
                 <button
                   onClick={() => setActiveFilterCategory("all")}
-                  className={`px-3 py-1.5 rounded-lg transition-colors ${
-                    activeFilterCategory === "all" ? "bg-emerald-500 text-slate-950" : "text-slate-400 hover:text-white"
+                  className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                    activeFilterCategory === "all"
+                      ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                      : "bg-[#121D34] border-slate-700/70 text-slate-300 hover:text-white"
                   }`}
                 >
                   الكل ({saudiDefenseArsenal.length})
                 </button>
                 <button
                   onClick={() => setActiveFilterCategory("local")}
-                  className={`px-3 py-1.5 rounded-lg transition-colors ${
-                    activeFilterCategory === "local" ? "bg-emerald-500 text-slate-950" : "text-slate-400 hover:text-white"
+                  className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                    activeFilterCategory === "local"
+                      ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                      : "bg-[#121D34] border-slate-700/70 text-slate-300 hover:text-white"
                   }`}
                 >
                   صناعة سعودية (SAMI)
                 </button>
                 <button
                   onClick={() => setActiveFilterCategory("imported")}
-                  className={`px-3 py-1.5 rounded-lg transition-colors ${
-                    activeFilterCategory === "imported" ? "bg-emerald-500 text-slate-950" : "text-slate-400 hover:text-white"
+                  className={`float-3d-nav px-3 py-1.5 rounded-lg border cursor-pointer ${
+                    activeFilterCategory === "imported"
+                      ? "float-3d-nav-active bg-gradient-to-b from-emerald-400 to-emerald-600 text-slate-950 border-emerald-300"
+                      : "bg-[#121D34] border-slate-700/70 text-slate-300 hover:text-white"
                   }`}
                 >
                   أنظمة مرجعية قابلة للتكامل
@@ -1366,10 +1390,10 @@ export default function UnifiedBlueprintAndSpecsView({
                   <div
                     key={sys.id}
                     onClick={() => setSelectedSaudiSystemId(sys.id)}
-                    className={`p-4 rounded-xl border cursor-pointer transition-all flex flex-col justify-between space-y-3 ${
+                    className={`float-3d-card p-4 rounded-xl border cursor-pointer flex flex-col justify-between space-y-3 ${
                       isSelected
-                        ? "bg-emerald-950/70 border-emerald-500 shadow-xl ring-1 ring-emerald-500/50"
-                        : "bg-slate-950 border-slate-800 hover:border-slate-700"
+                        ? "bg-gradient-to-b from-emerald-950/75 to-[#071813] border-emerald-400/80 ring-1 ring-emerald-400/40"
+                        : "bg-gradient-to-b from-[#0F192E] to-[#070C18] border-slate-700/85 hover:border-emerald-500/50"
                     }`}
                   >
                     <div>
@@ -1403,7 +1427,7 @@ export default function UnifiedBlueprintAndSpecsView({
 
             {/* Selected System Detailed Inspector Panel */}
             {selectedSystem && (
-              <div className="mt-6 bg-slate-950 border border-emerald-500/40 rounded-xl p-5 space-y-4">
+              <div className="float-3d-card mt-6 bg-gradient-to-b from-[#0F192E] to-[#070C18] border border-emerald-500/50 rounded-2xl p-5 space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
                   <div>
                     <span className="text-[11px] font-mono text-emerald-400 font-bold">
@@ -1413,21 +1437,21 @@ export default function UnifiedBlueprintAndSpecsView({
                       {selectedSystem.name}
                     </h3>
                   </div>
-                  <span className="text-xs font-mono px-3 py-1 bg-emerald-950 text-emerald-300 border border-emerald-700/50 rounded-lg font-bold self-start sm:self-auto">
+                  <span className="float-3d-tile text-xs font-mono px-3 py-1 bg-gradient-to-b from-emerald-950/90 to-[#06241B] text-emerald-300 border border-emerald-600/60 rounded-lg font-bold self-start sm:self-auto">
                     نسبة التوطين: {selectedSystem.localizationRate}
                   </span>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs font-mono">
-                  <div className="p-3 bg-slate-900 rounded-lg border border-slate-800">
+                  <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
                     <span className="text-slate-400 block text-[10px]">المدى العملياتي:</span>
                     <span className="text-emerald-400 font-bold text-sm">{selectedSystem.effectiveRange}</span>
                   </div>
-                  <div className="p-3 bg-slate-900 rounded-lg border border-slate-800">
+                  <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
                     <span className="text-slate-400 block text-[10px]">كثافة الإطلاق:</span>
                     <span className="text-amber-400 font-bold text-sm">{selectedSystem.rateOfFire}</span>
                   </div>
-                  <div className="p-3 bg-slate-900 rounded-lg border border-slate-800">
+                  <div className="float-3d-tile p-3 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
                     <span className="text-slate-400 block text-[10px]">نوع الذخيرة والقدرة:</span>
                     <span className="text-sky-300 font-bold text-sm">{selectedSystem.ammoTypeOrPayload}</span>
                   </div>
@@ -1435,11 +1459,11 @@ export default function UnifiedBlueprintAndSpecsView({
 
                 <div className="space-y-2 text-xs">
                   <span className="font-bold text-slate-200 block">الميزات والقدرات القتالية الخاصة:</span>
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
                     {selectedSystem.advantages.map((adv, idx) => (
-                      <div key={idx} className="p-2.5 bg-slate-900 rounded-lg border border-slate-800/80 flex items-start gap-2">
+                      <div key={idx} className="float-3d-tile p-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80 flex items-start gap-2">
                         <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                        <span className="text-slate-300 leading-relaxed text-[11px]">{adv}</span>
+                        <span className="text-slate-200 leading-relaxed text-[11px]">{adv}</span>
                       </div>
                     ))}
                   </div>
@@ -1452,7 +1476,7 @@ export default function UnifiedBlueprintAndSpecsView({
 
       {/* SEGMENT 4: CONSTRUCTION SPECS & MECHANICAL ASSEMBLY TABLE */}
       {activeSegment === "construction_specs" && (
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-6 shadow-2xl">
+        <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 space-y-6">
           <div className="border-b border-slate-800 pb-4">
             <div className="flex items-center gap-2 text-xs font-mono text-purple-400 mb-1">
               <Layers className="w-4 h-4" />
@@ -1463,7 +1487,7 @@ export default function UnifiedBlueprintAndSpecsView({
             </h3>
           </div>
 
-          <div className="overflow-x-auto">
+          <div className="float-3d-tile overflow-x-auto rounded-xl border border-slate-700/80 bg-[#0A1120]">
             <table className="w-full text-xs text-right border-collapse">
               <thead>
                 <tr className="border-b border-slate-800 bg-slate-950/90 text-slate-300">

@@ -59,10 +59,10 @@ export default function Home() {
       />
 
       {/* Main Content Area with Persistent Conceptual Disclaimer & View Transitions */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16 sm:pb-20 overflow-hidden">
+      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-20 sm:pb-24 overflow-x-clip">
         <div
           role="note"
-          className="mb-5 p-3 sm:px-4 rounded-xl bg-amber-950/35 border border-amber-500/40 text-amber-100/95 text-xs leading-relaxed flex items-start gap-2.5 print:hidden"
+          className="float-3d-tile mb-6 p-3.5 sm:px-4 rounded-xl bg-gradient-to-b from-amber-950/55 to-[#17120A]/90 border border-amber-500/45 text-amber-100/95 text-xs leading-relaxed flex items-start gap-2.5 print:hidden"
         >
           <Info className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
           <span>
@@ -127,21 +127,21 @@ export default function Home() {
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 print:hidden">
                   <button
                     onClick={() => generateAndDownloadPDF({ towerThreeChoice, optionType: "full_dossier" })}
-                    className="p-6 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-emerald-500/60 rounded-xl text-center transition-all cursor-pointer"
+                    className="float-3d-card p-6 bg-gradient-to-b from-[#131F37] to-[#0A1120] border border-slate-700/85 hover:border-emerald-400/70 rounded-2xl text-center cursor-pointer"
                   >
                     <FileText className="w-8 h-8 mx-auto mb-2 text-emerald-400" />
                     <span className="text-sm font-semibold text-white">مخطط كامل</span>
                   </button>
                   <button
                     onClick={() => window.print()}
-                    className="p-6 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-emerald-500/60 rounded-xl text-center transition-all cursor-pointer"
+                    className="float-3d-card p-6 bg-gradient-to-b from-[#131F37] to-[#0A1120] border border-slate-700/85 hover:border-emerald-400/70 rounded-2xl text-center cursor-pointer"
                   >
                     <Printer className="w-8 h-8 mx-auto mb-2 text-emerald-400" />
                     <span className="text-sm font-semibold text-white">للطباعة</span>
                   </button>
                   <button
                     onClick={() => generateAndDownloadPDF({ towerThreeChoice, optionType: "executive_brief" })}
-                    className="p-6 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-emerald-500/60 rounded-xl text-center transition-all cursor-pointer"
+                    className="float-3d-card p-6 bg-gradient-to-b from-[#131F37] to-[#0A1120] border border-slate-700/85 hover:border-emerald-400/70 rounded-2xl text-center cursor-pointer"
                   >
                     <Download className="w-8 h-8 mx-auto mb-2 text-emerald-400" />
                     <span className="text-sm font-semibold text-white">تنزيل PDF</span>
@@ -165,7 +165,7 @@ export default function Home() {
           </div>
 
           {/* Proposer Attribution Bar */}
-          <div className="flex items-center px-3 py-1 rounded-md bg-[#0D1526] border border-emerald-800/60">
+          <div className="float-3d-tile flex items-center px-3.5 py-1.5 rounded-lg bg-gradient-to-b from-[#142038] to-[#0A1222] border border-emerald-700/60">
             <span className="font-semibold text-slate-100 text-xs">
               مقدم المبادرة: أ. فهد خالد سعيد الغامدي
             </span>

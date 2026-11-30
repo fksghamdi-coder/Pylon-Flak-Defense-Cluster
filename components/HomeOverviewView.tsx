@@ -20,7 +20,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
   return (
     <div className="space-y-8">
       {/* Hero Section: Strategic Vision & Logical Concept (Zero-Gap Full-Bleed Harmonious Layout) */}
-      <div className="relative bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/40 border border-emerald-500/35 rounded-2xl p-0 overflow-hidden shadow-2xl shadow-emerald-950/25 ring-1 ring-slate-800/90">
+      <div className="float-3d-panel relative bg-gradient-to-br from-[#121D34] via-[#0B1325] to-emerald-950/45 border border-emerald-500/40 rounded-2xl p-0 overflow-hidden ring-1 ring-slate-800/90">
         {/* Ambient background glow (div:nth-of-type(1)) */}
         <div className="absolute inset-0 pointer-events-none overflow-hidden">
           <div className="absolute top-0 left-0 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl" />
@@ -28,7 +28,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
         </div>
 
         {/* Strategic Content Container - Expanded 100% to Outer Box with Zero Empty Space (div:nth-of-type(2)) */}
-        <div className="relative z-10 w-full h-full bg-slate-950/60 backdrop-blur-md p-5 sm:p-6 lg:p-7 space-y-5">
+        <div className="relative z-10 w-full h-full bg-slate-950/55 backdrop-blur-md p-5 sm:p-6 lg:p-7 space-y-5">
           {/* Top Strategic Header: Badges & Full Strategic Title */}
           <div className="w-full space-y-3 border-b border-slate-800/80 pb-4">
             {/* Meta Row */}
@@ -76,7 +76,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
             {/* Left/Main Column: Executive Brief + Action Navigation Hub (7 Cols) */}
             <div className="lg:col-span-7 flex flex-col justify-between gap-4 h-full">
               {/* Executive Paragraph Box - Expands to fill available vertical space (flex-1) */}
-              <div className="flex-1 p-4 sm:p-5 bg-slate-950/80 border border-slate-800/90 rounded-xl flex flex-col justify-between gap-3">
+              <div className="float-3d-card flex-1 p-4 sm:p-5 bg-gradient-to-b from-[#0E172B]/95 to-[#080E1C]/95 border border-slate-700/80 rounded-xl flex flex-col justify-between gap-3">
                 <p className="text-slate-200 text-xs sm:text-sm leading-relaxed">
                   <strong className="text-emerald-400">مبادرة بحثية ومفهوم هندسي مقترح غير رسمي</strong> يستلهم فلسفة{" "}
                   <strong className="text-white">حصون الدفاع الجوي المرتفعة (Flak Towers)</strong> لدراسة جدوى دمج تقنيات
@@ -92,16 +92,16 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                 </div>
 
                 {/* Integrated Strategic Highlights Strip filling the card harmoniously */}
-                <div className="grid grid-cols-3 gap-2 pt-3 border-t border-slate-800/80 text-[11px] font-mono">
-                  <div className="px-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-800/80 flex items-center justify-between">
+                <div className="grid grid-cols-3 gap-2.5 pt-3 border-t border-slate-800/80 text-[11px] font-mono">
+                  <div className="float-3d-tile px-2.5 py-2 rounded-lg bg-gradient-to-b from-[#152038] to-[#0C1324] border border-slate-700/80 flex items-center justify-between">
                     <span className="text-slate-400">طبيعة العرض:</span>
                     <span className="text-emerald-400 font-bold">مفهوم مقترح</span>
                   </div>
-                  <div className="px-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-800/80 flex items-center justify-between">
+                  <div className="float-3d-tile px-2.5 py-2 rounded-lg bg-gradient-to-b from-[#152038] to-[#0C1324] border border-slate-700/80 flex items-center justify-between">
                     <span className="text-slate-400">التغذية الطاقية:</span>
                     <span className="text-amber-400 font-bold">فرضية للدراسة</span>
                   </div>
-                  <div className="px-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-800/80 flex items-center justify-between">
+                  <div className="float-3d-tile px-2.5 py-2 rounded-lg bg-gradient-to-b from-[#152038] to-[#0C1324] border border-slate-700/80 flex items-center justify-between">
                     <span className="text-slate-400">عزل الاهتزاز:</span>
                     <span className="text-sky-400 font-bold">تقدير أولي 88%</span>
                   </div>
@@ -109,38 +109,38 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
               </div>
 
               {/* Action Buttons: 2x2 Balanced Grid - Full Width & Height Harmonious */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <button
                   onClick={() => onNavigateTab("historical_origin")}
-                  className="p-3.5 bg-gradient-to-r from-amber-600 to-amber-700 hover:from-amber-500 hover:to-amber-600 text-white rounded-xl transition-all flex items-center justify-between shadow-md border border-amber-500/40 group active:scale-95 cursor-pointer"
+                  className="float-3d-btn float-3d-btn-amber p-3.5 bg-gradient-to-b from-amber-500 to-amber-700 hover:from-amber-400 hover:to-amber-600 text-white rounded-xl flex items-center justify-between border border-amber-400/50 group cursor-pointer"
                 >
                   <div className="flex items-center gap-2.5 text-right">
-                    <History className="w-4 h-4 text-amber-200 shrink-0" />
+                    <History className="w-4 h-4 text-amber-100 shrink-0" />
                     <div>
                       <span className="text-xs font-bold block">أصل الفكرة وحصون WW2</span>
                       <span className="text-[10px] text-amber-100 block opacity-95">الصور الأرشيفية والتحليل المعماري</span>
                     </div>
                   </div>
-                  <ArrowRight className="w-4 h-4 rotate-180 text-amber-200 group-hover:-translate-x-1 transition-transform shrink-0" />
+                  <ArrowRight className="w-4 h-4 rotate-180 text-amber-100 group-hover:-translate-x-1 transition-transform shrink-0" />
                 </button>
 
                 <button
                   onClick={() => onNavigateTab("tactical_map")}
-                  className="p-3.5 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl transition-all flex items-center justify-between shadow-md border border-emerald-400/40 group active:scale-95 cursor-pointer"
+                  className="float-3d-btn float-3d-btn-emerald p-3.5 bg-gradient-to-b from-emerald-500 to-teal-700 hover:from-emerald-400 hover:to-teal-600 text-white rounded-xl flex items-center justify-between border border-emerald-400/50 group cursor-pointer"
                 >
                   <div className="flex items-center gap-2.5 text-right">
-                    <MapPin className="w-4 h-4 text-emerald-200 shrink-0" />
+                    <MapPin className="w-4 h-4 text-emerald-100 shrink-0" />
                     <div>
                       <span className="text-xs font-bold block">خريطة التوزيع التكتيكية</span>
                       <span className="text-[10px] text-emerald-100 block opacity-95">محاكاة النشر وسد الثغرات 3D</span>
                     </div>
                   </div>
-                  <ArrowRight className="w-4 h-4 rotate-180 text-emerald-200 group-hover:-translate-x-1 transition-transform shrink-0" />
+                  <ArrowRight className="w-4 h-4 rotate-180 text-emerald-100 group-hover:-translate-x-1 transition-transform shrink-0" />
                 </button>
 
                 <button
                   onClick={() => onNavigateTab("pylon_engineering")}
-                  className="p-3.5 bg-slate-950/90 hover:bg-slate-800 text-slate-200 rounded-xl transition-all flex items-center justify-between border border-slate-800 hover:border-slate-700 group active:scale-95 cursor-pointer"
+                  className="float-3d-btn p-3.5 bg-gradient-to-b from-[#16223C] to-[#0B1222] hover:from-[#1D2D4E] hover:to-[#101A30] text-slate-200 rounded-xl flex items-center justify-between border border-slate-700/90 hover:border-sky-500/50 group cursor-pointer"
                 >
                   <div className="flex items-center gap-2.5 text-right">
                     <Layers className="w-4 h-4 text-sky-400 shrink-0" />
@@ -154,7 +154,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
 
                 <button
                   onClick={() => setShowPrintModal(true)}
-                  className="p-3.5 bg-[#12192E] hover:bg-[#192340] text-slate-200 rounded-xl transition-all flex items-center justify-between border border-sky-500/35 hover:border-sky-400/70 group active:scale-95 shadow-sm cursor-pointer"
+                  className="float-3d-btn float-3d-btn-sky p-3.5 bg-gradient-to-b from-[#192848] to-[#0E172C] hover:from-[#21355E] hover:to-[#13203B] text-slate-200 rounded-xl flex items-center justify-between border border-sky-500/45 hover:border-sky-400/80 group cursor-pointer"
                 >
                   <div className="flex items-center gap-2.5 text-right">
                     <div className="w-8 h-8 rounded-lg bg-sky-500/15 flex items-center justify-center text-sky-300 shrink-0">
@@ -173,7 +173,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
             </div>
 
             {/* Right/Telemetry Column: Operational Telemetry Cockpit (5 Cols) */}
-            <div className="lg:col-span-5 bg-[#0A1120]/95 border border-slate-800 rounded-xl p-4 sm:p-5 flex flex-col justify-between h-full gap-4 shadow-lg">
+            <div className="float-3d-card lg:col-span-5 bg-gradient-to-b from-[#101A30]/95 to-[#080F1E]/95 border border-slate-700/85 rounded-xl p-4 sm:p-5 flex flex-col justify-between h-full gap-4">
               <div className="flex items-center justify-between border-b border-slate-800 pb-2.5">
                 <span className="text-xs font-semibold text-emerald-400 flex items-center gap-1.5">
                   <Activity className="w-4 h-4 shrink-0" />
@@ -186,25 +186,25 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
 
               {/* 4 Primary Metric Tiles - Stretch to fill space evenly */}
               <div className="grid grid-cols-2 gap-3 text-xs flex-1">
-                <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800/90 flex flex-col justify-between gap-1">
+                <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#16223C] to-[#0D1528] rounded-xl border border-slate-700/80 flex flex-col justify-between gap-1">
                   <span className="text-xs text-slate-300 block">أفق الرصد الراداري:</span>
                   <span className="text-base sm:text-lg font-bold text-emerald-400 font-mono">120 كم</span>
                   <span className="text-[11px] text-slate-400 block">4× أفق الرادار الأرضي</span>
                 </div>
 
-                <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800/90 flex flex-col justify-between gap-1">
+                <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#16223C] to-[#0D1528] rounded-xl border border-slate-700/80 flex flex-col justify-between gap-1">
                   <span className="text-xs text-slate-300 block">الارتفاع التصميمي:</span>
                   <span className="text-base sm:text-lg font-bold text-sky-400 font-mono">110 أمتار</span>
                   <span className="text-[11px] text-slate-400 block">فوق الكثبان والتضاريس</span>
                 </div>
 
-                <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800/90 flex flex-col justify-between gap-1">
+                <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#16223C] to-[#0D1528] rounded-xl border border-slate-700/80 flex flex-col justify-between gap-1">
                   <span className="text-xs text-slate-300 block">الشبكة الحاضنة:</span>
                   <span className="text-base sm:text-lg font-bold text-amber-400 font-mono">+90,000 كم</span>
                   <span className="text-[11px] text-slate-400 block">خطوط 380kV بالمملكة</span>
                 </div>
 
-                <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800/90 flex flex-col justify-between gap-1">
+                <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#16223C] to-[#0D1528] rounded-xl border border-slate-700/80 flex flex-col justify-between gap-1">
                   <span className="text-xs text-slate-300 block">الوفر التقديري:</span>
                   <span className="text-base sm:text-lg font-bold text-emerald-400 font-mono">&gt; 85%</span>
                   <span className="text-[11px] text-slate-400 block">مقارنة بالقواعد المستقلة</span>
@@ -212,7 +212,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
               </div>
 
               {/* Telemetry Summary & C4I Status */}
-              <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800 text-xs space-y-2">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#142038] to-[#0C1425] rounded-xl border border-slate-700/80 text-xs space-y-2">
                 <div className="flex justify-between items-center gap-2">
                   <span className="text-slate-300">زمن رد الفعل المستهدف:</span>
                   <span className="text-white font-semibold font-mono">&lt; 1.4 ثانية</span>
@@ -234,7 +234,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
       {/* Logical Defense Analysis: The "Why" and Strategic Problem Solved */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left Column: Logical Analysis of Asymmetric Threats (7 Cols) */}
-        <div className="lg:col-span-7 bg-[#0B1221] border border-slate-800 rounded-xl p-6 space-y-4">
+        <div className="float-3d-panel lg:col-span-7 bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 space-y-4">
           <div className="flex items-center gap-2.5 text-emerald-400 border-b border-slate-800 pb-3">
             <Shield className="w-5 h-5 shrink-0" />
             <h2 className="text-lg sm:text-xl font-bold font-display text-white leading-snug">
@@ -247,7 +247,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
           </p>
 
           <div className="space-y-3.5 text-sm leading-relaxed">
-            <div className="p-4 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1.5">
+            <div className="float-3d-tile p-4 bg-gradient-to-b from-[#131E36] to-[#0A1120] rounded-xl border border-slate-700/80 space-y-1.5">
               <strong className="text-amber-300 font-display text-sm sm:text-base block">
                 1. معضلة الطيران الملاصق للتضاريس (Terrain Masking):
               </strong>
@@ -257,7 +257,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
               </p>
             </div>
 
-            <div className="p-4 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1.5">
+            <div className="float-3d-tile p-4 bg-gradient-to-b from-[#131E36] to-[#0A1120] rounded-xl border border-slate-700/80 space-y-1.5">
               <strong className="text-amber-300 font-display text-sm sm:text-base block">
                 2. هجمات الأسراب التشبعية واستنزاف الذخائر الباهظة:
               </strong>
@@ -267,7 +267,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
               </p>
             </div>
 
-            <div className="p-4 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1.5">
+            <div className="float-3d-tile p-4 bg-gradient-to-b from-[#131E36] to-[#0A1120] rounded-xl border border-slate-700/80 space-y-1.5">
               <strong className="text-emerald-400 font-display text-sm sm:text-base block">
                 3. المقترح الهندسي المبتكر في «أبراج الحصن»:
               </strong>
@@ -280,7 +280,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
         </div>
 
         {/* Right Column: Strategic National Benefits for KSA (5 Cols) */}
-        <div className="lg:col-span-5 bg-[#0B1221] border border-slate-800 rounded-xl p-6 space-y-4 flex flex-col justify-between">
+        <div className="float-3d-panel lg:col-span-5 bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 space-y-4 flex flex-col justify-between">
           <div className="space-y-4">
             <div className="flex items-center gap-2.5 text-sky-400 border-b border-slate-800 pb-3">
               <TrendingUp className="w-5 h-5 shrink-0" />
@@ -341,7 +341,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
       </div>
 
       {/* Mechanism-to-Outcome Comparison: Traditional Ground vs. Pylon-Flak Cluster */}
-      <div className="bg-[#0B1221] border border-slate-800 rounded-xl p-6 space-y-4">
+      <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 space-y-4">
         <h3 className="text-lg sm:text-xl font-bold font-display text-white border-b border-slate-800 pb-3 flex items-center gap-2.5">
           <Activity className="w-5 h-5 text-emerald-400 shrink-0" />
           <span>مقارنة تفصيلية: الدفاع الجوي الأرضي التقليدي مقابل مقترح أبراج الحصن</span>
@@ -388,7 +388,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
       </div>
 
       {/* Historical Inspiration & 3D Architectural Defense Concept Showcase */}
-      <div className="bg-[#0B1221] border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
+      <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-6 sm:p-8 space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-800 pb-4 gap-3">
           <div className="min-w-0 flex-1 space-y-1">
             <div className="flex items-center gap-2 text-xs text-amber-300 font-medium">
@@ -401,7 +401,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
           </div>
           <button
             onClick={() => onNavigateTab("historical_origin")}
-            className="px-4 py-2.5 bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs rounded-lg transition-colors flex items-center gap-1.5 shadow-sm self-start sm:self-auto shrink-0 cursor-pointer"
+            className="float-3d-btn float-3d-btn-amber px-4 py-2.5 bg-gradient-to-b from-amber-500 to-amber-700 hover:from-amber-400 hover:to-amber-600 text-white font-bold text-xs rounded-xl border border-amber-400/50 flex items-center gap-1.5 self-start sm:self-auto shrink-0 cursor-pointer"
           >
             <span className="whitespace-nowrap">استعراض المعرض التوثيقي الكامل</span>
             <ArrowRight className="w-4 h-4 rotate-180 shrink-0" />
@@ -419,13 +419,13 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
               وتطرح هذه المبادرة البحثية تصورها الهندسي عبر مسارين تكامليين قابلين للدراسة والاختبار المشترك:
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1 text-xs sm:text-sm">
-              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800 space-y-1">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#131F38] to-[#0A1120] rounded-xl border border-slate-700/80 space-y-1">
                 <strong className="text-emerald-400 font-display block">المسار الأول: دراسة استثمار أبراج الضغط العالي القائمة (380kV)</strong>
                 <span className="text-slate-300 leading-relaxed block">
                   بحث جدوى استخدام مسارات وصواري خطوط الكهرباء القائمة بارتفاع يصل إلى 110 أمتار مع فرضية الاستجرار الحثي لتشغيل الليزر والرادارات، بعد التحقق من الأحمال التصميمية وموثوقية الشبكة مع شركة الكهرباء.
                 </span>
               </div>
-              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800 space-y-1">
+              <div className="float-3d-tile p-3.5 bg-gradient-to-b from-[#131F38] to-[#0A1120] rounded-xl border border-slate-700/80 space-y-1">
                 <strong className="text-amber-300 font-display block">المسار الثاني: إنشاء منظومة أبراج دفاعية مخصصة</strong>
                 <span className="text-slate-300 leading-relaxed block">
                   تشييد أبراج صلب شبكية معيارية فائقة القوة مصممة خصيصاً كـ <strong className="text-white">«خط دفاع أخير» (Last Line of Defense)</strong> لتحصين المصافي والموانئ ومحطات التحلية الاستراتيجية دون تحميل شبكة الكهرباء.
@@ -434,7 +434,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
             </div>
           </div>
 
-          <div className="lg:col-span-4 bg-[#070D1A] p-4 rounded-xl border border-slate-800 text-xs space-y-2.5">
+          <div className="float-3d-card lg:col-span-4 bg-gradient-to-b from-[#131F38] to-[#0A1120] p-4 rounded-xl border border-slate-700/80 text-xs space-y-2.5">
             <span className="text-amber-300 font-display text-sm font-bold block">المقارنة المعمارية والتكتيكية:</span>
             <div className="space-y-2 text-xs font-mono">
               <div className="flex justify-between gap-2 border-b border-slate-800 pb-1.5">
@@ -478,7 +478,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
             {/* 3D Concept Card 1: 380kV Smart Retrofit Bastion */}
             <div
               onClick={() => setSelectedDossierId("380kv_retrofit")}
-              className="bg-slate-950 rounded-xl border border-slate-800 overflow-hidden hover:border-emerald-500/50 transition-all flex flex-col shadow-xl group cursor-pointer active:scale-[0.99]"
+              className="float-3d-card bg-gradient-to-b from-[#0E172A] to-[#070C18] rounded-2xl border border-slate-700/85 overflow-hidden hover:border-emerald-400/60 flex flex-col group cursor-pointer"
             >
               <div className="relative w-full h-64 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 overflow-hidden border-b border-slate-800/80">
                 {/* 3D Isometric SVG Render of 380kV Pylon Air Defense Bastion */}
@@ -608,11 +608,11 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                 </div>
 
                 <div className="grid grid-cols-2 gap-2.5 pt-2.5 border-t border-slate-800/80 text-xs font-mono">
-                  <div className="p-2 bg-[#0F172A] rounded border border-slate-800">
+                  <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#16233E] to-[#0D1528] rounded-lg border border-slate-700/80">
                     <span className="text-slate-400 block text-[11px]">الوفر التقديري:</span>
                     <span className="text-emerald-400 font-bold">&gt; 85% (تقدير أولي)</span>
                   </div>
-                  <div className="p-2 bg-[#0F172A] rounded border border-slate-800">
+                  <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#16233E] to-[#0D1528] rounded-lg border border-slate-700/80">
                     <span className="text-slate-400 block text-[11px]">فرضية الطاقة:</span>
                     <span className="text-amber-300 font-bold">استجرار حثي / هجين</span>
                   </div>
@@ -623,7 +623,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
             {/* 3D Concept Card 2: Dedicated Purpose-Built Final Defense Bastion */}
             <div
               onClick={() => setSelectedDossierId("dedicated_bastion")}
-              className="bg-slate-950 rounded-xl border border-slate-800 overflow-hidden hover:border-amber-500/50 transition-all flex flex-col shadow-xl group cursor-pointer active:scale-[0.99]"
+              className="float-3d-card bg-gradient-to-b from-[#0E172A] to-[#070C18] rounded-2xl border border-slate-700/85 overflow-hidden hover:border-amber-400/60 flex flex-col group cursor-pointer"
             >
               <div className="relative w-full h-64 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 overflow-hidden border-b border-slate-800/80">
                 {/* 3D Isometric SVG Render of Dedicated Air Defense Bastion Tower */}
@@ -730,11 +730,11 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                 </div>
 
                 <div className="grid grid-cols-2 gap-2.5 pt-2.5 border-t border-slate-800/80 text-xs font-mono">
-                  <div className="p-2 bg-[#0F172A] rounded border border-slate-800">
+                  <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#16233E] to-[#0D1528] rounded-lg border border-slate-700/80">
                     <span className="text-slate-400 block text-[11px]">الدور العملياتي:</span>
                     <span className="text-amber-300 font-bold">آخر خط دفاعي للمنشأة</span>
                   </div>
-                  <div className="p-2 bg-[#0F172A] rounded border border-slate-800">
+                  <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#16233E] to-[#0D1528] rounded-lg border border-slate-700/80">
                     <span className="text-slate-400 block text-[11px]">التسليح المقترح:</span>
                     <span className="text-white font-bold">ليزر + 35mm + صواريخ VLS</span>
                   </div>
@@ -755,7 +755,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
             {/* Image 1: Zoo Tower Berlin */}
             <div
               onClick={() => setSelectedDossierId("zoo_flakturm_berlin")}
-              className="bg-[#070D1A] rounded-xl border border-slate-800 overflow-hidden hover:border-amber-500/60 transition-all cursor-pointer group flex flex-col shadow-md active:scale-[0.99]"
+              className="float-3d-card bg-gradient-to-b from-[#111B31] to-[#080E1B] rounded-2xl border border-slate-700/85 overflow-hidden hover:border-amber-400/65 cursor-pointer group flex flex-col"
             >
               <div className="relative w-full h-52 bg-slate-900 overflow-hidden">
                 <Image
@@ -796,7 +796,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
             {/* Image 2: Augarten Vienna */}
             <div
               onClick={() => setSelectedDossierId("augarten_gtower_vienna")}
-              className="bg-[#070D1A] rounded-xl border border-slate-800 overflow-hidden hover:border-amber-500/60 transition-all cursor-pointer group flex flex-col shadow-md active:scale-[0.99]"
+              className="float-3d-card bg-gradient-to-b from-[#111B31] to-[#080E1B] rounded-2xl border border-slate-700/85 overflow-hidden hover:border-amber-400/65 cursor-pointer group flex flex-col"
             >
               <div className="relative w-full h-52 bg-slate-900 overflow-hidden">
                 <Image

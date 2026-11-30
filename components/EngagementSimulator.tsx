@@ -366,7 +366,7 @@ export default function EngagementSimulator({
   return (
     <div className="space-y-6">
       {/* Top Tactical Command Bar */}
-      <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+      <div className="float-3d-panel bg-gradient-to-b from-[#121D34] to-[#0A1120] border border-slate-700/80 rounded-2xl p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2 text-xs font-mono text-emerald-400 mb-1">
             <Radio className="w-3.5 h-3.5" />
@@ -382,23 +382,23 @@ export default function EngagementSimulator({
 
         {/* Operational Mode Toggle + Scenarios */}
         <div className="flex flex-wrap items-center gap-2 shrink-0">
-          <div className="flex items-center bg-slate-950 p-1 rounded-lg border border-slate-800 text-xs">
+          <div className="float-3d-tile flex items-center gap-1 bg-[#080E1C] p-1 rounded-xl border border-slate-700/80 text-xs">
             <button
               onClick={() => setOperationalMode("auto")}
-              className={`px-3 py-1.5 font-bold rounded-md transition-colors ${
+              className={`float-3d-nav px-3 py-1.5 font-bold rounded-lg border cursor-pointer ${
                 operationalMode === "auto"
-                  ? "bg-emerald-500 text-slate-950 shadow-sm"
-                  : "text-slate-400 hover:text-white"
+                  ? "bg-gradient-to-b from-emerald-400 to-teal-600 border-emerald-300/60 text-slate-950"
+                  : "bg-transparent border-transparent text-slate-300 hover:text-white"
               }`}
             >
               وضع آلي كامل (Auto-Fire)
             </button>
             <button
               onClick={() => setOperationalMode("semi_manual")}
-              className={`px-3 py-1.5 font-bold rounded-md transition-colors ${
+              className={`float-3d-nav px-3 py-1.5 font-bold rounded-lg border cursor-pointer ${
                 operationalMode === "semi_manual"
-                  ? "bg-amber-500 text-slate-950 shadow-sm"
-                  : "text-slate-400 hover:text-white"
+                  ? "bg-gradient-to-b from-amber-400 to-amber-600 border-amber-300/60 text-slate-950"
+                  : "bg-transparent border-transparent text-slate-300 hover:text-white"
               }`}
             >
               تعيين يدوي وتوجيه (Manual)
@@ -407,31 +407,31 @@ export default function EngagementSimulator({
 
           <button
             onClick={() => spawnScenario("swarm")}
-            className="px-2.5 py-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs rounded-lg transition-colors shadow-sm"
+            className="float-3d-btn float-3d-btn-amber px-3 py-2 bg-gradient-to-b from-amber-400 to-amber-600 hover:from-amber-300 hover:to-amber-500 text-slate-950 font-bold text-xs rounded-xl border border-amber-300/60 cursor-pointer"
           >
             سرب درونز (6)
           </button>
           <button
             onClick={() => spawnScenario("cruise")}
-            className="px-2.5 py-1.5 bg-red-600 hover:bg-red-500 text-white font-bold text-xs rounded-lg transition-colors shadow-sm"
+            className="float-3d-btn px-3 py-2 bg-gradient-to-b from-red-500 to-red-700 hover:from-red-400 hover:to-red-600 text-white font-bold text-xs rounded-xl border border-red-400/50 cursor-pointer"
           >
             كروز منخفض
           </button>
           <button
             onClick={() => spawnScenario("stealth")}
-            className="px-2.5 py-1.5 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs rounded-lg transition-colors shadow-sm"
+            className="float-3d-btn float-3d-btn-sky px-3 py-2 bg-gradient-to-b from-sky-400 to-sky-600 hover:from-sky-300 hover:to-sky-500 text-slate-950 font-bold text-xs rounded-xl border border-sky-300/60 cursor-pointer"
           >
             هدف شبحي
           </button>
           <button
             onClick={() => spawnScenario("mixed")}
-            className="px-2.5 py-1.5 bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs rounded-lg transition-colors shadow-sm"
+            className="float-3d-btn px-3 py-2 bg-gradient-to-b from-purple-500 to-purple-700 hover:from-purple-400 hover:to-purple-600 text-white font-bold text-xs rounded-xl border border-purple-400/50 cursor-pointer"
           >
             هجوم مركب
           </button>
           <button
             onClick={resetSimulator}
-            className="p-1.5 text-slate-400 hover:text-white bg-slate-800 rounded-lg border border-slate-700"
+            className="float-3d-btn p-2 text-slate-200 hover:text-white bg-gradient-to-b from-[#17233D] to-[#0B1222] rounded-xl border border-slate-700/90 cursor-pointer"
             title="تطهير الرادار"
           >
             <RotateCcw className="w-4 h-4" />
@@ -442,7 +442,7 @@ export default function EngagementSimulator({
       {/* Main Dual Tactical Display: Tactical PPI Radar (Left) + EO/IR FLIR Thermal Scope (Right) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Radar PPI Display Screen (7 Cols) */}
-        <div className="lg:col-span-7 bg-slate-950 border border-slate-800 rounded-xl p-4 flex flex-col justify-between relative overflow-hidden">
+        <div className="float-3d-panel lg:col-span-7 bg-gradient-to-b from-[#0E172A] to-[#070C18] border border-slate-700/80 rounded-2xl p-4 flex flex-col justify-between relative overflow-hidden">
           <div className="flex items-center justify-between border-b border-slate-800 pb-2 mb-2 text-xs font-mono">
             <span className="text-emerald-400 font-bold flex items-center gap-1.5">
               <Radar className="w-4 h-4 animate-spin [animation-duration:8s]" />
@@ -588,20 +588,20 @@ export default function EngagementSimulator({
           </div>
 
           {/* Radar Telemetry Bar */}
-          <div className="mt-3 pt-3 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs">
-            <div className="p-2 bg-[#0B1221] rounded-lg border border-slate-800/90">
+          <div className="mt-3 pt-3 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center text-xs">
+            <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
               <span className="text-slate-300 block text-[11px]">الأهداف المحيّدة:</span>
               <span className="font-mono font-bold text-emerald-400 text-sm">{stats.intercepted}</span>
             </div>
-            <div className="p-2 bg-[#0B1221] rounded-lg border border-slate-800/90">
+            <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
               <span className="text-slate-300 block text-[11px]">طلقات CIWS:</span>
               <span className="font-mono font-bold text-amber-400 text-sm">{stats.roundsFired}</span>
             </div>
-            <div className="p-2 bg-[#0B1221] rounded-lg border border-slate-800/90">
+            <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
               <span className="text-slate-300 block text-[11px]">طاقة الليزر HEL:</span>
               <span className="font-mono font-bold text-sky-400 text-sm">{stats.laserSeconds}s</span>
             </div>
-            <div className="p-2 bg-[#0B1221] rounded-lg border border-slate-800/90">
+            <div className="float-3d-tile p-2.5 bg-gradient-to-b from-[#15223C] to-[#0C1426] rounded-xl border border-slate-700/80">
               <span className="text-slate-300 block text-[11px]">صواريخ VLS:</span>
               <span className="font-mono font-bold text-purple-400 text-sm">{stats.missilesLaunched}</span>
             </div>
@@ -611,7 +611,7 @@ export default function EngagementSimulator({
         {/* Right: Live FLIR Thermal Camera Scope & Target Telemetry (5 Cols) */}
         <div className="lg:col-span-5 space-y-4">
           {/* EO/IR Thermal Camera Viewport */}
-          <div className="bg-[#070D1A] border border-slate-800/90 rounded-xl p-4 space-y-3">
+          <div className="float-3d-panel bg-gradient-to-b from-[#101A30] to-[#070D1A] border border-slate-700/80 rounded-2xl p-4 space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2 text-xs font-mono">
               <span className="text-sky-300 font-bold flex items-center gap-1.5">
                 <Eye className="w-3.5 h-3.5 shrink-0" />
@@ -745,17 +745,17 @@ export default function EngagementSimulator({
 
                 {/* Operator Manual Firing Action Buttons */}
                 {operationalMode === "semi_manual" && activeLockedTarget.status !== "destroyed" && (
-                  <div className="grid grid-cols-3 gap-1.5 pt-1">
+                  <div className="grid grid-cols-3 gap-2 pt-1">
                     <button
                       onClick={() => executeManualEngagement(activeLockedTarget.id, "ciws")}
-                      className="py-1.5 px-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-[11px] rounded transition-colors text-center"
+                      className="float-3d-btn float-3d-btn-amber py-2 px-2 bg-gradient-to-b from-amber-400 to-amber-600 hover:from-amber-300 hover:to-amber-500 text-slate-950 font-bold text-[11px] rounded-lg border border-amber-300/60 text-center cursor-pointer"
                     >
                       إطلاق مدفع البرج 2
                     </button>
                     {towerThreeChoice === "laser" && (
                       <button
                         onClick={() => executeManualEngagement(activeLockedTarget.id, "laser")}
-                        className="py-1.5 px-2 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-[11px] rounded transition-colors text-center"
+                        className="float-3d-btn float-3d-btn-sky py-2 px-2 bg-gradient-to-b from-sky-400 to-sky-600 hover:from-sky-300 hover:to-sky-500 text-slate-950 font-bold text-[11px] rounded-lg border border-sky-300/60 text-center cursor-pointer"
                       >
                         حرق ليزر البرج 3
                       </button>
@@ -763,7 +763,7 @@ export default function EngagementSimulator({
                     {towerThreeChoice === "missiles" && (
                       <button
                         onClick={() => executeManualEngagement(activeLockedTarget.id, "missile")}
-                        className="py-1.5 px-2 bg-purple-600 hover:bg-purple-500 text-white font-bold text-[11px] rounded transition-colors text-center"
+                        className="float-3d-btn py-2 px-2 bg-gradient-to-b from-purple-500 to-purple-700 hover:from-purple-400 hover:to-purple-600 text-white font-bold text-[11px] rounded-lg border border-purple-400/50 text-center cursor-pointer"
                       >
                         إطلاق صاروخ البرج 3
                       </button>
@@ -771,7 +771,7 @@ export default function EngagementSimulator({
                     {towerThreeChoice === "ciws" && (
                       <button
                         onClick={() => executeManualEngagement(activeLockedTarget.id, "ciws")}
-                        className="py-1.5 px-2 bg-amber-600 hover:bg-amber-500 text-white font-bold text-[11px] rounded transition-colors text-center"
+                        className="float-3d-btn float-3d-btn-amber py-2 px-2 bg-gradient-to-b from-amber-500 to-amber-700 hover:from-amber-400 hover:to-amber-600 text-white font-bold text-[11px] rounded-lg border border-amber-400/50 text-center cursor-pointer"
                       >
                         إطلاق رشاش البرج 3
                       </button>
@@ -783,7 +783,7 @@ export default function EngagementSimulator({
           </div>
 
           {/* Millisecond Military Event Feed */}
-          <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-4 space-y-2.5">
+          <div className="float-3d-panel bg-gradient-to-b from-[#111B31] to-[#0A1120] border border-slate-700/80 rounded-2xl p-4 space-y-2.5">
             <span className="text-xs font-mono text-slate-200 font-bold flex items-center gap-1.5 border-b border-slate-800 pb-2">
               <Activity className="w-3.5 h-3.5 text-emerald-400" />
               <span>سجل إشارات التتبع والاشتباك الحية (Sensor-to-Shooter Log)</span>
