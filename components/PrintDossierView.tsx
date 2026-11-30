@@ -66,7 +66,7 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
               <title>وثيقة المخطط الهندسي التنفيذي الشامل - حصون الدفاع الجوي</title>
               <style>
                 @page { size: ${paperFormat === "a3" ? "A3 landscape" : "A4 portrait"}; margin: 12mm; }
-                body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #0f172a; background: #fff; line-height: 1.5; font-size: 10.5pt; margin: 0; padding: 10px; }
+                body { font-family: 'IBM Plex Sans Arabic', 'Cairo', 'Segoe UI', Tahoma, sans-serif; color: #0f172a; background: #fff; line-height: 1.6; font-size: 10.5pt; margin: 0; padding: 10px; }
                 table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 9.5pt; }
                 th, td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: right; }
                 th { background: #f1f5f9; font-weight: bold; color: #1e293b; }
@@ -121,7 +121,7 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
         <title>المخطط الهندسي والمواصفات التنفيذية الشاملة - دراسة 2026</title>
         <style>
           @page { size: ${paperFormat === "a3" ? "A3 landscape" : "A4 portrait"}; margin: 12mm; }
-          body { font-family: system-ui, sans-serif; color: #0f172a; background: #fff; line-height: 1.5; padding: 20px; }
+          body { font-family: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif; color: #0f172a; background: #fff; line-height: 1.6; padding: 20px; }
           table { width: 100%; border-collapse: collapse; margin: 12px 0; }
           th, td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: right; }
           th { background: #f1f5f9; }
@@ -147,30 +147,31 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
     const totalWeight = (4.5 + 8.1 + tower3Weight + 14.8 + 6.2).toFixed(1);
 
     const text = `===============================================================
-المشروع الوطني الاستراتيجي لحصون الدفاع الجوي الشبكية
-وثيقة المخطط الهندسي والمواصفات التنفيذية الشاملة (KSA-MOD-2026-REV3)
+مبادرة بحثية ومفهوم هندسي مقترح غير رسمي - حصون الدفاع الجوي الشبكية
+وثيقة التصور الهندسي والتقديرات المفهومية الأولية (PYLON-FLAK-CONCEPT-2026)
 التاريخ: ${new Date().toLocaleDateString("ar-SA")}
-مقدم المبادرة: فهد خالد الغامدي - الهيئة الملكية - المدينة الاقتصادية
+مقدم المبادرة: أ. فهد خالد سعيد الغامدي
 ===============================================================
+تنويه منهجي: الأرقام الواردة حول أحمال المنصات (+30 طناً) ومفهوم الاستجرار الحثي لليزر عالي الطاقة (50–100 kW) هي تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك مع مهندسي الوزارة والشركة السعودية للكهرباء للتحقق من الأحمال التصميمية للأبراج وموثوقية الشبكة.
 
-1. الأبعاد والمقاسات:
+1. الأبعاد والمقاسات المقترحة (تقديرات مفهومية أولية):
 - المنصة القتالية العلوية: 4,200 ملم × 4,200 ملم مربعة
 - سماكة التدريع: 18 ملم فولاذ Hardox 500 المقسى (إجهاد خضوع 1,500 MPa)
 - خلوص العزل الكهربائي: 8,500 ملم فوق أسلاك الجهد الفائق 380kV
 - العمود الفولاذي المركزي: قطر 450 ملم بسماكة 28 ملم سبائك تيتانيوم Ti-6Al-4V وفولاذ S355
 - عمق الأوتاد الصخرية: 18,000 ملم (18 متراً) بالصخور الجرانيتية بخرسانة C40 قطر 600 ملم
 
-2. جدول توزيع الأوزان والأحمال الإنشائية:
-- البرج 1 (رادار 4D AESA + مستشعر EO/IR المبرد): 4.50 طن
+2. جدول توزيع الأوزان والأحمال الإنشائية (تقديرات أولية قابلة للدراسة المشتركة):
+- البرج 1 (رادار 4D AESA + مستشعر EO/IR المبرّد): 4.50 طن
 - البرج 2 (رشاش ثنائي 35 ملم موجه ليزرياً): 8.10 طن
 - البرج 3 (${towerThreeChoice}): ${tower3Weight.toFixed(2)} طن
 - المنصات الفولاذية والمخمدات: 14.80 طن
 - العمود المركزي وقواعد التثبيت: 6.20 طن
-- إجمالي الوزن الساكن الكلي: ${totalWeight} طن (معامل أمان 2.45)
+- إجمالي الوزن الساكن التقديري: ${totalWeight} طن (مستهدف معامل أمان 2.45 خاضع للتحقق الإنشائي)
 
-3. تخميد الارتداد والصواعق:
-- كفاءة التخميد الهيدروليكي: 88% امتصاص لقوة الدفع 320 kN وتخفيضها إلى 38.4 kN
-- مقاومة شبكة التأريض: أقل من 0.8 أوم
+3. تخميد الارتداد والصواعق (تقديرات مفهومية أولية):
+- كفاءة التخميد الهيدروليكي المستهدفة: 88% امتصاص لقوة الدفع 320 kN وتخفيضها إلى 38.4 kN
+- مقاومة شبكة التأريض المستهدفة: أقل من 0.8 أوم
 - سعة تفريغ الصواعق المباشرة: 250 kA برؤوس CTS/ESE
 - الحماية الكهرومغناطيسية: قفص فاراداي مزدوج MIL-STD-188-125
 ===============================================================`;
@@ -216,15 +217,15 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
                   ? "bg-emerald-600 text-white"
                   : "bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950 font-bold active:scale-95"
               }`}
-              title="توليد وتنزيل ملف PDF رسمي مباشر لجهازك"
+              title="توليد وتنزيل ملف PDF للتصور الهندسي المقترح"
             >
               {pdfDownloaded ? <Check className="w-4 h-4" /> : <Download className="w-4 h-4" />}
-              <span>{pdfDownloaded ? "تم تحميل ملف PDF بنجاح!" : "تحميل ملف PDF المعتمد (.pdf)"}</span>
+              <span>{pdfDownloaded ? "تم تحميل ملف PDF بنجاح!" : "تحميل ملف PDF المقترح (.pdf)"}</span>
             </button>
 
             <button
               onClick={() => setShowOptionsModal(true)}
-              className="px-4 py-2.5 bg-slate-800 hover:bg-slate-750 text-emerald-400 border border-emerald-500/40 font-bold text-xs rounded-xl transition-all flex items-center gap-2 shadow-sm"
+              className="px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-emerald-500/40 font-bold text-xs rounded-xl transition-all flex items-center gap-2 shadow-sm cursor-pointer"
               title="فتح خيارات الطباعة المتقدمة وتخصيص الصفحات"
             >
               <Settings2 className="w-4 h-4 text-emerald-400" />
@@ -287,30 +288,37 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
         id="printable-dossier-root"
         className="bg-slate-950 border border-slate-800 rounded-2xl p-6 sm:p-10 space-y-8 text-slate-200 print:bg-white print:text-black print:p-0 print:border-none print:shadow-none print:m-0"
       >
-        {/* Document Header with Emblems & Classification */}
+        {/* Document Header with Conceptual Initiative Classification */}
         <div className="border-b-2 border-emerald-500/80 pb-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="space-y-1">
-            <span className="text-[11px] font-mono text-emerald-400 print:text-emerald-700 font-bold uppercase tracking-wider block">
-              المملكة العربية السعودية · دراسة أكاديمية وهندسية تخصصية معتمدة
+            <span className="text-xs font-mono text-emerald-400 print:text-emerald-700 font-bold block">
+              مبادرة بحثية ومفهوم هندسي مقترح غير رسمي
             </span>
-            <h1 className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold font-display text-white print:text-black whitespace-nowrap overflow-hidden text-ellipsis">
-              المشروع الوطني الاستراتيجي لحصون الدفاع الجوي الشبكية: المخطط الهيكلي والمواصفات التنفيذية
+            <h1 className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold font-display text-white print:text-black">
+              مقترح حصون الدفاع الجوي الشبكية: التصور الهيكلي والتقديرات المفهومية الأولية
             </h1>
-            <span className="text-xs text-slate-400 print:text-slate-600 block">
-              دراسة معمارية وهندسية متقدمة لدمج المنظومات ثلاثية الأبراج على خطوط الضغط العالي (380kV/500kV) والهياكل الشبكية المماثلة
+            <span className="text-xs sm:text-[13px] text-slate-300 print:text-slate-600 block">
+              تصور معماري وهندسي أولي قابل للدراسة والاختبار المشترك لدمج المنظومات ثلاثية الأبراج مع البنية التحتية للضغط العالي (380kV/500kV) أو الصواري المخصصة
             </span>
-            <span className="text-[10px] font-mono text-slate-500 print:text-slate-500 block" dir="ltr">
-              Project Pylon-Flak Bastion: Advanced Architectural & Engineering Framework for Tri-Tower Air Defense Clusters
+            <span className="text-[11px] font-mono text-slate-400 print:text-slate-500 block" dir="ltr">
+              Project Pylon-Flak Bastion: Unofficial Conceptual Engineering Proposal & Preliminary Estimates
             </span>
           </div>
 
           <div className="text-right sm:text-left text-xs font-mono space-y-1 bg-slate-900 print:bg-slate-100 p-3 rounded-lg border border-slate-800 print:border-slate-300">
-            <div><strong>رقم الوثيقة:</strong> KSA-MOD-PYLON-FLAK-2026-REV3</div>
-            <div><strong>تاريخ الاعتماد:</strong> {new Date().toLocaleDateString("ar-SA")}</div>
+            <div><strong>مرجع المبادرة:</strong> PYLON-FLAK-CONCEPT-2026</div>
+            <div><strong>تاريخ الإصدار:</strong> {new Date().toLocaleDateString("ar-SA")}</div>
             <div className="text-emerald-400 print:text-emerald-700 font-bold">
-              مقدم المبادرة: فهد خالد الغامدي - الهيئة الملكية - المدينة الاقتصادية
+              مقدم المبادرة: أ. فهد خالد سعيد الغامدي
             </div>
           </div>
+        </div>
+
+        {/* Engineering Framing Disclaimer Banner */}
+        <div className="p-3.5 rounded-xl bg-amber-950/30 print:bg-amber-50 border border-amber-500/40 print:border-amber-400 text-xs text-amber-200 print:text-slate-800 leading-relaxed">
+          <strong className="text-amber-300 print:text-amber-900">تأطير الفرضيات الهندسية:</strong> تُقدَّم أرقام أحمال المنصات (+30 طناً) ومفهوم الاستجرار الحثي لليزر عالي الطاقة (50–100 kW) على أبراج النقل القائمة في هذه الوثيقة بوصفها{" "}
+          <strong className="text-white print:text-black">«تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك»</strong>{" "}
+          مع مهندسي الجهات الدفاعية والشركة السعودية للكهرباء للتحقق من الأحمال التصميمية للأبراج ومعايير موثوقية الشبكة الوطنية قبل أي تبنٍّ عملي.
         </div>
 
         {/* Section: Interactive CAD Visual Blueprint Schematics */}
@@ -491,7 +499,7 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
                 </thead>
                 <tbody className="divide-y divide-slate-800/60 print:divide-slate-200 text-slate-300 print:text-black font-mono text-[11px]">
                   <tr>
-                    <td className="py-2 px-3 font-sans font-medium text-white print:text-black">رادار 4D AESA مصفف وقبة الحماية + EO/IR Mast</td>
+                    <td className="py-2 px-3 font-sans font-medium text-white print:text-black">رادار مصفوفي 4D AESA وقبة الحماية + EO/IR Mast</td>
                     <td className="py-2 px-3 text-emerald-400 print:text-black font-bold">4.50 طن</td>
                     <td className="py-2 px-3 font-sans">قمة البرج 1 (ارتفاع 110م)</td>
                     <td className="py-2 px-3 font-sans">تخميد جيروسكوبي متوازن</td>
@@ -525,11 +533,11 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
                     <td className="py-2 px-3 font-sans">نقل مباشر لعزم الإطلاق إلى الصخور</td>
                   </tr>
                   <tr className="bg-slate-900/80 print:bg-slate-100 font-bold">
-                    <td className="py-2.5 px-3 font-sans text-white print:text-black">إجمالي الوزن الساكن الكلي (Total Dead Load)</td>
+                    <td className="py-2.5 px-3 font-sans text-white print:text-black">إجمالي الوزن الساكن التقديري (Estimated Dead Load)</td>
                     <td className="py-2.5 px-3 text-emerald-400 print:text-emerald-700 text-xs">
                       {totalDeadLoad} طن
                     </td>
-                    <td className="py-2.5 px-3 font-sans" colSpan={2}>ضمن حدود الأمان الإنشائي (معامل أمان 2.45 مطابق لـ SBC 301)</td>
+                    <td className="py-2.5 px-3 font-sans" colSpan={2}>تقدير مفهومي أولي قابل للدراسة والاختبار المشترك مع مهندسي الأبراج والشركة السعودية للكهرباء</td>
                   </tr>
                 </tbody>
               </table>
@@ -546,24 +554,24 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
-              <div className="p-3 bg-slate-900 print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-1">
-                <strong className="text-white print:text-black block">1. رافعات هيدروليكية مجنزرة 160 طن:</strong>
-                <p className="text-slate-400 print:text-slate-700 text-[11px] leading-relaxed">
+              <div className="p-3.5 bg-[#0B1221] print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-1.5">
+                <strong className="text-white print:text-black block">1. رافعات هيدروليكية مجنزرة بقدرة 160 طناً:</strong>
+                <p className="text-slate-300 print:text-slate-700 text-xs leading-relaxed">
                   رافعات تضاريس وعرة (All-Terrain) بذراع تلسكوبي بطول 135 متراً مع أنظمة تحكم دقيقة لرفع المنصات العلوية وتثبيتها دون ملامسة كابلات الكهرباء.
                 </p>
               </div>
 
-              <div className="p-3 bg-slate-900 print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-1">
+              <div className="p-3.5 bg-[#0B1221] print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-1.5">
                 <strong className="text-white print:text-black block">2. حفارات أوتاد صخرية هيدروليكية:</strong>
-                <p className="text-slate-400 print:text-slate-700 text-[11px] leading-relaxed">
-                  حفارات دوارة قادرة على حفر ثقوب بعمق 18 متراً وقطر 600 ملم في الصخور النارية الغرانيتية لحقن الخرسانة المسلحة C40 المقاومة للأملاح.
+                <p className="text-slate-300 print:text-slate-700 text-xs leading-relaxed">
+                  حفارات دوارة قادرة على حفر ثقوب بعمق 18 متراً وقطر 600 ملم في الصخور النارية الجرانيتية لحقن الخرسانة المسلحة C40 المقاومة للأملاح.
                 </p>
               </div>
 
-              <div className="p-3 bg-slate-900 print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-1">
+              <div className="p-3.5 bg-[#0B1221] print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-1.5">
                 <strong className="text-white print:text-black block">3. أجهزة معايرة ليزرية ثلاثية الأبعاد:</strong>
-                <p className="text-slate-400 print:text-slate-700 text-[11px] leading-relaxed">
-                  محطات رصد مساحي Total Station بصرية ليزرية لضبط أفقية المنصة العسكرية والقواعد الممتصة للصدمات بدقة كسر المليمتر (±0.05 ملم).
+                <p className="text-slate-300 print:text-slate-700 text-xs leading-relaxed">
+                  محطات رصد مساحي Total Station بصرية ليزرية لضبط أفقية المنصة العسكرية والقواعد الممتصة للصدمات بدقة كسر الملليمتر (±0.05 ملم).
                 </p>
               </div>
             </div>
@@ -579,23 +587,23 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-              <div className="p-3.5 bg-slate-900 print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-1.5">
+              <div className="p-4 bg-[#0B1221] print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-2">
                 <strong className="text-white print:text-black block">مواصفات تشتيت تيار الصواعق (Lightning Dissipation):</strong>
-                <ul className="list-disc list-inside space-y-1 text-slate-300 print:text-slate-800 text-[11px] pr-2">
+                <ul className="list-disc list-inside space-y-1.5 text-slate-200 print:text-slate-800 text-xs pr-2">
                   <li>سعة تحمل تيار صاعقة مباشر: حتى <strong>250 كيلو أمبير (250 kA)</strong> بموجة 10/350 µs.</li>
                   <li>رؤوس تفريغ شحنات أيونية مبكرة (CTS / ESE) تمنع تراكم الجهد الصاعق بنسبة 90%.</li>
-                  <li>مسارات تفريغ نحاسية مجدولة بمقطع <strong>95 ملم²</strong> معزولة ببوليمير فائق مقاوم لـ 500kV.</li>
+                  <li>مسارات تفريغ نحاسية مجدولة بمقطع <strong>95 ملم²</strong> معزولة ببوليمر فائق مقاوم لـ 500kV.</li>
                   <li>مقاومة شبكة التأريض الشعاعية: <strong>أقل من 0.8 أوم</strong> مدعومة بآبار كيميائية إلكتروليتية.</li>
                 </ul>
               </div>
 
-              <div className="p-3.5 bg-slate-900 print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-1.5">
+              <div className="p-4 bg-[#0B1221] print:bg-slate-50 rounded-lg border border-slate-800 print:border-slate-300 space-y-2">
                 <strong className="text-white print:text-black block">العزل الكهرومغناطيسي وحجب النبضة (EMP Shielding):</strong>
-                <ul className="list-disc list-inside space-y-1 text-slate-300 print:text-slate-800 text-[11px] pr-2">
-                  <li>قفص فاراداي مزدوج بحماية <strong>MIL-STD-188-125</strong> لعزل حواسب إطلاق النار والرادار.</li>
-                  <li>تغليف حواسب التوجيه بصفائح <strong>Mu-Metal</strong> نفاذة تحجب الحقول الحثية لخطوط 380,000V.</li>
+                <ul className="list-disc list-inside space-y-1.5 text-slate-200 print:text-slate-800 text-xs pr-2">
+                  <li>قفص فاراداي مزدوج بحماية <strong>MIL-STD-188-125</strong> لعزل حواسيب إطلاق النار والرادار.</li>
+                  <li>تغليف حواسيب التوجيه بصفائح <strong>Mu-Metal</strong> نفاذة تحجب الحقول الحثية لخطوط 380,000V.</li>
                   <li>كابلات ربط بيانات من الألياف الزجاجية العازلة تماماً (Dielectric Fiber-Optic 100 Gbps).</li>
-                  <li>مرشحات ترشيح فائقة (EMI Filters) تمنع أي ارتداد تيار عبر المولدات الكهربائية.</li>
+                  <li>مرشحات تداخل كهرومغناطيسي فائقة (EMI Filters) تمنع أي ارتداد تيار عبر المولدات الكهربائية.</li>
                 </ul>
               </div>
             </div>
@@ -639,11 +647,11 @@ export default function PrintDossierView({ towerThreeChoice }: PrintDossierViewP
           </div>
         )}
 
-        {/* Document Footer Endorsement */}
+        {/* Document Footer Attribution */}
         <div className="border-t border-slate-800 print:border-slate-400 pt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 print:text-slate-600 gap-2">
-          <span>المخطط مطابق لمعايير الهيئة العليا للأمن الصناعي (HCIS) والكود السعودي (SBC 301)</span>
+          <span>مبادرة بحثية ومفهوم هندسي مقترح غير رسمي · تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك</span>
           <span className="font-bold text-emerald-400 print:text-black">
-            مقدم المبادرة: فهد خالد الغامدي - الهيئة الملكية - المدينة الاقتصادية
+            مقدم المبادرة: أ. فهد خالد سعيد الغامدي
           </span>
         </div>
       </div>

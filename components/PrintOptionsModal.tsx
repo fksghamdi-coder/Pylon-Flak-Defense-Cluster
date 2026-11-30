@@ -48,11 +48,11 @@ export default function PrintOptionsModal({
     {
       id: "full_dossier" as PrintOptionType,
       title: "1. وثيقة المخطط الهندسي التنفيذي الشامل (Full Engineering Dossier)",
-      subtitle: "المستند الرسمي الكامل المتضمن المخططات الهندسية ومقطع الأساسات والعمود المركزي",
+      subtitle: "المستند المفاهيمي الكامل المتضمن المخططات الهندسية ومقطع الأساسات والعمود المركزي",
       icon: FileText,
       badge: "الخيار الأوسع والأشمل",
       badgeColor: "bg-emerald-950 text-emerald-300 border-emerald-700",
-      description: "تقرير هندسي مفصل يتضمن مقطع CAD للبرج، مقطع تفصيلي للعمود المركزي وتثبيت الأوتاد في الصخور (-18م)، جدول توزيع الأوزان (Mass Budget)، امتصاص الصدمات 88%، ومسارات التأريض 380kV.",
+      description: "تقرير هندسي مفصل يتضمن مقطع CAD للبرج، ومقطعاً تفصيلياً للعمود المركزي وتثبيت الأوتاد في الصخور (-18م)، وجدول توزيع الأوزان (Mass Budget)، وامتصاص الصدمات 88%، ومسارات التأريض 380kV.",
     },
     {
       id: "structural_cad" as PrintOptionType,
@@ -61,7 +61,7 @@ export default function PrintOptionsModal({
       icon: Layers,
       badge: "مخطط إنشائي CAD",
       badgeColor: "bg-sky-950 text-sky-300 border-sky-700",
-      description: "مخطط معماري يركز على مسقط المنصة 4,200×4,200 ملم، العمود الفولاذي المركزي 450 ملم بسماكة 28 ملم، خلوص العزل الكهربائي 8.5م، وشبكة الأوتاد الصخرية 18 متراً مع الخرسانة C40.",
+      description: "مخطط معماري يركز على مسقط المنصة 4,200×4,200 ملم، والعمود الفولاذي المركزي 450 ملم بسماكة 28 ملم، وخلوص العزل الكهربائي 8.5م، وشبكة الأوتاد الصخرية 18 متراً مع الخرسانة C40.",
     },
     {
       id: "bill_of_materials" as PrintOptionType,
@@ -70,7 +70,7 @@ export default function PrintOptionsModal({
       icon: Wrench,
       badge: "جداول الحصر والكميات",
       badgeColor: "bg-amber-950 text-amber-300 border-amber-700",
-      description: "قائمة تفصيلية للمواد: فولاذ Hardox 500، سبائك التيتانيوم Ti-6Al-4V، خرسانة C40 المقاومة للكبريتات، رافعات تلسكوبية 160 طن، حفارات صخرية، ومحطات ليزر Total Station.",
+      description: "قائمة تفصيلية للمواد: فولاذ Hardox 500، وسبائك التيتانيوم Ti-6Al-4V، وخرسانة C40 المقاومة للكبريتات، ورافعات تلسكوبية بقدرة 160 طناً، وحفارات صخرية، ومحطات ليزر Total Station.",
     },
     {
       id: "executive_brief" as PrintOptionType,
@@ -220,8 +220,8 @@ export default function PrintOptionsModal({
           <div className="bg-emerald-950/40 border border-emerald-800/60 p-3 rounded-xl flex items-start gap-2.5 text-xs text-emerald-300">
             <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
             <div className="space-y-0.5">
-              <span className="font-bold block">مخطط تفصيلي معتمد للعمود المركزي والأساسات الصخرية:</span>
-              <p className="text-[11px] text-emerald-400/90 leading-relaxed">
+              <span className="font-bold block">مخطط تفصيلي مقترح للعمود المركزي والأساسات الصخرية:</span>
+              <p className="text-[11px] text-emerald-300/95 leading-relaxed">
                 يتضمن المستند مقطع CAD داخلي للعمود الفولاذي (قطر 450 ملم، سماكة 28 ملم من سبائك التيتانيوم Ti-6Al-4V وفولاذ S355)، وتثبيت أوتاد الصخور العميقة (-18.0 متراً) بخرسانة C40 مع مسار تصريف قوى الارتداد (320 kN) وشبكة التأريض (&lt; 0.8 أوم).
               </p>
             </div>
@@ -233,12 +233,12 @@ export default function PrintOptionsModal({
           <div className="flex items-center gap-2 w-full sm:w-auto justify-end">
             <button
               onClick={handleDownloadPDF}
-              className={`px-5 py-2.5 rounded-xl font-bold text-xs transition-all flex items-center gap-2 shadow-md ${
+              className={`px-5 py-2.5 rounded-xl font-bold text-xs transition-all flex items-center gap-2 shadow-md cursor-pointer ${
                 pdfDownloaded
                   ? "bg-emerald-600 text-white"
                   : "bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-slate-950"
               }`}
-              title="توليد وتنزيل ملف PDF رسمي مباشر"
+              title="توليد وتنزيل ملف PDF للتصور المقترح"
             >
               {pdfDownloaded ? <Check className="w-4 h-4" /> : <Download className="w-4 h-4" />}
               <span>{pdfDownloaded ? "تم تحميل PDF!" : "تحميل ملف PDF (.pdf)"}</span>
@@ -413,10 +413,10 @@ function generatePrintableHTML(
       margin: 12mm;
     }
     body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-family: 'IBM Plex Sans Arabic', 'Cairo', 'Segoe UI', Tahoma, sans-serif;
       color: #0f172a;
       background: #ffffff;
-      line-height: 1.5;
+      line-height: 1.6;
       font-size: 10.5pt;
       margin: 0;
       padding: 10px;
@@ -433,8 +433,7 @@ function generatePrintableHTML(
       font-size: 8.5pt;
       font-weight: bold;
       color: #047857;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0;
     }
     .title {
       font-size: 16pt;
@@ -530,16 +529,19 @@ function generatePrintableHTML(
 <body>
   <div class="header">
     <div>
-      <div class="badge">المملكة العربية السعودية · دراسة أكاديمية وهندسية تخصصية معتمدة</div>
-      <div class="title">المشروع الوطني الاستراتيجي لحصون الدفاع الجوي الشبكية</div>
-      <div class="subtitle">المخطط الهيكلي والمواصفات التنفيذية الشاملة على خطوط الضغط العالي (380kV / 500kV)</div>
+      <div class="badge">مبادرة بحثية ومفهوم هندسي مقترح غير رسمي</div>
+      <div class="title">مقترح حصون الدفاع الجوي الشبكية: التصور الهندسي الأولي</div>
+      <div class="subtitle">تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك حول الدمج مع خطوط الضغط العالي (380kV / 500kV) أو الصواري المخصصة</div>
     </div>
     <div class="meta-box">
-      <div><strong>رقم الوثيقة:</strong> KSA-MOD-PYLON-2026-REV3</div>
+      <div><strong>مرجع المبادرة:</strong> PYLON-FLAK-CONCEPT-2026</div>
       <div><strong>تاريخ الطباعة:</strong> ${dateStr}</div>
-      <div><strong>التصنيف:</strong> دراسة هندسية محمية</div>
-      <div><strong>المبادر:</strong> فهد خالد الغامدي - الهيئة الملكية</div>
+      <div><strong>الطبيعة:</strong> مبادرة بحثية مقترحة غير رسمية</div>
+      <div><strong>مقدم المبادرة:</strong> أ. فهد خالد سعيد الغامدي</div>
     </div>
+  </div>
+  <div class="card" style="background:#fffbeb; border-color:#f59e0b; margin-bottom:12px; font-size:8.5pt;">
+    <strong>تأطير الفرضيات الهندسية:</strong> تُقدَّم أحمال المنصات (+30 طناً) ومفهوم الاستجرار الحثي لليزر عالي الطاقة (50–100 kW) على أبراج النقل القائمة في هذه الأوراق كـ<strong>«تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك»</strong> مع المهندسين المختصين والشركة السعودية للكهرباء للتحقق من الأحمال التصميمية وموثوقية الشبكة.
   </div>
 
   ${config.include3DViews ? `
@@ -586,7 +588,7 @@ function generatePrintableHTML(
     </thead>
     <tbody>
       <tr>
-        <td><strong>رادار 4D AESA ومستشعر EO/IR المبرد</strong></td>
+        <td><strong>رادار 4D AESA ومستشعر EO/IR المبرّد</strong></td>
         <td class="highlight">4.50 طن</td>
         <td>قمة البرج الأول (منسوب +110م)</td>
         <td>تخميد جيروسكوبي متوازن محوري</td>
@@ -616,9 +618,9 @@ function generatePrintableHTML(
         <td>نقل عزم الانحناء مباشرة إلى الصخور</td>
       </tr>
       <tr style="background:#f1f5f9; font-weight:bold;">
-        <td>إجمالي الوزن الساكن الكلي (Total Static Load)</td>
+        <td>إجمالي الوزن الساكن التقديري (Estimated Static Load)</td>
         <td class="highlight">${totalDeadLoad} طن</td>
-        <td colspan="2">مطابق لمعايير الكود السعودي SBC 301 ومعايير HCIS (معامل أمان 2.45)</td>
+        <td colspan="2">تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك للتحقق من الأحمال التصميمية للأبراج</td>
       </tr>
     </tbody>
   </table>
@@ -661,17 +663,17 @@ function generatePrintableHTML(
       <ul style="margin:4px 0; padding-right:16px; font-size:8.5pt;">
         <li>سعة صواعق مباشرة حتى <strong>250 kA</strong> بموجة قياسية 10/350 µs.</li>
         <li>رؤوس تفريغ شحنات مبكرة (CTS / ESE) تمنع ضربات الصواعق 90%.</li>
-        <li>مسارات تفريغ نحاسية 95 ملم² معزولة ببوليمير فائق 500kV.</li>
+        <li>مسارات تفريغ نحاسية 95 ملم² معزولة ببوليمر فائق 500kV.</li>
         <li>مقاومة شبكة التأريض الشعاعية: <strong>&lt; 0.8 أوم</strong> بآبار إلكتروليتية.</li>
       </ul>
     </div>
     <div class="card">
       <strong style="color:#064e3b; font-size:9.5pt;">العزل الكهرومغناطيسي وحجب النبضة (EMP):</strong>
       <ul style="margin:4px 0; padding-right:16px; font-size:8.5pt;">
-        <li>قفص فاراداي مزدوج <strong>MIL-STD-188-125</strong> لحماية حواسب النيران.</li>
+        <li>قفص فاراداي مزدوج <strong>MIL-STD-188-125</strong> لحماية حواسيب النيران.</li>
         <li>صفائح <strong>Mu-Metal</strong> لعزل حقول الجهد 380,000V المغناطيسية.</li>
         <li>كابلات ألياف زجاجية عازلة تماماً (OPGW Dielectric 100 Gbps).</li>
-        <li>مرشحات ترشيح فائقة (EMI Filters) تمنع التيارات العكسية.</li>
+        <li>مرشحات تداخل كهرومغناطيسي فائقة (EMI Filters) تمنع التيارات العكسية.</li>
       </ul>
     </div>
   </div>
@@ -679,7 +681,7 @@ function generatePrintableHTML(
   <h2>7. الآلات الثقيلة ومعدات البناء والتركيب</h2>
   <div class="grid-3">
     <div class="card">
-      <strong style="font-size:9pt; color:#0f172a;">1. رافعات هيدروليكية 160 طن:</strong>
+      <strong style="font-size:9pt; color:#0f172a;">1. رافعات هيدروليكية 160 طناً:</strong>
       <p style="font-size:8pt; color:#475569; margin:3px 0;">
         رافعات تضاريس وعرة بذراع تلسكوبي 135 متراً لرفع المنصات العلوية وتثبيتها دون لمس الكابلات.
       </p>
@@ -699,9 +701,9 @@ function generatePrintableHTML(
   </div>
 
   <div class="footer">
-    <div>المخطط مطابق لمعايير الهيئة العليا للأمن الصناعي (HCIS) والكود السعودي SBC 301</div>
-    <div>مقدم المبادرة: فهد خالد الغامدي - الهيئة الملكية - المدينة الاقتصادية</div>
-    <div>الاعتماد الرسمي: دراسة هندسية معتمدة للتنفيذ 2026</div>
+    <div>مبادرة بحثية ومفهوم هندسي مقترح غير رسمي</div>
+    <div>مقدم المبادرة: أ. فهد خالد سعيد الغامدي</div>
+    <div>تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك</div>
   </div>
 </body>
 </html>
@@ -713,14 +715,15 @@ function generateDossierText(option: PrintOptionType, towerThreeChoice: string):
   const totalDeadLoad = (4.5 + 8.1 + tower3Weight + 14.8 + 6.2).toFixed(1);
 
   return `===============================================================
-المشروع الوطني الاستراتيجي لحصون الدفاع الجوي الشبكية
-وثيقة المخطط الهندسي والمواصفات التنفيذية الشاملة
-رمز الوثيقة: KSA-MOD-PYLON-FLAK-2026-REV3
+مبادرة بحثية ومفهوم هندسي مقترح غير رسمي - حصون الدفاع الجوي الشبكية
+وثيقة التصور الهندسي والتقديرات المفهومية الأولية
+مرجع المبادرة: PYLON-FLAK-CONCEPT-2026
 التاريخ: ${new Date().toLocaleDateString("ar-SA")}
-مقدم المبادرة: فهد خالد الغامدي - الهيئة الملكية - المدينة الاقتصادية
+مقدم المبادرة: أ. فهد خالد سعيد الغامدي
 ===============================================================
+تنويه منهجي: أحمال المنصات (+30 طناً) ومفهوم الاستجرار الحثي لليزر عالي الطاقة (50–100 kW) هي تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك مع المهندسين المختصين والشركة السعودية للكهرباء.
 
-1. الأبعاد والمقاسات الهندسية:
+1. الأبعاد والمقاسات المقترحة (تقديرات مفهومية أولية):
 - أبعاد المنصة القتالية العلوية: 4,200 ملم × 4,200 ملم (مربعة مصفحة)
 - سماكة التدريع: 18 ملم فولاذ Hardox 500 المقسى (إجهاد خضوع 1,500 MPa)
 - ارتفاع حواجز الحماية: 1,400 ملم مائلة بزاوية 12° لتشتيت الرادار
@@ -730,12 +733,12 @@ function generateDossierText(option: PrintOptionType, towerThreeChoice: string):
 - مواصفات الخرسانة: قطر 600 ملم خرسانة C40 مسلحة مقاومة للكبريتات
 
 2. جدول الأوزان والأحمال الإنشائية الكلية (Mass Budget):
-- البرج 1 (رادار 4D AESA + مستشعر EO/IR المبرد): 4.50 طن
+- البرج 1 (رادار 4D AESA + مستشعر EO/IR المبرّد): 4.50 طن
 - البرج 2 (رشاش ثنائي 35 ملم موجه ليزرياً): 8.10 طن
 - البرج 3 (${towerThreeChoice}): ${tower3Weight.toFixed(2)} طن
 - المنصات الفولاذية والمخمدات الهيدروليكية: 14.80 طن
 - العمود المركزي وقواعد التثبيت: 6.20 طن
-- إجمالي الوزن الساكن الكلي: ${totalDeadLoad} طن (معامل أمان 2.45 مطابق لـ SBC 301 و HCIS)
+- إجمالي الوزن الساكن التقديري: ${totalDeadLoad} طن (تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك)
 
 3. تخميد الارتداد والصواعق والعزل الكهربائي:
 - كفاءة التخميد الهيدروليكي: 88% امتصاص لقوة الدفع اللحظية 320 kN
@@ -747,7 +750,7 @@ function generateDossierText(option: PrintOptionType, towerThreeChoice: string):
 4. مقاومة الرياح والآلات الثقيلة:
 - مقاومة الرياح القصوى: 180 كم/س (عزم انحناء 410 kN.m)
 - أقصى تأرجح مسموح للمنصة: أقل من 11.0 ملم
-- الرافعات المطلوبة: رافعات هيدروليكية مجنزرة 160 طن بذراع 135 متراً
+- الرافعات المطلوبة: رافعات هيدروليكية مجنزرة 160 طناً بذراع 135 متراً
 - أجهزة المعايرة: محطات رصد ليزري Total Station بدقة ±0.05 ملم
 ===============================================================`;
 }

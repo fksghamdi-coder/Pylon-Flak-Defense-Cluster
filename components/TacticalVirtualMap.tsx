@@ -31,10 +31,10 @@ export const facilityPresets: FacilityLocation[] = [
     name: "ميناء الصناعات الأساسية والتحويلية",
     subName: "الواجهة البحرية الساحلية - البحر الأحمر",
     region: "القطاع الساحلي الاستراتيجي",
-    description: "حماية ملاحية شاملة للأرصفة البحرية، محطات تصدير البتروكيماويات، ومحطات تحلية المياه ضد الصواريخ الجوالة المضادة للسفن والمسيرات الانتحارية الساحلية.",
+    description: "حماية ملاحية شاملة للأرصفة البحرية، ومحطات تصدير البتروكيماويات، ومحطات تحلية المياه ضد الصواريخ الجوالة المضادة للسفن والمسيّرات الانتحارية الساحلية.",
     threatDirections: [
       { angle: 270, label: "القطاع البحري المفتوح (البحر الأحمر)", threatType: "صواريخ جوالة كاشطة لسطح البحر", elevationDeg: 3 },
-      { angle: 320, label: "المسار الساحلي المنخفض", threatType: "زوارق مسيرة ودرونز تحليق بطيء", elevationDeg: 5 },
+      { angle: 320, label: "المسار الساحلي المنخفض", threatType: "زوارق مسيّرة ودرونز تحليق بطيء", elevationDeg: 5 },
       { angle: 45, label: "الممرات الجبلية الوعرة", threatType: "مقذوفات تكتيكية موجهة تتبع التضاريس", elevationDeg: 18 },
     ],
     strategicImportance: "بوابة لوجستية وصناعية كبرى لرؤية 2030 تربط خطوط الملاحة ومحطات التكرير الدولية.",
@@ -62,7 +62,7 @@ export const facilityPresets: FacilityLocation[] = [
     description: "تأمين مخاريط الهبوط والإقلاع للطائرات الاعتراضية، حظائر الصيانة المصفحة (HAS)، ومستودعات الوقود ضد الصواريخ الموجهة ذات الرؤوس الفردية.",
     threatDirections: [
       { angle: 310, label: "محور الاقتراب التكتيكي المنخفض", threatType: "صواريخ كروز شبحية منخفضة جداً", elevationDeg: 4 },
-      { angle: 130, label: "المسار الجوي المفتوح", threatType: "أسراب مسيرات تشبعية متزامنة", elevationDeg: 12 },
+      { angle: 130, label: "المسار الجوي المفتوح", threatType: "أسراب مسيّرات تشبعية متزامنة", elevationDeg: 12 },
     ],
     strategicImportance: "قاعدة السيادة الجوية لحماية الأجواء الوطنية للمملكة واعتراض الأهداف المعادية.",
     baseAltitudeM: 18,
@@ -72,9 +72,9 @@ export const facilityPresets: FacilityLocation[] = [
     name: "مجمع المصفاة الوطنية للبترول ومرافق الطاقة الاستراتيجية",
     subName: "مجمع تكرير 400,000 برميل يومياً ومستودعات الخام والغاز",
     region: "المدينة الاقتصادية المتقدمة",
-    description: "حماية أبراج التقطير الحساسة، مستودعات تخزين الغاز المسال، وخزانات النفط الخام الاستراتيجية لمنع أي شلل في الإمدادات النفطية الوطنية.",
+    description: "حماية أبراج التقطير الحساسة، ومستودعات تخزين الغاز المسال، وخزانات النفط الخام الاستراتيجية لمنع أي شلل في الإمدادات النفطية الوطنية.",
     threatDirections: [
-      { angle: 285, label: "المسار الساحلي الغربي", threatType: "مسيرات بعيدة المدى وصواريخ موجهة", elevationDeg: 6 },
+      { angle: 285, label: "المسار الساحلي الغربي", threatType: "مسيّرات بعيدة المدى وصواريخ موجهة", elevationDeg: 6 },
       { angle: 25, label: "المحور الشمالي الصحراوي", threatType: "هجمات تشبعية متعددة الاتجاهات", elevationDeg: 22 },
     ],
     strategicImportance: "ركيزة الطاقة الكبرى التي تمد المناطق بالمشتقات المكررة والكهرباء.",
@@ -1773,7 +1773,7 @@ export default function TacticalVirtualMap() {
       newThreats = [
         {
           id: "threat-drone-1",
-          name: "مسيرة انتحارية 1 (Shahed-136)",
+          name: "مسيّرة انتحارية 1 (Shahed-136)",
           type: "drone_swarm",
           x: -80,
           y: -40,
@@ -1788,7 +1788,7 @@ export default function TacticalVirtualMap() {
         },
         {
           id: "threat-drone-2",
-          name: "مسيرة انتحارية 2 (Shahed-136)",
+          name: "مسيّرة انتحارية 2 (Shahed-136)",
           type: "drone_swarm",
           x: -82,
           y: 20,
@@ -1803,7 +1803,7 @@ export default function TacticalVirtualMap() {
         },
         {
           id: "threat-drone-3",
-          name: "مسيرة انتحارية 3 (Shahed-136)",
+          name: "مسيّرة انتحارية 3 (Shahed-136)",
           type: "drone_swarm",
           x: 65,
           y: -65,
@@ -1818,7 +1818,7 @@ export default function TacticalVirtualMap() {
         },
       ];
       setSimAuditLogs((prev) => [
-        "⚠️ إنذار تشبع: رصد هجوم سرب مسيرات انتحارية متعدد الاتجاهات.",
+        "إنذار تشبع: رصد هجوم سرب مسيّرات انتحارية متعدد الاتجاهات.",
         ...prev.slice(0, 8),
       ]);
     } else if (simScenario === "ballistic_dive") {
@@ -1988,7 +1988,7 @@ export default function TacticalVirtualMap() {
       newThreats = [
         {
           id: `threat-drone-1-${Date.now()}`,
-          name: "مسيرة انتحارية 1 (Shahed-136)",
+          name: "مسيّرة انتحارية 1 (Shahed-136)",
           type: "drone_swarm",
           x: -80,
           y: -40,
@@ -2003,7 +2003,7 @@ export default function TacticalVirtualMap() {
         },
         {
           id: `threat-drone-2-${Date.now()}`,
-          name: "مسيرة انتحارية 2 (Shahed-136)",
+          name: "مسيّرة انتحارية 2 (Shahed-136)",
           type: "drone_swarm",
           x: -82,
           y: 20,
@@ -2018,7 +2018,7 @@ export default function TacticalVirtualMap() {
         },
         {
           id: `threat-drone-3-${Date.now()}`,
-          name: "مسيرة انتحارية 3 (Shahed-136)",
+          name: "مسيّرة انتحارية 3 (Shahed-136)",
           type: "drone_swarm",
           x: 65,
           y: -65,
@@ -3473,7 +3473,7 @@ export default function TacticalVirtualMap() {
                 className="bg-slate-900 border border-slate-700 rounded px-2.5 py-1 text-white text-xs"
               >
                 <option value="cruise_missile">صاروخ كروز منخفض يستغل الأودية (Terrain Masking)</option>
-                <option value="drone_swarm">سرب مسيرات انتحارية متعدد الاتجاهات (Swarm Saturation)</option>
+                <option value="drone_swarm">سرب مسيّرات انتحارية متعدد الاتجاهات (Swarm Saturation)</option>
                 <option value="ballistic_dive">مقذوف باليستي تكتيكي انقضاضي بزاوية 65°</option>
                 <option value="sea_skimmer">صاروخ بحري كاشط للأمواج على ارتفاع 6م</option>
               </select>
@@ -3880,7 +3880,7 @@ export default function TacticalVirtualMap() {
       {/* Modal: Add Defense Unit Drawer */}
       {showAddModal && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-slate-900 border border-slate-750 rounded-2xl max-w-lg w-full p-6 space-y-5 shadow-2xl">
+          <div className="bg-[#0B1221] border border-slate-700 rounded-2xl max-w-lg w-full p-6 space-y-5 shadow-2xl">
             <div className="flex items-center justify-between border-b border-slate-800 pb-3">
               <h3 className="text-lg font-bold font-display text-white flex items-center gap-2">
                 <Plus className="w-5 h-5 text-emerald-400" />

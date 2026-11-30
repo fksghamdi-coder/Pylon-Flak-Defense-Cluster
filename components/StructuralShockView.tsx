@@ -67,11 +67,11 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
             <h2 className="text-xl sm:text-2xl font-bold font-display text-white">
               القواعد الإنشائية المرنة وممتصات الصدمات والحركة الديناميكية
             </h2>
-            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+            <p className="text-slate-200 text-sm leading-relaxed">
               إن التحدي الهندسي الأكبر عند تثبيت مدافع رشاشة ثنائية عيار 35 ملم ورادارات حساسة على أبراج الضغط العالي
-              هو أن هذه الأبراج صُممت لحمل كابلات الكهرباء وقوى الشد الساكنة فقط. تم ابتكار قواعد تثبيت هيدروليكية وإيلاستوميرية
-              متطورة قابلة للتعديل ذات حركة ديناميكية تمتص <strong className="text-emerald-400">88% من قوى الارتداد الميكانيكي</strong> وتمنع
-              وصول أي صدمات أو تشوهات للهيكل الفولاذي أو أسلاك الكهرباء.
+              هو أن هذه الأبراج صُممت لحمل كابلات الكهرباء وقوى الشد الساكنة فقط. لذلك يقترح التصور قواعد تثبيت هيدروليكية ومرنة (إيلاستومرية)
+              قابلة للتعديل ذات حركة ديناميكية تمتص تقديرياً <strong className="text-emerald-400">88% من قوى الارتداد الميكانيكي</strong> وتحدّ من
+              وصول الصدمات أو التشوهات إلى الهيكل الفولاذي أو أسلاك الكهرباء.
             </p>
           </div>
 
@@ -115,7 +115,7 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
               <rect x="50" y="270" width="400" height="40" fill="#0f172a" stroke="#334155" strokeWidth="2" />
               <text x="250" y="295" fill="#64748b" fontSize="10" textAnchor="middle">خرسانة مسلحة وأوتاد صخرية بعمق 18 متراً</text>
 
-              {/* Adjustable Leveling Base Screws (قواعد تسوية مرنة وقابلة للتعديل) */}
+              {/* Adjustable Leveling Base Screws (قواعد تسوية مرنة قابلة للتعديل) */}
               <rect x="80" y="250" width="30" height="20" fill="#334155" stroke="#475569" strokeWidth="1" />
               <line x1="95" y1="240" x2="95" y2="265" stroke="#94a3b8" strokeWidth="4" />
               <rect x="390" y="250" width="30" height="20" fill="#334155" stroke="#475569" strokeWidth="1" />
@@ -178,46 +178,46 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
 
           {/* Test Controls & Quantitative Live Metrics */}
           <div className="mt-4 pt-3 border-t border-slate-800 space-y-3">
-            <div className="grid grid-cols-3 gap-2 text-center">
-              <div className="p-2 bg-slate-900 rounded-lg border border-slate-800">
-                <span className="text-slate-400 text-xs block">قوة الارتداد القصوى:</span>
+            <div className="grid grid-cols-3 gap-2.5 text-center">
+              <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800">
+                <span className="text-slate-300 text-xs block">قوة الارتداد القصوى:</span>
                 <span className={`text-base font-bold font-mono ${isDampingActive ? "text-emerald-400" : "text-red-400"}`}>
                   {isDampingActive ? "38.4 kN" : "320.0 kN"}
                 </span>
-                <span className="text-[10px] text-slate-500 block">{isDampingActive ? "تخفيض 88%" : "خطر تشوه الفولاذ"}</span>
+                <span className="text-[11px] text-slate-400 block">{isDampingActive ? "تخفيض 88%" : "خطر إجهاد الفولاذ"}</span>
               </div>
 
-              <div className="p-2 bg-slate-900 rounded-lg border border-slate-800">
-                <span className="text-slate-400 text-xs block">أقصى إزاحة للهيكل:</span>
+              <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800">
+                <span className="text-slate-300 text-xs block">أقصى إزاحة للهيكل:</span>
                 <span className={`text-base font-bold font-mono ${swayDisplacement > 50 ? "text-red-400" : "text-emerald-400"}`}>
                   {swayDisplacement} ملم
                 </span>
-                <span className="text-[10px] text-slate-500 block">{swayDisplacement <= 15 ? "ضمن الحدود الآمنة" : "تجاوز حد الخطر"}</span>
+                <span className="text-[11px] text-slate-400 block">{swayDisplacement <= 15 ? "ضمن الحدود الآمنة" : "تجاوز حد الخطر"}</span>
               </div>
 
-              <div className="p-2 bg-slate-900 rounded-lg border border-slate-800">
-                <span className="text-slate-400 text-xs block">زمن تلاشي التذبذب:</span>
+              <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800">
+                <span className="text-slate-300 text-xs block">زمن تلاشي التذبذب:</span>
                 <span className={`text-base font-bold font-mono ${isDampingActive ? "text-emerald-400" : "text-red-400"}`}>
                   {isDampingActive ? "0.35 ثانية" : "5.80 ثوانٍ"}
                 </span>
-                <span className="text-[10px] text-slate-500 block">ثبات الليزر والرادار</span>
+                <span className="text-[11px] text-slate-400 block">ثبات الليزر والرادار</span>
               </div>
             </div>
 
-            <div className="flex items-center justify-between pt-2">
-              <div className="text-xs text-slate-400 flex items-center gap-1.5">
-                <Settings className="w-3.5 h-3.5 text-slate-500" />
-                <span>قواعد موازنة جيروسكوبية مؤتمتة تقاوم رياح الصحراء حتى 180 كم/س</span>
+            <div className="flex flex-wrap items-center justify-between gap-2 pt-2">
+              <div className="text-xs text-slate-300 flex items-center gap-1.5">
+                <Settings className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                <span>قواعد موازنة جيروسكوبية آلية مصممة لمقاومة الرياح حتى 180 كم/س</span>
               </div>
 
               <motion.button
-                whileHover={{ scale: 1.04 }}
-                whileTap={{ scale: 0.96 }}
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
                 onClick={triggerRecoilTest}
                 disabled={isSimulatingRecoil}
                 className="px-4 py-2 bg-amber-500 hover:bg-amber-400 disabled:bg-slate-700 text-slate-950 font-bold text-xs rounded-lg transition-colors shadow-sm cursor-pointer"
               >
-                {isSimulatingRecoil ? "جاري اختبار قوى الصدمة..." : "إجراء اختبار صدمة الارتداد"}
+                {isSimulatingRecoil ? "جارٍ اختبار قوى الصدمة..." : "إجراء اختبار صدمة الارتداد"}
               </motion.button>
             </div>
           </div>
@@ -231,61 +231,61 @@ export default function StructuralShockView({ soundEnabled }: StructuralShockVie
               <span>الركائز الهندسية الأربع لتثبيت المنظومة على أبراج الطاقة</span>
             </h3>
 
-            <div className="space-y-3.5 text-xs">
+            <div className="space-y-4 text-xs sm:text-sm">
               {/* Pillar 1 */}
               <div className="space-y-1">
-                <div className="flex items-center gap-2 font-semibold text-slate-200">
-                  <span className="w-5 h-5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-[10px] font-mono">1</span>
-                  <span>القواعد المرنة وقابلة للتعديل ثلاثية المحاور (Tri-Axial Leveling Gimbal)</span>
+                <div className="flex items-center gap-2 font-semibold text-white">
+                  <span className="w-5 h-5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-[11px] font-mono shrink-0">1</span>
+                  <span>القواعد المرنة القابلة للتعديل ثلاثية المحاور (Tri-Axial Leveling Gimbal)</span>
                 </div>
-                <p className="text-slate-400 leading-relaxed pr-7">
+                <p className="text-slate-300 leading-relaxed pr-7">
                   تسمح بتركيب المنظومة بدقة أفقية تامة بغض النظر عن انحدار التضاريس الجبلية أو هبوط الرمال الصحراوية، مع إمكانية المعايرة الهيدروليكية الدقيقة بزوايا ±15 درجة.
                 </p>
               </div>
 
               {/* Pillar 2 */}
               <div className="space-y-1">
-                <div className="flex items-center gap-2 font-semibold text-slate-200">
-                  <span className="w-5 h-5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-[10px] font-mono">2</span>
-                  <span>أسطوانات التخميد النيتروجينية والإيلاستوميرية (Hydraulic-Elastomeric Dampers)</span>
+                <div className="flex items-center gap-2 font-semibold text-white">
+                  <span className="w-5 h-5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-[11px] font-mono shrink-0">2</span>
+                  <span>أسطوانات التخميد النيتروجينية والإيلاستومرية (Hydraulic-Elastomeric Dampers)</span>
                 </div>
-                <p className="text-slate-400 leading-relaxed pr-7">
-                  تستقبل الدفع الارتدادي الفوري لطلقات 35 ملم وتحوله إلى طاقة حرارية مهدأة عبر صمامات خانقة وزيوت سيليكونية حرارية لا تتأثر بحرارة الصحراء حتى 60 درجة مئوية.
+                <p className="text-slate-300 leading-relaxed pr-7">
+                  تستقبل الدفع الارتدادي الفوري لطلقات 35 ملم وتحوّله إلى طاقة حرارية مهدّأة عبر صمامات خانقة وزيوت سيليكونية حرارية تتحمل حرارة الصحراء حتى 60 درجة مئوية.
                 </p>
               </div>
 
               {/* Pillar 3 */}
               <div className="space-y-1">
-                <div className="flex items-center gap-2 font-semibold text-slate-200">
-                  <span className="w-5 h-5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-[10px] font-mono">3</span>
+                <div className="flex items-center gap-2 font-semibold text-white">
+                  <span className="w-5 h-5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-[11px] font-mono shrink-0">3</span>
                   <span>الأجزاء الديناميكية والحركة الموازنة للعزم (Counter-Torque Gyro Stabilizers)</span>
                 </div>
-                <p className="text-slate-400 leading-relaxed pr-7">
-                  عجلات عزم دوران داخلية سريعة الدوران (Reaction Wheels) توازن رد الفعل الدوراني عند دوران البرج السريع بمعدل 95 درجة/ثانية لمنع التواء البرج الشبكي.
+                <p className="text-slate-300 leading-relaxed pr-7">
+                  عجلات عزم دوران داخلية سريعة الدوران (Reaction Wheels) توازن رد الفعل الدوراني عند دوران البرج السريع بمعدل 95 درجة/ثانية للحد من التواء البرج الشبكي.
                 </p>
               </div>
 
               {/* Pillar 4 */}
               <div className="space-y-1">
-                <div className="flex items-center gap-2 font-semibold text-slate-200">
-                  <span className="w-5 h-5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-[10px] font-mono">4</span>
+                <div className="flex items-center gap-2 font-semibold text-white">
+                  <span className="w-5 h-5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 flex items-center justify-center text-[11px] font-mono shrink-0">4</span>
                   <span>العزل الترددي الميكانيكي لحماية الليزر والرادار (Harmonic Decoupling)</span>
                 </div>
-                <p className="text-slate-400 leading-relaxed pr-7">
-                  فصل الترددات الرنينية للمدافع (12-25 هرتز) عن قواعد أجهزة الرادار والكاميرات الحرارية لمنع تذبذب خط البصر (Line-of-Sight) والحفاظ على دقة توجيه الليزر في حدود 0.1 ملي راديان.
+                <p className="text-slate-300 leading-relaxed pr-7">
+                  فصل الترددات الرنينية للمدافع (12–25 هرتز) عن قواعد أجهزة الرادار والكاميرات الحرارية لمنع تذبذب خط البصر (Line-of-Sight) والحفاظ على دقة توجيه الليزر في حدود 0.1 مللي راديان.
                 </p>
               </div>
             </div>
           </div>
 
           {/* Geological & Soil Anchorage Box */}
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 text-xs space-y-2">
-            <span className="text-slate-300 font-semibold block">
+          <div className="bg-[#0B1221] border border-slate-800 rounded-xl p-4 text-xs sm:text-sm space-y-2">
+            <span className="text-white font-semibold block">
               تثبيت الأساسات في التربة السعودية (Micro-Piling Foundation):
             </span>
-            <p className="text-slate-400 leading-relaxed">
-              يتم حقن أوتاد خرسانية مجهرية مسلحة بأنابيب فولاذية عالية القوة بعمق 18 متراً أسفل قوائم برج الضغط العالي
-              لربطه مباشرة بطبقة الصخر السفلي في المناطق الجبلية أو استقرار الاحتكاك العميق في الكثبان الرملية للربع الخالي والدهناء.
+            <p className="text-slate-300 leading-relaxed">
+              يُقترح حقن أوتاد خرسانية مسلحة بأنابيب فولاذية عالية القوة بعمق 18 متراً أسفل قوائم البرج
+              لربطه مباشرة بطبقة الصخر السفلي في المناطق الجبلية أو تحقيق استقرار الاحتكاك العميق في الكثبان الرملية للربع الخالي والدهناء.
             </p>
           </div>
         </div>

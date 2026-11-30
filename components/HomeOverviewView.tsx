@@ -31,43 +31,41 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
         <div className="relative z-10 w-full h-full bg-slate-950/60 backdrop-blur-md p-5 sm:p-6 lg:p-7 space-y-5">
           {/* Top Strategic Header: Badges & Full Strategic Title */}
           <div className="w-full space-y-3 border-b border-slate-800/80 pb-4">
-            {/* Meta Badges Row */}
-            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono w-full">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-emerald-300 shadow-sm">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>مشروع بحثي وتطويري استراتيجي</span>
+            {/* Meta Row */}
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs w-full">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-slate-300">
+                <span className="font-semibold text-emerald-400">
+                  مبادرة بحثية ومفهوم هندسي مقترح غير رسمي
                 </span>
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/80 border border-slate-800 text-slate-300">
-                  <Shield className="w-3 h-3 text-emerald-400" />
-                  <span>وزارة الدفاع والهيئة العليا للأمن الصناعي</span>
+                <span aria-hidden="true" className="text-slate-600">·</span>
+                <span className="inline-flex items-center gap-1.5 text-slate-300">
+                  <Shield className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>تقديرات مفهومية أولية للدراسة المشتركة</span>
                 </span>
-                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-950/60 border border-amber-500/30 text-amber-300">
-                  <Award className="w-3 h-3" />
-                  <span>رؤية المملكة 2030</span>
+                <span aria-hidden="true" className="text-slate-600">·</span>
+                <span className="inline-flex items-center gap-1 text-amber-300">
+                  <Award className="w-3.5 h-3.5 shrink-0" />
+                  <span>مواكبة مستهدفات رؤية 2030</span>
                 </span>
               </div>
 
               <span className="hidden items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-950/90 border border-slate-800 text-[11px] text-slate-400 font-mono">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                <span>تصنيف معتمد: KSA-MOD-PYLON-FLAK-2026</span>
+                <span>مرجع مفهومي مقترح: PYLON-FLAK-CONCEPT-2026</span>
               </span>
             </div>
 
             {/* Strategic Title & Subtitle - Full Width & Fully Visible */}
-            <div className="w-full space-y-1.5">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="text-xs font-mono text-emerald-400 font-bold uppercase tracking-wider">
-                  الأطروحة الهندسية التأسيسية المعتمدة
-                </span>
+            <div className="w-full space-y-2">
+              <div className="hidden flex-wrap items-center justify-between gap-2">
                 <span className="hidden text-[11px] font-mono text-slate-400" dir="ltr">
                   Project Pylon-Flak Bastion: Tri-Tower Air Defense Clusters
                 </span>
               </div>
-              <h1 className="w-full text-lg sm:text-xl md:text-2xl lg:text-[1.65rem] xl:text-[1.8rem] font-black font-display tracking-tight leading-snug">
-                <span className="text-white">المشروع الوطني الاستراتيجي لحصون الدفاع الجوي الشبكية:</span>{" "}
-                <span className="text-emerald-400 font-black">
-                  دمج المنظومات ثلاثية الأبراج على خطوط الضغط العالي (380kV / 500kV)
+              <h1 className="w-full text-xl sm:text-2xl lg:text-[1.75rem] xl:text-[1.9rem] font-extrabold font-display leading-snug">
+                <span className="text-white">مقترح فكرة تصوّرية لحصون الدفاع الجوي الشبكية:</span>{" "}
+                <span className="text-emerald-400 font-extrabold">
+                  استثمار ممرات وأبراج الضغط العالي (380kV / 500kV)
                 </span>
               </h1>
             </div>
@@ -80,25 +78,32 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
               {/* Executive Paragraph Box - Expands to fill available vertical space (flex-1) */}
               <div className="flex-1 p-4 sm:p-5 bg-slate-950/80 border border-slate-800/90 rounded-xl flex flex-col justify-between gap-3">
                 <p className="text-slate-200 text-xs sm:text-sm leading-relaxed">
-                  استثمار هندسي رائد يدمج بين فلسفة <strong className="text-white">حصون الدفاع الجوي التاريخية (Flak Towers)</strong> وأحدث تقنيات
-                  الرصد الكهروبصري والراداري ومدافع الطاقة الموجهة ومدافع السحب المتشظية الذكية، عبر تثبيتها على
-                  <strong className="text-emerald-400"> أبراج نقل الطاقة الكهربائية ذات الجهد الفائق (380kV / 500kV)</strong> أو صواري مخصصة،
-                  لتأمين خط دفاع أخير استباقي دائم للمنشآت الحيوية والموانئ والمطارات والمصافي عبر المملكة.
+                  <strong className="text-emerald-400">مبادرة بحثية ومفهوم هندسي مقترح غير رسمي</strong> يستلهم فلسفة{" "}
+                  <strong className="text-white">حصون الدفاع الجوي المرتفعة (Flak Towers)</strong> لدراسة جدوى دمج تقنيات
+                  الرصد الكهروبصري والراداري وأنظمة الطاقة الموجهة والمدافع المتشظية الذكية على{" "}
+                  <strong className="text-emerald-400">صواري مخصصة أو هياكل مدعَّمة بمحاذاة خطوط النقل (380kV / 500kV)</strong>،
+                  كخط دفاع إضافي مقترح لحماية المنشآت الحيوية والموانئ والمطارات والمصافي.
                 </p>
+
+                <div className="p-2.5 rounded-lg bg-amber-950/35 border border-amber-500/30 text-[11px] text-amber-200/95 leading-relaxed">
+                  <strong className="text-amber-300">تنويه هندسي ومنهجي:</strong> جميع الأرقام الواردة في هذه المنصة حول أحمال المنصات (+30 طناً) ومفاهيم الاستجرار الحثي لليزر عالي الطاقة (50–100 kW) على أبراج النقل القائمة تُقدَّم كـ
+                  <strong className="text-white"> «تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك» </strong>
+                  مع مهندسي الجهات الدفاعية المختصة والشركة السعودية للكهرباء للتحقق من الأحمال التصميمية للأبراج وموثوقية الشبكة الكهربائية.
+                </div>
 
                 {/* Integrated Strategic Highlights Strip filling the card harmoniously */}
                 <div className="grid grid-cols-3 gap-2 pt-3 border-t border-slate-800/80 text-[11px] font-mono">
                   <div className="px-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-800/80 flex items-center justify-between">
-                    <span className="text-slate-400">نطاق الحماية:</span>
-                    <span className="text-emerald-400 font-bold">وطني شامل</span>
+                    <span className="text-slate-400">طبيعة العرض:</span>
+                    <span className="text-emerald-400 font-bold">مفهوم مقترح</span>
                   </div>
                   <div className="px-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-800/80 flex items-center justify-between">
                     <span className="text-slate-400">التغذية الطاقية:</span>
-                    <span className="text-amber-400 font-bold">استجرار ذاتي</span>
+                    <span className="text-amber-400 font-bold">فرضية للدراسة</span>
                   </div>
                   <div className="px-2.5 py-1.5 rounded-lg bg-slate-900/90 border border-slate-800/80 flex items-center justify-between">
                     <span className="text-slate-400">عزل الاهتزاز:</span>
-                    <span className="text-sky-400 font-bold">88% هيدروليكي</span>
+                    <span className="text-sky-400 font-bold">تقدير أولي 88%</span>
                   </div>
                 </div>
               </div>
@@ -149,31 +154,30 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
 
                 <button
                   onClick={() => setShowPrintModal(true)}
-                  className="p-3.5 bg-gradient-to-r from-purple-950/80 to-slate-900 hover:from-purple-900/80 hover:to-slate-850 text-slate-200 rounded-xl transition-all flex items-center justify-between border border-purple-500/40 hover:border-purple-400 group active:scale-95 shadow-md cursor-pointer"
+                  className="p-3.5 bg-[#12192E] hover:bg-[#192340] text-slate-200 rounded-xl transition-all flex items-center justify-between border border-sky-500/35 hover:border-sky-400/70 group active:scale-95 shadow-sm cursor-pointer"
                 >
                   <div className="flex items-center gap-2.5 text-right">
-                    <div className="w-8 h-8 rounded-lg bg-purple-500/20 flex items-center justify-center text-purple-300 shrink-0">
+                    <div className="w-8 h-8 rounded-lg bg-sky-500/15 flex items-center justify-center text-sky-300 shrink-0">
                       <Printer className="w-4 h-4" />
                     </div>
                     <div>
-                      <span className="text-xs font-bold block text-white flex items-center gap-1.5">
-                        <span>طباعة وتصدير المخطط الهندسي</span>
-                        <span className="text-[9px] bg-purple-500/30 text-purple-200 px-1.5 py-0.2 rounded font-mono shrink-0">خيارات متعددة</span>
+                      <span className="text-xs font-bold block text-white">
+                        طباعة وتصدير المخطط الهندسي
                       </span>
-                      <span className="text-[10px] text-purple-200/80 block">PDF · لوحات CAD · جداول الكميات</span>
+                      <span className="text-[11px] text-slate-300 block">PDF · لوحات CAD · جداول الكميات</span>
                     </div>
                   </div>
-                  <ArrowRight className="w-4 h-4 rotate-180 text-purple-300 group-hover:-translate-x-1 transition-transform shrink-0" />
+                  <ArrowRight className="w-4 h-4 rotate-180 text-sky-300 group-hover:-translate-x-1 transition-transform shrink-0" />
                 </button>
               </div>
             </div>
 
             {/* Right/Telemetry Column: Operational Telemetry Cockpit (5 Cols) */}
-            <div className="lg:col-span-5 bg-slate-950/95 border border-slate-800 rounded-xl p-4 sm:p-5 flex flex-col justify-between h-full gap-3.5 shadow-xl">
+            <div className="lg:col-span-5 bg-[#0A1120]/95 border border-slate-800 rounded-xl p-4 sm:p-5 flex flex-col justify-between h-full gap-4 shadow-lg">
               <div className="flex items-center justify-between border-b border-slate-800 pb-2.5">
-                <span className="text-xs font-mono text-emerald-400 font-bold flex items-center gap-1.5">
-                  <Activity className="w-3.5 h-3.5 shrink-0" />
-                  <span>المؤشرات العملياتية القياسية</span>
+                <span className="text-xs font-semibold text-emerald-400 flex items-center gap-1.5">
+                  <Activity className="w-4 h-4 shrink-0" />
+                  <span>المؤشرات العملياتية والتقديرات الأولية</span>
                 </span>
                 <span className="hidden text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800 font-bold">
                   جاهزية 100%
@@ -181,45 +185,45 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
               </div>
 
               {/* 4 Primary Metric Tiles - Stretch to fill space evenly */}
-              <div className="grid grid-cols-2 gap-2.5 text-xs flex-1">
-                <div className="p-3 bg-slate-900 rounded-lg border border-slate-800/80 flex flex-col justify-between">
-                  <span className="text-[10px] text-slate-400 font-mono block">أفق الرصد الراداري:</span>
-                  <span className="text-sm sm:text-base font-bold text-emerald-400 font-mono">120 كم</span>
-                  <span className="text-[9px] text-slate-500 block">4× أفق الرادار الأرضي</span>
+              <div className="grid grid-cols-2 gap-3 text-xs flex-1">
+                <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800/90 flex flex-col justify-between gap-1">
+                  <span className="text-xs text-slate-300 block">أفق الرصد الراداري:</span>
+                  <span className="text-base sm:text-lg font-bold text-emerald-400 font-mono">120 كم</span>
+                  <span className="text-[11px] text-slate-400 block">4× أفق الرادار الأرضي</span>
                 </div>
 
-                <div className="p-3 bg-slate-900 rounded-lg border border-slate-800/80 flex flex-col justify-between">
-                  <span className="text-[10px] text-slate-400 font-mono block">الارتفاع التكتيكي:</span>
-                  <span className="text-sm sm:text-base font-bold text-sky-400 font-mono">110 أمتار</span>
-                  <span className="text-[9px] text-slate-500 block">فوق الكثبان والتضاريس</span>
+                <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800/90 flex flex-col justify-between gap-1">
+                  <span className="text-xs text-slate-300 block">الارتفاع التصميمي:</span>
+                  <span className="text-base sm:text-lg font-bold text-sky-400 font-mono">110 أمتار</span>
+                  <span className="text-[11px] text-slate-400 block">فوق الكثبان والتضاريس</span>
                 </div>
 
-                <div className="p-3 bg-slate-900 rounded-lg border border-slate-800/80 flex flex-col justify-between">
-                  <span className="text-[10px] text-slate-400 font-mono block">الشبكة الحاضنة:</span>
-                  <span className="text-sm sm:text-base font-bold text-amber-400 font-mono">90,000+ كم</span>
-                  <span className="text-[9px] text-slate-500 block">خطوط 380kV بالمملكة</span>
+                <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800/90 flex flex-col justify-between gap-1">
+                  <span className="text-xs text-slate-300 block">الشبكة الحاضنة:</span>
+                  <span className="text-base sm:text-lg font-bold text-amber-400 font-mono">+90,000 كم</span>
+                  <span className="text-[11px] text-slate-400 block">خطوط 380kV بالمملكة</span>
                 </div>
 
-                <div className="p-3 bg-slate-900 rounded-lg border border-slate-800/80 flex flex-col justify-between">
-                  <span className="text-[10px] text-slate-400 font-mono block">وفر التكاليف:</span>
-                  <span className="text-sm sm:text-base font-bold text-emerald-400 font-mono">&gt; 85%</span>
-                  <span className="text-[9px] text-slate-500 block">مقارنة بالقواعد المنعزلة</span>
+                <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800/90 flex flex-col justify-between gap-1">
+                  <span className="text-xs text-slate-300 block">الوفر التقديري:</span>
+                  <span className="text-base sm:text-lg font-bold text-emerald-400 font-mono">&gt; 85%</span>
+                  <span className="text-[11px] text-slate-400 block">مقارنة بالقواعد المستقلة</span>
                 </div>
               </div>
 
               {/* Telemetry Summary & C4I Status */}
-              <div className="p-3 bg-slate-900/95 rounded-lg border border-slate-800 font-mono text-[11px] space-y-2">
-                <div className="flex justify-between items-center">
-                  <span className="text-slate-400">زمن رد الفعل:</span>
-                  <span className="text-white font-bold">&lt; 1.4 ثانية (إطباق فوري)</span>
+              <div className="p-3.5 bg-[#0F172A] rounded-lg border border-slate-800 text-xs space-y-2">
+                <div className="flex justify-between items-center gap-2">
+                  <span className="text-slate-300">زمن رد الفعل المستهدف:</span>
+                  <span className="text-white font-semibold font-mono">&lt; 1.4 ثانية</span>
                 </div>
-                <div className="flex justify-between items-center">
-                  <span className="text-slate-400">التغطية النارية:</span>
-                  <span className="text-emerald-300 font-bold">360° متقاطعة دون نقاط عمياء</span>
+                <div className="flex justify-between items-center gap-2">
+                  <span className="text-slate-300">التغطية النارية:</span>
+                  <span className="text-emerald-300 font-semibold">360° متقاطعة دون نقاط عمياء</span>
                 </div>
-                <div className="flex justify-between items-center pt-1.5 border-t border-slate-800 text-[10px]">
-                  <span className="text-slate-400">قناة الربط:</span>
-                  <span className="text-purple-300 font-bold">ألياف OPGW بسرعة 100 Gbps</span>
+                <div className="flex justify-between items-center gap-2 pt-2 border-t border-slate-800">
+                  <span className="text-slate-300">قناة الربط المقترحة:</span>
+                  <span className="text-sky-300 font-semibold font-mono">ألياف OPGW · 100 Gbps</span>
                 </div>
               </div>
             </div>
@@ -230,147 +234,153 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
       {/* Logical Defense Analysis: The "Why" and Strategic Problem Solved */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left Column: Logical Analysis of Asymmetric Threats (7 Cols) */}
-        <div className="lg:col-span-7 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
-          <div className="flex items-center gap-2 text-emerald-400 border-b border-slate-800 pb-3 min-w-0">
+        <div className="lg:col-span-7 bg-[#0B1221] border border-slate-800 rounded-xl p-6 space-y-4">
+          <div className="flex items-center gap-2.5 text-emerald-400 border-b border-slate-800 pb-3">
             <Shield className="w-5 h-5 shrink-0" />
-            <h2 className="text-base sm:text-lg font-bold font-display text-white whitespace-nowrap overflow-hidden text-ellipsis">
+            <h2 className="text-lg sm:text-xl font-bold font-display text-white leading-snug">
               التحليل المنطقي والعملياتي: معضلة التهديدات الجوية الحديثة
             </h2>
           </div>
 
-          <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+          <p className="text-slate-200 text-sm leading-relaxed">
             كشفت الصراعات الجوية الحديثة عن تحول جذري في عقيدة الهجوم الجوي:
           </p>
 
-          <div className="space-y-3 text-xs leading-relaxed">
-            <div className="p-3 bg-slate-950 rounded-lg border border-slate-800">
-              <strong className="text-amber-400 block mb-1 whitespace-nowrap overflow-hidden text-ellipsis">1. معضلة الطيران الملاصق للتضاريس (Terrain Masking):</strong>
-              <p className="text-slate-400">
-                تحلق صواريخ الكروز والمسيرات الانتحارية بارتفاعات شديدة الانخفاض (15 إلى 45 متراً فوق سطح الأرض)، مما يجعل الرادارات الأرضية التقليدية
+          <div className="space-y-3.5 text-sm leading-relaxed">
+            <div className="p-4 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1.5">
+              <strong className="text-amber-300 font-display text-sm sm:text-base block">
+                1. معضلة الطيران الملاصق للتضاريس (Terrain Masking):
+              </strong>
+              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                تحلّق صواريخ الكروز والطائرات المسيّرة الانتحارية على ارتفاعات شديدة الانخفاض (15 إلى 45 متراً فوق سطح الأرض)، مما يجعل الرادارات الأرضية التقليدية
                 عاجزة عن رصدها مبكراً بسبب انحناء الأرض والعوائق الطبيعية والكثبان الرملية (Radar Horizon Clutter).
               </p>
             </div>
 
-            <div className="p-3 bg-slate-950 rounded-lg border border-slate-800">
-              <strong className="text-amber-400 block mb-1 whitespace-nowrap overflow-hidden text-ellipsis">2. هجمات الأسراب التشبعية واستنزاف الذخائر الباهظة:</strong>
-              <p className="text-slate-400">
-                إطلاق أسراب تضم من 20 إلى 60 مسيرة انتحارية منخفضة التكلفة يستنزف صواريخ الدفاع الجوي التقليدية باهظة الثمن (مثل الباتريوت التي تكلف ملايين الريالات للصاروخ الواحد)،
-                مما يخلق فجوة اقتصادية وعملياتية حتمية.
+            <div className="p-4 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1.5">
+              <strong className="text-amber-300 font-display text-sm sm:text-base block">
+                2. هجمات الأسراب التشبعية واستنزاف الذخائر الباهظة:
+              </strong>
+              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                إطلاق أسراب تضم من 20 إلى 60 طائرة مسيّرة انتحارية منخفضة التكلفة يستنزف صواريخ الدفاع الجوي التقليدية باهظة الثمن (التي تبلغ تكلفتها ملايين الريالات للصاروخ الواحد)،
+                مما يخلق فجوة اقتصادية وعملياتية تتطلب حلولاً رديفة منخفضة الكلفة.
               </p>
             </div>
 
-            <div className="p-3 bg-slate-950 rounded-lg border border-slate-800">
-              <strong className="text-emerald-400 block mb-1 whitespace-nowrap overflow-hidden text-ellipsis">3. الحل العبقري المبتكر في «أبراج الحصن»:</strong>
-              <p className="text-slate-400">
-                برفع الرادارات ومدافع الطاقة والمقذوفات لارتفاع يتراوح بين <strong className="text-white">80 و 120 متراً</strong> على قمم أبراج الضغط العالي،
-                يتضاعف أفق الرصد الراداري المباشر 4 أضعاف، وتُحذف منطقة الحجب التضاريسي تماماً، مع توفير نيران ليزرية ومدفعية ثنائية ذات ذخائر شظايا منخفضة التكلفة وقدرة غير محدودة على الصد.
+            <div className="p-4 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1.5">
+              <strong className="text-emerald-400 font-display text-sm sm:text-base block">
+                3. المقترح الهندسي المبتكر في «أبراج الحصن»:
+              </strong>
+              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                برفع الرادارات وأنظمة الطاقة الموجهة والمدافع المتشظية إلى ارتفاع يتراوح بين <strong className="text-white">80 و 120 متراً</strong> فوق الصواري المخصصة أو قمم أبراج الضغط العالي بعد دراستها إنشائياً،
+                يتضاعف أفق الرصد الراداري المباشر قرابة 4 أضعاف، وتُقلَّص منطقة الحجب التضاريسي بدرجة كبيرة، مع توفير نيران ليزرية ومدفعية ثنائية ذات ذخائر شظايا منخفضة التكلفة.
               </p>
             </div>
           </div>
         </div>
 
         {/* Right Column: Strategic National Benefits for KSA (5 Cols) */}
-        <div className="lg:col-span-5 bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4 flex flex-col justify-between">
+        <div className="lg:col-span-5 bg-[#0B1221] border border-slate-800 rounded-xl p-6 space-y-4 flex flex-col justify-between">
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-sky-400 border-b border-slate-800 pb-3 min-w-0">
+            <div className="flex items-center gap-2.5 text-sky-400 border-b border-slate-800 pb-3">
               <TrendingUp className="w-5 h-5 shrink-0" />
-              <h2 className="text-base sm:text-lg font-bold font-display text-white whitespace-nowrap overflow-hidden text-ellipsis">
-                الفائدة الاستراتيجية والاقتصادية للمملكة
+              <h2 className="text-lg sm:text-xl font-bold font-display text-white leading-snug">
+                الجدوى الاستراتيجية والاقتصادية المقترحة
               </h2>
             </div>
 
-            <div className="space-y-3 text-xs">
+            <div className="space-y-4 text-xs sm:text-sm">
               <div className="flex items-start gap-2.5">
-                <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                <div>
-                  <strong className="text-white block font-semibold">استغلال شبكة قائمة تفوق 90,000 كم:</strong>
-                  <span className="text-slate-400">
-                    تمتلك المملكة أطول شبكات نقل طاقة ذات جهد فائق (380kV/500kV) في الشرق الأوسط تربط كافة المدن والموانئ والمصافي؛ استثمار هذه الأبراج يوفر مليارات الريالات مقارنة بتشييد أبراج خرسانية مستقلة من الصفر.
+                <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-1" />
+                <div className="space-y-0.5">
+                  <strong className="text-white block font-semibold">الاستفادة من شبكة قائمة تفوق 90,000 كم:</strong>
+                  <span className="text-slate-300 leading-relaxed block">
+                    تمتلك المملكة إحدى أطول شبكات نقل الطاقة فائقة الجهد (380kV/500kV) في الشرق الأوسط، وتربط المدن والموانئ والمصافي؛ وتستهدف المبادرة دراسة جدوى استثمار هذه المسارات لتقليص التكلفة الإنشائية مقارنة بالبناء المستقل من الصفر.
                   </span>
                 </div>
               </div>
 
               <div className="flex items-start gap-2.5">
-                <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                <div>
-                  <strong className="text-white block font-semibold">وفر اقتصادي يتجاوز 85%:</strong>
-                  <span className="text-slate-400">
-                    كلفة تجهيز البرج القائم بأنظمة التخميد الهيدروليكي والمنصة تبلغ أقل من 15% من كلفة بناء قاعدة رادار دفاع جوي منعزلة مستقلة مع طرق ومولدات وخطوط إمداد.
+                <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-1" />
+                <div className="space-y-0.5">
+                  <strong className="text-white block font-semibold">وفر اقتصادي تقديري يتجاوز 85%:</strong>
+                  <span className="text-slate-300 leading-relaxed block">
+                    وفق تقديرات مفهومية أولية، تبلغ كلفة تجهيز البرج بأنظمة التخميد والمنصة أقل من 15% من كلفة إنشاء قاعدة رادار دفاع جوي مستقلة بطرقها ومولداتها وخطوط إمدادها.
                   </span>
                 </div>
               </div>
 
               <div className="flex items-start gap-2.5">
-                <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                <div>
-                  <strong className="text-white block font-semibold">طاقة كهربائية لا نهائية (Gigawatt Grid Tap):</strong>
-                  <span className="text-slate-400">
-                    الاستجرار الحثي المباشر من خطوط الضغط العالي يوفر طاقة تشغيل مستمرة لمدافع الليزر 100kW ورادارات AESA دون الحاجة لقوافل وقود ديزل معرضة للاستهداف في أوقات الحرب.
+                <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-1" />
+                <div className="space-y-0.5">
+                  <strong className="text-white block font-semibold">فرضية التغذية الكهربائية المستمرة (Grid Tap):</strong>
+                  <span className="text-slate-300 leading-relaxed block">
+                    تطرح الدراسة فرضية الاستجرار الحثي مع بطاريات تخزين مؤقت (LTO) لتغذية الرادارات ومدافع الليزر (50–100 kW)، كخيار خاضع للدراسة والاختبار المشترك مع الشركة السعودية للكهرباء.
                   </span>
                 </div>
               </div>
 
               <div className="flex items-start gap-2.5">
-                <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                <div>
-                  <strong className="text-white block font-semibold">شبكة ألياف ضوئية مؤمنة مسبقاً (OPGW):</strong>
-                  <span className="text-slate-400">
-                    خطوط الضغط العالي السعودية تحتوي مسبقاً على سلك تأريض علوي مدمج بألياف ضوئية فائقة السرعة، مما يتيح ربط الأبراج الثلاثة بمركز القيادة العسكرية دون أي تأخير زمني.
+                <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0 mt-1" />
+                <div className="space-y-0.5">
+                  <strong className="text-white block font-semibold">شبكة ألياف ضوئية قائمة (OPGW):</strong>
+                  <span className="text-slate-300 leading-relaxed block">
+                    تضم خطوط الضغط العالي سلك تأريض علوي مدمجاً بألياف ضوئية فائقة السرعة، ما يفتح مجالاً لبحث ربط الأبراج بمركز القيادة والسيطرة بزمن استجابة منخفض جداً.
                   </span>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="p-3 bg-emerald-950/40 border border-emerald-700/50 rounded-lg text-center">
-            <span className="text-[11px] font-mono text-emerald-300 font-semibold block">
-              جاهزية التغطية النارية: 360° متقاطعة بدون نقاط عمياء
+          <div className="p-3 bg-emerald-950/35 border border-emerald-700/45 rounded-lg text-center">
+            <span className="text-xs text-emerald-300 font-semibold block">
+              التغطية النارية المستهدفة: 360° متقاطعة دون نقاط عمياء
             </span>
           </div>
         </div>
       </div>
 
       {/* Mechanism-to-Outcome Comparison: Traditional Ground vs. Pylon-Flak Cluster */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
-        <h3 className="text-base sm:text-lg font-bold font-display text-white border-b border-slate-800 pb-3 flex items-center gap-2 whitespace-nowrap overflow-hidden text-ellipsis min-w-0">
-          <Activity className="w-4 h-4 text-emerald-400 shrink-0" />
-          <span className="truncate">مقارنة تفصيلية: الدفاع الجوي الأرضي التقليدي مقابل منظومة أبراج الحصن</span>
+      <div className="bg-[#0B1221] border border-slate-800 rounded-xl p-6 space-y-4">
+        <h3 className="text-lg sm:text-xl font-bold font-display text-white border-b border-slate-800 pb-3 flex items-center gap-2.5">
+          <Activity className="w-5 h-5 text-emerald-400 shrink-0" />
+          <span>مقارنة تفصيلية: الدفاع الجوي الأرضي التقليدي مقابل مقترح أبراج الحصن</span>
         </h3>
 
         <div className="overflow-x-auto">
-          <table className="w-full text-xs text-right border-collapse">
+          <table className="w-full text-xs sm:text-sm text-right border-collapse">
             <thead>
-              <tr className="border-b border-slate-800 bg-slate-950/80 text-slate-300">
-                <th className="py-2.5 px-3 font-semibold">المعيار الفني والعملياتي</th>
-                <th className="py-2.5 px-3 font-semibold text-amber-400">المنظومات الأرضية التقليدية</th>
-                <th className="py-2.5 px-3 font-semibold text-emerald-400">منظومة درع أبراج الحصن (Pylon-Flak)</th>
+              <tr className="border-b border-slate-800 bg-[#070D1A] text-slate-200">
+                <th className="py-3 px-4 font-semibold">المعيار الفني والعملياتي</th>
+                <th className="py-3 px-4 font-semibold text-amber-300">المنظومات الأرضية التقليدية</th>
+                <th className="py-3 px-4 font-semibold text-emerald-300">مقترح منظومة أبراج الحصن (Pylon-Flak)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-800/60 text-slate-300">
+            <tbody className="divide-y divide-slate-800/70 text-slate-200">
               <tr>
-                <td className="py-2.5 px-3 font-medium text-white">أفق الرصد الراداري المنخفض</td>
-                <td className="py-2.5 px-3 text-slate-400">12 - 18 كم (محدود بانحناء الأرض والكثبان)</td>
-                <td className="py-2.5 px-3 font-bold text-emerald-300">45 - 65 كم (رؤية علوية كاشفة من ارتفاع 110م)</td>
+                <td className="py-3 px-4 font-medium text-white">أفق الرصد الراداري المنخفض</td>
+                <td className="py-3 px-4 text-slate-300">12 – 18 كم (محدود بانحناء الأرض والكثبان)</td>
+                <td className="py-3 px-4 font-semibold text-emerald-300">45 – 65 كم (رؤية علوية كاشفة من ارتفاع 110 أمتار)</td>
               </tr>
               <tr>
-                <td className="py-2.5 px-3 font-medium text-white">مكافحة أسراب المسيرات الانتحارية</td>
-                <td className="py-2.5 px-3 text-slate-400">صواريخ باهظة ومحدودة بمخزن الحاوية (4-8 صواريخ)</td>
-                <td className="py-2.5 px-3 font-bold text-emerald-300">نيران غير محدودة (مدفع ليزري HEL + رشاشات AHEAD 1,600 طلقة/د)</td>
+                <td className="py-3 px-4 font-medium text-white">مكافحة أسراب المسيّرات الانتحارية</td>
+                <td className="py-3 px-4 text-slate-300">صواريخ باهظة ومحدودة بمخزن الحاوية (4–8 صواريخ)</td>
+                <td className="py-3 px-4 font-semibold text-emerald-300">كثافة نارية عالية (ليزر HEL + رشاشات AHEAD بمعدل 1,600 طلقة/دقيقة)</td>
               </tr>
               <tr>
-                <td className="py-2.5 px-3 font-medium text-white">الاعتمادية على خطوط الإمداد اللوجستي</td>
-                <td className="py-2.5 px-3 text-slate-400">قوافل ديزل يومية وشاحنات إعادة تلقيم صواريخ</td>
-                <td className="py-2.5 px-3 font-bold text-emerald-300">طاقة مستمرة من خطوط 380kV + مخازن تلقيم مدمجة</td>
+                <td className="py-3 px-4 font-medium text-white">الاعتمادية على خطوط الإمداد اللوجستي</td>
+                <td className="py-3 px-4 text-slate-300">قوافل ديزل يومية وشاحنات إعادة تلقيم صواريخ</td>
+                <td className="py-3 px-4 font-semibold text-emerald-300">تغذية كهربائية هجينة مقترحة + مخازن تلقيم مدمجة</td>
               </tr>
               <tr>
-                <td className="py-2.5 px-3 font-medium text-white">زمن رد الفعل والاستجابة</td>
-                <td className="py-2.5 px-3 text-slate-400">من 4.5 إلى 8.0 ثوانٍ</td>
-                <td className="py-2.5 px-3 font-bold text-emerald-300">أقل من 1.4 ثانية (إطباق ليزري وتوجيه فوري)</td>
+                <td className="py-3 px-4 font-medium text-white">زمن رد الفعل والاستجابة</td>
+                <td className="py-3 px-4 text-slate-300">من 4.5 إلى 8.0 ثوانٍ</td>
+                <td className="py-3 px-4 font-semibold text-emerald-300">أقل من 1.4 ثانية (إطباق ليزري وتوجيه فوري)</td>
               </tr>
               <tr>
-                <td className="py-2.5 px-3 font-medium text-white">تكلفة التصدي للهدف الواحد</td>
-                <td className="py-2.5 px-3 text-slate-400">من 1,200,000 إلى 4,500,000 ريال للصاروخ</td>
-                <td className="py-2.5 px-3 font-bold text-emerald-300">أقل من 15 ريال لليزر / 18,000 ريال لرشق AHEAD</td>
+                <td className="py-3 px-4 font-medium text-white">التكلفة التقديرية للتصدي للهدف الواحد</td>
+                <td className="py-3 px-4 text-slate-300">من 1,200,000 إلى 4,500,000 ريال للصاروخ</td>
+                <td className="py-3 px-4 font-semibold text-emerald-300">أقل من 15 ريالاً للنبضة الليزرية / 18,000 ريال لرشقة AHEAD</td>
               </tr>
             </tbody>
           </table>
@@ -378,20 +388,20 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
       </div>
 
       {/* Historical Inspiration & 3D Architectural Defense Concept Showcase */}
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
+      <div className="bg-[#0B1221] border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-800 pb-4 gap-3">
-          <div className="min-w-0 flex-1">
-            <div className="flex items-center gap-2 text-xs font-mono text-amber-400 mb-1 whitespace-nowrap overflow-hidden text-ellipsis">
+          <div className="min-w-0 flex-1 space-y-1">
+            <div className="flex items-center gap-2 text-xs text-amber-300 font-medium">
               <History className="w-4 h-4 shrink-0" />
-              <span className="truncate">الجذور التاريخية والتجسيد ثلاثي الأبعاد 3D · من حصون برلين 1940 وأبراج روسيا 2024 إلى الابتكار السعودي 2026</span>
+              <span>الجذور التاريخية والتجسيد ثلاثي الأبعاد · من حصون برلين 1940 وأبراج روسيا 2024 إلى المقترح السعودي 2026</span>
             </div>
-            <h3 className="text-base sm:text-lg lg:text-xl font-bold font-display text-white whitespace-nowrap overflow-hidden text-ellipsis">
+            <h3 className="text-lg sm:text-xl font-bold font-display text-white leading-snug">
               أصل الفكرة ونماذج التجسيد ثلاثي الأبعاد (3D): خط الدفاع الأخير لحماية المنشآت الحيوية
             </h3>
           </div>
           <button
             onClick={() => onNavigateTab("historical_origin")}
-            className="px-4 py-2 bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs rounded-lg transition-colors flex items-center gap-1.5 shadow-sm self-start sm:self-auto shrink-0 cursor-pointer"
+            className="px-4 py-2.5 bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs rounded-lg transition-colors flex items-center gap-1.5 shadow-sm self-start sm:self-auto shrink-0 cursor-pointer"
           >
             <span className="whitespace-nowrap">استعراض المعرض التوثيقي الكامل</span>
             <ArrowRight className="w-4 h-4 rotate-180 shrink-0" />
@@ -400,48 +410,48 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
 
         {/* Narrative Explanation with 3-Era Evolution */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-          <div className="lg:col-span-8 space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+          <div className="lg:col-span-8 space-y-3 text-sm text-slate-200 leading-relaxed">
             <p>
-              في عام 1940، شيدت ألمانيا <strong className="text-white">أبراج الدفاع الجوي الخرسانية الشاهقة (Flaktürme)</strong> بجدران سماكتها 3.5م لتجاوز حجب التضاريس، والتي ما زالت صامدة هندسياً حتى اليوم.
-              وفي عامي 2023 و 2024، ومع احتدام هجمات المسيرات على مصافي النفط ومستودعات الوقود الروسية، لجأت موسكو إلى <strong className="text-sky-400">بناء صواري فولاذية لرفع منظومات «بانتسير-S1» بارتفاع 25-35 متراً</strong> فوق خزانات الوقود.
+              في عام 1940، شيّدت ألمانيا <strong className="text-white">أبراج الدفاع الجوي الخرسانية الشاهقة (Flaktürme)</strong> بجدران سماكتها 3.5 متر لتجاوز حجب التضاريس، والتي ما زالت صامدة إنشائياً حتى اليوم.
+              وفي عامي 2023 و 2024، ومع تصاعد هجمات الطائرات المسيّرة على مصافي النفط ومستودعات الوقود الروسية، لجأت موسكو إلى <strong className="text-sky-300">بناء صواري فولاذية لرفع منظومات «بانتسير-S1» بارتفاع 25–35 متراً</strong> فوق خزانات الوقود.
             </p>
             <p>
-              تُمثل الرؤية الوطنية السعودية اليوم المعادلة الهندسية الأكثر ذكاءً واقتصاداً عبر مسارين تكامليين:
+              وتطرح هذه المبادرة البحثية تصورها الهندسي عبر مسارين تكامليين قابلين للدراسة والاختبار المشترك:
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs">
-              <div className="p-3 bg-slate-950 rounded-lg border border-slate-800">
-                <strong className="text-emerald-400 block mb-1">المسار الأول: استغلال أبراج الضغط العالي القائمة (380kV)</strong>
-                <span className="text-slate-400">
-                  استخدام صواري خطوط الكهرباء القائمة مسبقاً كإطار جاهز وفائق الارتفاع (110م) مع استجرار الطاقة حثياً من الشبكة لتشغيل الليزر والرادارات بأقل تكلفة ودون بناء من الصفر (وفر يفوق 85%).
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1 text-xs sm:text-sm">
+              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800 space-y-1">
+                <strong className="text-emerald-400 font-display block">المسار الأول: دراسة استثمار أبراج الضغط العالي القائمة (380kV)</strong>
+                <span className="text-slate-300 leading-relaxed block">
+                  بحث جدوى استخدام مسارات وصواري خطوط الكهرباء القائمة بارتفاع يصل إلى 110 أمتار مع فرضية الاستجرار الحثي لتشغيل الليزر والرادارات، بعد التحقق من الأحمال التصميمية وموثوقية الشبكة مع شركة الكهرباء.
                 </span>
               </div>
-              <div className="p-3 bg-slate-950 rounded-lg border border-slate-800">
-                <strong className="text-amber-400 block mb-1">المسار الثاني: إنشاء منظومة أبراج دفاعية مخصصة</strong>
-                <span className="text-slate-400">
-                  تشييد أبراج صلب شبكية معيارية فائقة القوة مخصصة خصيصاً كـ <strong className="text-white">«خط دفاع أخير» (Last Line of Defense)</strong> لتحصين المصافي والموانئ ومحطات التحلية الاستراتيجية.
+              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800 space-y-1">
+                <strong className="text-amber-300 font-display block">المسار الثاني: إنشاء منظومة أبراج دفاعية مخصصة</strong>
+                <span className="text-slate-300 leading-relaxed block">
+                  تشييد أبراج صلب شبكية معيارية فائقة القوة مصممة خصيصاً كـ <strong className="text-white">«خط دفاع أخير» (Last Line of Defense)</strong> لتحصين المصافي والموانئ ومحطات التحلية الاستراتيجية دون تحميل شبكة الكهرباء.
                 </span>
               </div>
             </div>
           </div>
 
-          <div className="lg:col-span-4 bg-slate-950 p-4 rounded-xl border border-slate-800 text-xs space-y-2">
-            <span className="text-amber-400 font-mono text-[11px] font-bold block">المقارنة المعمارية والتكتيكية:</span>
-            <div className="space-y-1.5 text-[11px] font-mono">
-              <div className="flex justify-between border-b border-slate-800 pb-1">
-                <span className="text-slate-400">ألمانيا (1940):</span>
-                <span className="text-amber-400 font-bold">خرسانة 100 ألف طن</span>
+          <div className="lg:col-span-4 bg-[#070D1A] p-4 rounded-xl border border-slate-800 text-xs space-y-2.5">
+            <span className="text-amber-300 font-display text-sm font-bold block">المقارنة المعمارية والتكتيكية:</span>
+            <div className="space-y-2 text-xs font-mono">
+              <div className="flex justify-between gap-2 border-b border-slate-800 pb-1.5">
+                <span className="text-slate-300">ألمانيا (1940):</span>
+                <span className="text-amber-300 font-semibold">خرسانة 100 ألف طن</span>
               </div>
-              <div className="flex justify-between border-b border-slate-800 pb-1">
-                <span className="text-slate-400">روسيا (2024):</span>
-                <span className="text-sky-400 font-bold">أبراج صلب لبانتسير (30م)</span>
+              <div className="flex justify-between gap-2 border-b border-slate-800 pb-1.5">
+                <span className="text-slate-300">روسيا (2024):</span>
+                <span className="text-sky-300 font-semibold">أبراج صلب لبانتسير (30م)</span>
               </div>
-              <div className="flex justify-between border-b border-slate-800 pb-1">
-                <span className="text-slate-400">المملكة (2026):</span>
-                <span className="text-emerald-400 font-bold">خطوط 380kV + أبراج مخصصة</span>
+              <div className="flex justify-between gap-2 border-b border-slate-800 pb-1.5">
+                <span className="text-slate-300">المقترح (2026):</span>
+                <span className="text-emerald-300 font-semibold">مسار 380kV + أبراج مخصصة</span>
               </div>
-              <div className="flex justify-between">
-                <span className="text-slate-400">أفق الرصد:</span>
-                <span className="text-white">18كم ⬅ 35كم ⬅ 120كم سعودياً</span>
+              <div className="flex justify-between gap-2">
+                <span className="text-slate-300">أفق الرصد:</span>
+                <span className="text-white font-semibold">18 كم ⬅ 35 كم ⬅ 120 كم</span>
               </div>
             </div>
           </div>
@@ -450,17 +460,17 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
         {/* 3D Concept Architecture Visualizer Gallery */}
         <div className="space-y-4 pt-4 border-t border-slate-800">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-            <div className="min-w-0 flex-1">
-              <div className="flex items-center gap-1.5 text-xs font-mono text-emerald-400 whitespace-nowrap overflow-hidden text-ellipsis">
+            <div className="min-w-0 flex-1 space-y-1">
+              <div className="flex items-center gap-1.5 text-xs text-emerald-400 font-medium">
                 <Sparkles className="w-3.5 h-3.5 shrink-0" />
-                <span className="truncate">نماذج التجسيد ثلاثي الأبعاد (3D AI Architectural Renders)</span>
+                <span>نماذج التجسيد ثلاثي الأبعاد (3D Architectural Concepts)</span>
               </div>
-              <h4 className="text-base font-bold text-white font-display whitespace-nowrap overflow-hidden text-ellipsis">
+              <h4 className="text-base sm:text-lg font-bold text-white font-display leading-snug">
                 نماذج المحاكاة ثلاثية الأبعاد: تحصين خط الدفاع الأخير للمنشآت الحيوية
               </h4>
             </div>
-            <span className="text-[11px] font-mono text-slate-400 bg-slate-950 px-2.5 py-1 rounded-lg border border-slate-800 shrink-0 whitespace-nowrap">
-              تكامل: خطوط 380kV القائمة + الأبراج المخصصة
+            <span className="text-xs text-slate-300 shrink-0">
+              تكامل: مسارات 380kV القائمة + الأبراج المخصصة
             </span>
           </div>
 
@@ -578,34 +588,33 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                 </svg>
 
                 {/* Status Badges */}
-                <div className="absolute top-2.5 right-2.5 flex items-center gap-1.5 px-2.5 py-1 rounded bg-slate-950/85 backdrop-blur text-[10px] font-mono text-emerald-300 border border-emerald-500/40">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                <div className="absolute top-2.5 right-2.5 flex items-center gap-1.5 px-2.5 py-1 rounded bg-slate-950/90 backdrop-blur text-[11px] font-semibold text-emerald-300 border border-emerald-500/40">
                   <span>تحديث شبكة 380kV القائمة</span>
                 </div>
-                <div className="absolute bottom-2.5 left-2.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur text-[9px] font-mono text-slate-300 border border-slate-700">
-                  Gigawatt Induction Tap · أفق 120 كم
+                <div className="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded bg-slate-950/85 backdrop-blur text-[11px] font-mono text-slate-200 border border-slate-700">
+                  Grid Induction Concept · أفق 120 كم
                 </div>
               </div>
 
-              <div className="p-4 flex-1 flex flex-col justify-between space-y-2.5">
-                <div>
-                  <h4 className="font-bold text-white text-sm group-hover:text-emerald-300 transition-colors flex items-center gap-2 whitespace-nowrap overflow-hidden text-ellipsis">
+              <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
+                <div className="space-y-1.5">
+                  <h4 className="font-bold text-white text-sm sm:text-base font-display group-hover:text-emerald-300 transition-colors flex items-center gap-2 leading-snug">
                     <Zap className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span className="truncate">المسار الأول: التحديث السريع لأبراج نقل الطاقة القائمة (380kV)</span>
+                    <span>المسار الأول: دراسة التحديث السريع لأبراج نقل الطاقة القائمة (380kV)</span>
                   </h4>
-                  <p className="text-slate-300 text-xs leading-relaxed mt-1">
-                    استثمار ذكي لشبكة نقل الكهرباء الوطنية (90,000+ كم) كإطار فائق القوة لحمل منصات الرصد ومدافع الليزر والرشاشات، مع استجرار الطاقة حثياً من الخطوط مباشرة دون الحاجة لبناء صواري من الصفر.
+                  <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    تصور لاستثمار شبكة نقل الكهرباء الوطنية (+90,000 كم) بعد دراسة الأحمال التصميمية كإطار مرتفع لحمل منصات الرصد ومدافع الليزر والرشاشات، مع دراسة فرضية الاستجرار الحثي مع شركة الكهرباء.
                   </p>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 pt-2 border-t border-slate-800/80 text-[11px] font-mono">
-                  <div className="p-1.5 bg-slate-900 rounded border border-slate-800">
-                    <span className="text-slate-400 block text-[9px]">وفر التكاليف الإنشائية:</span>
-                    <span className="text-emerald-400 font-bold">&gt; 85% وفر مالي</span>
+                <div className="grid grid-cols-2 gap-2.5 pt-2.5 border-t border-slate-800/80 text-xs font-mono">
+                  <div className="p-2 bg-[#0F172A] rounded border border-slate-800">
+                    <span className="text-slate-400 block text-[11px]">الوفر التقديري:</span>
+                    <span className="text-emerald-400 font-bold">&gt; 85% (تقدير أولي)</span>
                   </div>
-                  <div className="p-1.5 bg-slate-900 rounded border border-slate-800">
-                    <span className="text-slate-400 block text-[9px]">مصدر الطاقة:</span>
-                    <span className="text-amber-400 font-bold">حثي مستمر 380kV</span>
+                  <div className="p-2 bg-[#0F172A] rounded border border-slate-800">
+                    <span className="text-slate-400 block text-[11px]">فرضية الطاقة:</span>
+                    <span className="text-amber-300 font-bold">استجرار حثي / هجين</span>
                   </div>
                 </div>
               </div>
@@ -704,30 +713,30 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                   <Shield className="w-3 h-3 text-amber-400" />
                   <span>برج دفاعي تكتيكي مخصص</span>
                 </div>
-                <div className="absolute bottom-2.5 left-2.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur text-[9px] font-mono text-slate-300 border border-slate-700">
+                <div className="absolute bottom-2.5 left-2.5 px-2.5 py-1 rounded bg-slate-950/85 backdrop-blur text-[11px] font-mono text-slate-200 border border-slate-700">
                   آخر خط دفاعي (CIWS & Missiles)
                 </div>
               </div>
 
-              <div className="p-4 flex-1 flex flex-col justify-between space-y-2.5">
-                <div>
-                  <h4 className="font-bold text-white text-sm group-hover:text-amber-300 transition-colors flex items-center gap-2 whitespace-nowrap overflow-hidden text-ellipsis">
+              <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
+                <div className="space-y-1.5">
+                  <h4 className="font-bold text-white text-sm sm:text-base font-display group-hover:text-amber-300 transition-colors flex items-center gap-2 leading-snug">
                     <Castle className="w-4 h-4 text-amber-400 shrink-0" />
-                    <span className="truncate">المسار الثاني: أبراج دفاعية خاصة وشاهقة كـ «آخر خط دفاعي»</span>
+                    <span>المسار الثاني: أبراج دفاعية مخصصة وشاهقة كـ «آخر خط دفاعي»</span>
                   </h4>
-                  <p className="text-slate-300 text-xs leading-relaxed mt-1">
-                    تشييد أبراج صلب معيارية مصممة خصيصاً للتثبيت الدائم في المحيط المباشر للمصافي والموانئ النفطية ومحطات التحلية لحرمان صواريخ الكروز والمسيرات من استغلال النقاط العمياء.
+                  <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    تشييد أبراج صلب معيارية مصممة خصيصاً للتثبيت الدائم في المحيط المباشر للمصافي والموانئ النفطية ومحطات التحلية لحرمان صواريخ الكروز والمسيّرات من استغلال النقاط العمياء.
                   </p>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 pt-2 border-t border-slate-800/80 text-[11px] font-mono">
-                  <div className="p-1.5 bg-slate-900 rounded border border-slate-800">
-                    <span className="text-slate-400 block text-[9px]">الدور العملياتي:</span>
+                <div className="grid grid-cols-2 gap-2.5 pt-2.5 border-t border-slate-800/80 text-xs font-mono">
+                  <div className="p-2 bg-[#0F172A] rounded border border-slate-800">
+                    <span className="text-slate-400 block text-[11px]">الدور العملياتي:</span>
                     <span className="text-amber-300 font-bold">آخر خط دفاعي للمنشأة</span>
                   </div>
-                  <div className="p-1.5 bg-slate-900 rounded border border-slate-800">
-                    <span className="text-slate-400 block text-[9px]">التسليح المدمج:</span>
-                    <span className="text-white font-bold">ليزر + 35mm + VLS صواريخ</span>
+                  <div className="p-2 bg-[#0F172A] rounded border border-slate-800">
+                    <span className="text-slate-400 block text-[11px]">التسليح المقترح:</span>
+                    <span className="text-white font-bold">ليزر + 35mm + صواريخ VLS</span>
                   </div>
                 </div>
               </div>
@@ -736,17 +745,17 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
         </div>
 
         {/* Authentic Archival Images Grid */}
-        <div className="space-y-3 pt-4 border-t border-slate-800">
-          <div className="flex items-center justify-between text-xs">
-            <span className="text-slate-300 font-bold font-mono whitespace-nowrap">معرض الوثائق التاريخية الأرشيفية لحصون الدفاع الجوي:</span>
-            <span className="text-amber-400 font-mono text-[11px] whitespace-nowrap">انقر على أي بطاقة لفتح وثيقة المواصفات الهندسية وقائمة التجهيزات</span>
+        <div className="space-y-3.5 pt-4 border-t border-slate-800">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="text-white font-bold font-display text-sm">معرض الوثائق التاريخية الأرشيفية لحصون الدفاع الجوي:</span>
+            <span className="text-amber-300 text-xs">انقر على أي بطاقة لفتح وثيقة المواصفات الهندسية وقائمة التجهيزات</span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {/* Image 1: Zoo Tower Berlin */}
             <div
               onClick={() => setSelectedDossierId("zoo_flakturm_berlin")}
-              className="bg-slate-950 rounded-xl border border-slate-800 overflow-hidden hover:border-amber-500/60 transition-all cursor-pointer group flex flex-col shadow-md active:scale-[0.99]"
+              className="bg-[#070D1A] rounded-xl border border-slate-800 overflow-hidden hover:border-amber-500/60 transition-all cursor-pointer group flex flex-col shadow-md active:scale-[0.99]"
             >
               <div className="relative w-full h-52 bg-slate-900 overflow-hidden">
                 <Image
@@ -756,27 +765,27 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                   className="object-cover group-hover:scale-105 transition-transform duration-300"
                   unoptimized
                 />
-                <span className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded bg-slate-950/85 backdrop-blur text-[10px] font-mono text-amber-300 border border-amber-500/40 whitespace-nowrap">
+                <span className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded bg-slate-950/90 backdrop-blur text-[11px] font-mono text-amber-300 border border-amber-500/40 whitespace-nowrap">
                   برلين 1941 · خرسانة 3.5م
                 </span>
-                <span className="absolute bottom-2.5 left-2.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur text-[9px] font-mono text-slate-300 border border-slate-700 whitespace-nowrap">
+                <span className="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded bg-slate-950/85 backdrop-blur text-[11px] font-mono text-slate-200 border border-slate-700 whitespace-nowrap">
                   Flakturm Tiergarten (G-Tower)
                 </span>
               </div>
-              <div className="p-4 flex-1 flex flex-col justify-between space-y-2">
-                <div>
-                  <h4 className="font-bold text-white text-sm group-hover:text-amber-300 transition-colors whitespace-nowrap overflow-hidden text-ellipsis">
+              <div className="p-4 flex-1 flex flex-col justify-between space-y-2.5">
+                <div className="space-y-1">
+                  <h4 className="font-bold text-white text-sm sm:text-base font-display group-hover:text-amber-300 transition-colors leading-snug">
                     برج قتال حديقة حيوان برلين (G-Tower 1941)
                   </h4>
-                  <p className="text-slate-400 text-xs leading-relaxed mt-1">
-                    برج القتال الخرساني الشاهق ومدافع 128 مم الثنائية لتغطية سماء برلين 360° وتجاوز حجب التضاريس.
+                  <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    برج القتال الخرساني الشاهق ومدافع 128 ملم الثنائية لتغطية سماء برلين 360° وتجاوز حجب التضاريس.
                   </p>
                 </div>
-                <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between text-[11px]">
-                  <span className="text-emerald-400 font-mono font-medium whitespace-nowrap">
-                    الرديف السعودي: برج الرشاش 35mm
+                <div className="pt-2.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span className="text-emerald-400 font-medium">
+                    المقابل المقترح: برج الرشاش 35 ملم
                   </span>
-                  <span className="text-amber-400 flex items-center gap-1 group-hover:text-amber-300 transition-colors font-medium whitespace-nowrap">
+                  <span className="text-amber-300 flex items-center gap-1 group-hover:text-amber-200 transition-colors font-medium">
                     <span>فتح بطاقة المواصفات والمعدات</span>
                     <ArrowRight className="w-3.5 h-3.5 rotate-180" />
                   </span>
@@ -787,7 +796,7 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
             {/* Image 2: Augarten Vienna */}
             <div
               onClick={() => setSelectedDossierId("augarten_gtower_vienna")}
-              className="bg-slate-950 rounded-xl border border-slate-800 overflow-hidden hover:border-amber-500/60 transition-all cursor-pointer group flex flex-col shadow-md active:scale-[0.99]"
+              className="bg-[#070D1A] rounded-xl border border-slate-800 overflow-hidden hover:border-amber-500/60 transition-all cursor-pointer group flex flex-col shadow-md active:scale-[0.99]"
             >
               <div className="relative w-full h-52 bg-slate-900 overflow-hidden">
                 <Image
@@ -797,27 +806,27 @@ export default function HomeOverviewView({ onNavigateTab }: HomeOverviewViewProp
                   className="object-cover group-hover:scale-105 transition-transform duration-300"
                   unoptimized
                 />
-                <span className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded bg-slate-950/85 backdrop-blur text-[10px] font-mono text-amber-300 border border-amber-500/40 whitespace-nowrap">
+                <span className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded bg-slate-950/90 backdrop-blur text-[11px] font-mono text-amber-300 border border-amber-500/40 whitespace-nowrap">
                   فيينا 1944 · ارتفاع 55م
                 </span>
-                <span className="absolute bottom-2.5 left-2.5 px-2 py-0.5 rounded bg-slate-950/80 backdrop-blur text-[9px] font-mono text-slate-300 border border-slate-700 whitespace-nowrap">
+                <span className="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded bg-slate-950/85 backdrop-blur text-[11px] font-mono text-slate-200 border border-slate-700 whitespace-nowrap">
                   Gefechtsturm Augarten (Bauart 3)
                 </span>
               </div>
-              <div className="p-4 flex-1 flex flex-col justify-between space-y-2">
-                <div>
-                  <h4 className="font-bold text-white text-sm group-hover:text-amber-300 transition-colors whitespace-nowrap overflow-hidden text-ellipsis">
+              <div className="p-4 flex-1 flex flex-col justify-between space-y-2.5">
+                <div className="space-y-1">
+                  <h4 className="font-bold text-white text-sm sm:text-base font-display group-hover:text-amber-300 transition-colors leading-snug">
                     برج قتال أوغارتن الأسطواني (Vienna 1944)
                   </h4>
-                  <p className="text-slate-400 text-xs leading-relaxed mt-1">
+                  <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
                     أطول برج دفاع جوي أسطواني شُيّد في التاريخ مع 4 منصات مدافع زاوية توفر نيراناً متقاطعة تغطي الأفق.
                   </p>
                 </div>
-                <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between text-[11px]">
-                  <span className="text-emerald-400 font-mono font-medium">
-                    الرديف السعودي: صواري 380kV بارتفاع 110م
+                <div className="pt-2.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span className="text-emerald-400 font-medium">
+                    المقابل المقترح: صواري 380kV بارتفاع 110 أمتار
                   </span>
-                  <span className="text-amber-400 flex items-center gap-1 group-hover:text-amber-300 transition-colors font-medium">
+                  <span className="text-amber-300 flex items-center gap-1 group-hover:text-amber-200 transition-colors font-medium">
                     <span>فتح بطاقة المواصفات والمعدات</span>
                     <ArrowRight className="w-3.5 h-3.5 rotate-180" />
                   </span>

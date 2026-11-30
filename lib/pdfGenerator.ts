@@ -20,8 +20,8 @@ function drawOfficialHeader(doc: jsPDF, pageWidth: number, title: string, subtit
   // Header Typography
   doc.setTextColor(255, 255, 255);
   doc.setFont("helvetica", "bold");
-  doc.setFontSize(13);
-  doc.text("KINGDOM OF SAUDI ARABIA - MINISTRY OF DEFENSE", pageWidth / 2, 10, { align: "center" });
+  doc.setFontSize(12);
+  doc.text("UNOFFICIAL RESEARCH INITIATIVE & PROPOSED ENGINEERING CONCEPT", pageWidth / 2, 10, { align: "center" });
 
   doc.setFontSize(8.5);
   doc.setFont("helvetica", "normal");
@@ -45,11 +45,11 @@ function drawOfficialFooter(doc: jsPDF, pageWidth: number, pageHeight: number, p
   doc.setLineWidth(0.3);
   doc.line(14, footerY, pageWidth - 14, footerY);
 
-  doc.setFontSize(6.5);
+  doc.setFontSize(6.2);
   doc.setFont("helvetica", "normal");
   doc.setTextColor(100, 116, 139);
-  doc.text("KINGDOM OF SAUDI ARABIA | HIGH COMMISSION FOR INDUSTRIAL SECURITY (HCIS) & SBC 301 COMPLIANT", 14, footerY + 4.5);
-  doc.text(`CONFIDENTIAL ENGINEERING STUDY | PAGE ${pageNum} OF ${totalPages}`, pageWidth - 14, footerY + 4.5, { align: "right" });
+  doc.text("PROPOSER: FAHAD KHALID AL-GHAMDI - SEDR GROUP CO. - ROYAL COMMISSION - JAZAN ECONOMIC CITY", 14, footerY + 4.5);
+  doc.text(`UNOFFICIAL CONCEPTUAL PROPOSAL | PAGE ${pageNum} OF ${totalPages}`, pageWidth - 14, footerY + 4.5, { align: "right" });
 }
 
 // Helper: Draw vector CAD technical drawing of the Pylon Bastion Elevation
@@ -310,14 +310,14 @@ export function generateAndDownloadPDF(options: PDFExportOptions): boolean {
       doc.setLineWidth(0.3);
       doc.roundedRect(margin, currentY, pageWidth - margin * 2, 13, 1.5, 1.5, "FD");
 
-      doc.setFontSize(7.5);
+      doc.setFontSize(7.2);
       doc.setTextColor(30, 41, 59);
       doc.setFont("helvetica", "bold");
-      doc.text("DOCUMENT REF: KSA-MOD-PYLON-FLAK-2026-REV3", margin + 4, currentY + 5);
+      doc.text("CONCEPT REF: PYLON-FLAK-CONCEPT-2026", margin + 4, currentY + 5);
       doc.text(`DATE OF ISSUE: ${new Date().toLocaleDateString("en-GB")}`, margin + 4, currentY + 9.5);
 
-      doc.text("SECURITY CLASSIFICATION: CONFIDENTIAL ENGINEERING STUDY", pageWidth - margin - 4, currentY + 5, { align: "right" });
-      doc.text("INITIATIVE PROPOSER: FAHAD KHALID AL-GHAMDI - ROYAL COMMISSION", pageWidth - margin - 4, currentY + 9.5, { align: "right" });
+      doc.text("STATUS: UNOFFICIAL RESEARCH & CONCEPTUAL PROPOSAL", pageWidth - margin - 4, currentY + 5, { align: "right" });
+      doc.text("PROPOSER: FAHAD KHALID AL-GHAMDI - SEDR GROUP CO. - ROYAL COMMISSION - JAZAN", pageWidth - margin - 4, currentY + 9.5, { align: "right" });
 
       currentY += 16;
 
@@ -582,8 +582,8 @@ export function generateAndDownloadPDF(options: PDFExportOptions): boolean {
       doc.text("• Direct Lightning Stroke Capacity: Withstands 250 kA surges (10/350 us wave) via Early Streamer Emission (CTS/ESE).", margin + 4, currentY + 6.5);
       doc.text("• Deep Chemical Earthing Grid: Radial copper array with earthing resistance < 0.8 Ohm completely isolated from 380kV lines.", margin + 4, currentY + 13);
       doc.text("• Dual MIL-STD-188-125 Faraday Enclosure: Mu-Metal shielding against high electromagnetic field induction from power conductors.", margin + 4, currentY + 19.5);
-      doc.text("• Inductive Power Tap-Off & Lithium Titanate Backup: Continuous 380kV induction charging backed by LTO batteries.", margin + 4, currentY + 26);
-      doc.text("• High-Speed C4I Linkage: 100 Gbps dielectric OPGW fiber optic interconnect between bastion clusters.", margin + 4, currentY + 32.5);
+      doc.text("• Inductive Power Tap-Off (50-100 kW Laser) & LTO Backup: Preliminary conceptual estimate requiring joint SEC grid reliability validation.", margin + 4, currentY + 26);
+      doc.text("• High-Speed C4I Linkage: Proposed dielectric OPGW fiber optic interconnect concept between bastion clusters.", margin + 4, currentY + 32.5);
 
       currentY += 42;
 
@@ -632,34 +632,30 @@ export function generateAndDownloadPDF(options: PDFExportOptions): boolean {
 
       currentY += 32;
 
-      // Section Title: Endorsement & Signature Block
+      // Section Title: Conceptual Framing & Proposer Attribution
       doc.setFillColor(16, 185, 129);
       doc.rect(margin, currentY, 3, 6, "F");
       doc.setFontSize(10);
       doc.setTextColor(15, 23, 42);
       doc.setFont("helvetica", "bold");
-      doc.text("8. OFFICIAL ENGINEERING VALIDATION & ENDORSEMENT", margin + 5, currentY + 4.8);
+      doc.text("8. CONCEPTUAL FRAMING, JOINT STUDY SCOPE & PROPOSER ATTRIBUTION", margin + 5, currentY + 4.8);
 
       currentY += 8;
 
       doc.setFillColor(248, 250, 252);
       doc.setDrawColor(16, 185, 129);
       doc.setLineWidth(0.4);
-      doc.roundedRect(margin, currentY, tableW, 24, 1.5, 1.5, "FD");
+      doc.roundedRect(margin, currentY, tableW, 25, 1.5, 1.5, "FD");
 
-      doc.setFontSize(7.5);
+      doc.setFontSize(7.2);
       doc.setTextColor(15, 23, 42);
       doc.setFont("helvetica", "bold");
-      doc.text("INITIATIVE AUTHOR: FAHAD KHALID AL-GHAMDI", margin + 4, currentY + 6.5);
+      doc.text("INITIATIVE PROPOSER: FAHAD KHALID AL-GHAMDI - SEDR GROUP CO. - ROYAL COMMISSION - JAZAN ECONOMIC CITY", margin + 4, currentY + 6);
       doc.setFont("helvetica", "normal");
       doc.setTextColor(51, 65, 85);
-      doc.text("Royal Commission for Jubail and Yanbu | Strategic Infrastructure Defense Initiative", margin + 4, currentY + 12);
-      doc.text("Certified compliant with High Commission for Industrial Security (HCIS) Directives and Saudi Building Code (SBC 301).", margin + 4, currentY + 17.5);
-
-      doc.setFontSize(7.5);
-      doc.setFont("helvetica", "bold");
-      doc.setTextColor(6, 95, 70);
-      doc.text("OFFICIAL STAMP / CERTIFICATION: APPROVED", pageWidth - margin - 4, currentY + 12, { align: "right" });
+      doc.text("Disclaimer: Unofficial research & conceptual engineering proposal. Not endorsed by or affiliated with any government ministry.", margin + 4, currentY + 11.5);
+      doc.text("Engineering Scope: Platform loads (+30t) and inductive HEL power tapping (50-100 kW) are preliminary conceptual estimates", margin + 4, currentY + 16.5);
+      doc.text("subject to joint structural design load validation and grid reliability testing with Ministry & Saudi Electricity Co. engineers.", margin + 4, currentY + 21.5);
 
       drawOfficialFooter(doc, pageWidth, pageHeight, 3, 3);
     } else if (options.optionType === "structural_cad") {

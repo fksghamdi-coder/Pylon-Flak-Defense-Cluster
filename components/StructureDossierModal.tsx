@@ -63,10 +63,10 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
     powerSupply: "استجرار حثي كهرومغناطيسي مباشر (Gigawatt Grid Tap 150 kVA)",
     structuralMaterials: "فولاذ إنشائي عالي الإجهاد S355J2 + ممتصات صدمات Magnetorheological",
     description: "استثمار هندسي رائد يستغل أكثر من 90,000 كم من خطوط الضغط العالي القائمة بالمملكة عبر تزويدها بمنصات علوية تخمد ارتدادات الإطلاق 92% وتستجر الطاقة حثياً دون حرق وقود الديزل أو تشييد قواعد منعزلة من الصفر.",
-    tacticalNecessityAsFinalDefense: "تعتبر هذه الأبراج الشاهقة «خط الدفاع الأخير» الفاصل لحماية المنشآت الحيوية ومصافي التكرير؛ حيث تكشف طيران المسيرات وصواريخ الكروز الملاصقة للتضاريس (Terrain Masking) من مسافة 45-65 كم بدلاً من 15 كم أرضياً، وتدمرها بالليزر والرشاشات فوراً قبل وصولها لأسوار المنشأة.",
+    tacticalNecessityAsFinalDefense: "تُعد هذه الأبراج الشاهقة «خط الدفاع الأخير» الفاصل لحماية المنشآت الحيوية ومصافي التكرير؛ حيث تكشف طيران المسيّرات وصواريخ الكروز الملاصقة للتضاريس (Terrain Masking) من مسافة 45-65 كم بدلاً من 15 كم أرضياً، وتدمرها بالليزر والرشاشات فوراً قبل وصولها لأسوار المنشأة.",
     equipmentCountSummary: "6 قطع ومعدات عسكرية تكتيكية رئيسية مدمجة",
     architecturalSpecs: {
-      "المسافة العازلة الكهربائية": "4.8 متراً (Dielectric Clearance للجهد 380kV)",
+      "المسافة العازلة الكهربائية": "4.8 أمتار (Dielectric Clearance للجهد 380kV)",
       "عزم امتصاص الارتداد": "28 kN بمخمدات هيدروليكية مغناطيسية",
       "زمن استجابة المنظومة": "< 1.2 ثانية عبر ربط الألياف الضوئية OPGW",
       "قوس التغطية الرادارية": "360° دائرية متقاطعة بدون نقاط عمياء",
@@ -81,7 +81,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         quantity: "1 وحدة متكاملة على قمة الصاري",
         weight: "1,200 كجم",
         powerDraw: "22 kW (استجرار حثي مباشر من الخطوط)",
-        effectiveRange: "120 كم للأهداف التقليدية / 45 كم للمسيرات متناهية الصغر (RCS 0.01m²)",
+        effectiveRange: "120 كم للأهداف التقليدية / 45 كم للمسيّرات متناهية الصغر (RCS 0.01m²)",
         mountingLocation: "أعلى نقطة بالبرج (منسوب +110م) داخل قبة رادوم عازلة",
         mountingMethod: "تثبيت ميكانيكي بمسامير تيتانيوم Ti-6Al-4V على حلقة ارتكاز معزولة كهرومغناطيسياً بقفص فاراداي مزدوج.",
         installationSteps: [
@@ -108,7 +108,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         id: "twin_cannon_35mm_ahead",
         name: "مدفع الرشاش الثنائي 35mm AHEAD الليزري الموجه آلياً",
         category: "cannon",
-        role: "الاعتراض الفوري الفتاك لأسراب المسيرات وصواريخ الكروز الشبحية",
+        role: "الاعتراض الفوري الفتاك لأسراب المسيّرات وصواريخ الكروز الشبحية",
         quantity: "1 برج مدفعي ثنائي السبطانة",
         weight: "3,400 كجم مع مخزن الذخيرة التكتيكي",
         powerDraw: "12 kW لمحركات التوجيه السيرفو والمغذي الآلي",
@@ -118,7 +118,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         installationSteps: [
           "تثبيت حلقة توزيع الأحمال السفلية المربوطة بروافد البرج الفولاذية.",
           "تركيب أسطوانات التخميد الهيدروليكي وضبط لزوجة السائل الممغنط.",
-          "تنزيل وتثبيت البرج المدفعي وربط سبطانات 35mm بحواسب إدارة الرمي.",
+          "تنزيل وتثبيت البرج المدفعي وربط سبطانات 35mm بحواسيب إدارة الرمي.",
           "تحميل مخزن الذخائر وتجربة التوجيه السريع بزاوية سمت 360° وارتفاع -5° إلى +85°."
         ],
         billOfMaterials: [
@@ -139,7 +139,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         id: "hel_laser_ciws_100kw",
         name: "مدفع الليزر عالي الطاقة 100kW HEL Laser CIWS",
         category: "laser",
-        role: "إحراق وتعطيل بصريات ورؤوس التوجيه للمسيرات والصواريخ بتكلفة شبه معدومة",
+        role: "إحراق وتعطيل بصريات ورؤوس التوجيه للمسيّرات والصواريخ بتكلفة شبه معدومة",
         quantity: "1 منظومة ليزر موجهة برأس كهروبصري",
         weight: "1,850 كجم",
         powerDraw: "75 kW أثناء النبض المستمر (استجرار حثي مباشر)",
@@ -153,7 +153,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
           "معايرة شعاع الليزر 1.06 µm مع نقطة التهديف البصرية FLIR."
         ],
         billOfMaterials: [
-          "بلورات ليزر الإيتريوم والألومنيوم والغرانيت (Yb:YAG Fiber Cores)",
+          "بلورات ليزر الإيتريوم والألومنيوم والعقيق (Yb:YAG Fiber Cores)",
           "بصريات ومرايا مطلية بطبقات السيليكا المصهورة عاكسة للحرارة",
           "مستشعر حراري ثلاثي الأطياف MWIR/LWIR عالي الحساسية",
           "مصفوفة مكثفات فائقة الشحن لتفريغ الطاقة بنبضات حارقة"
@@ -162,7 +162,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         specifications: {
           "قدرة الشعاع": "100 كيلوواط ليزر ليفي مستمر",
           "طول الموجة": "1.064 ميكرومتر (نفاذية جوية ممتازة في بيئة الصحراء)",
-          "زمن الحرق للهدف": "< 1.5 ثانية لإشعال خزان وقود المسيرة",
+          "زمن الحرق للهدف": "< 1.5 ثانية لإشعال خزان وقود المسيّرة",
           "تكلفة الطلقة الواحدة": "أقل من 15 ريالاً سعودياً (كهرباء فقط)"
         }
       },
@@ -170,7 +170,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         id: "induction_power_tap_coil",
         name: "محول الاستجرار الحثي الذكي من خط 380kV (Gigawatt Tap)",
         category: "power",
-        role: "توفير مصدر طاقة كهربائية لا نهائي لتشغيل الليزر والرادار دون قوافل ديزل",
+        role: "توفير مصدر طاقة كهربائية مستمر لتشغيل الليزر والرادار دون قوافل ديزل (فرضية خاضعة للدراسة المشتركة)",
         quantity: "مجموعة ملفات اقتران حثي ثلاثية الأطوار",
         weight: "850 كجم",
         powerDraw: "استجرار 150 kVA تحويلية مستمرة",
@@ -214,7 +214,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
     powerSupply: "مولدات توربينية مدمجة + ربط شبكي مزدوج + خلايا شمسية",
     structuralMaterials: "سبائك صلب مدرع HARDOX 500 مع تصفيح كيفلار مركب ومقاومة زلازل وعصف",
     description: "أبراج دفاع جوي صلبة معيارية تشيد في المحيط المباشر للمصافي والموانئ ومحطات التحلية ومستودعات النفط الاستراتيجية؛ تجمع بين منصات إطلاق صواريخ عمودية VLS ورشاشات مدفعية ورادارات مصفوفة طورية ثابتة لتشكل جداراً نارياً لا يمكن اختراقه.",
-    tacticalNecessityAsFinalDefense: "تمثل هذه الأبراج الحل النهائي لمعضلة الهجوم التشبعي بالمقذوفات والمسيرات الانتحارية المنخفضة جداً؛ حيث تُغلق كافة الممرات التضاريسية المحيطة بالمرافق البترولية وتوفر مظلة حماية متقاطعة 360 درجة تمنع أي تهديد من الوصول للأهداف الحيوية.",
+    tacticalNecessityAsFinalDefense: "تمثل هذه الأبراج الحل النهائي لمعضلة الهجوم التشبعي بالمقذوفات والمسيّرات الانتحارية المنخفضة جداً؛ حيث تُغلق كافة الممرات التضاريسية المحيطة بالمرافق البترولية وتوفر مظلة حماية متقاطعة 360 درجة تمنع أي تهديد من الوصول للأهداف الحيوية.",
     equipmentCountSummary: "8 منظومات ومنصات قتالية ورادارية متكاملة",
     architecturalSpecs: {
       "عمق الأساسات": "18 متراً في الصخر (8 أوتاد Deep Micropiles)",
@@ -228,7 +228,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         id: "vls_missile_pod_quad",
         name: "قواذف الصواريخ العمودية المدمجة (VLS Quad-Cell SAM Pods)",
         category: "missile",
-        role: "الاعتراض الصاروخي السريع لصواريخ الكروز والطائرات المسيرة والمقاتلات",
+        role: "الاعتراض الصاروخي السريع لصواريخ الكروز والطائرات المسيّرة والمقاتلات",
         quantity: "4 إلى 8 خلايا إطلاق عمودية (16 - 32 صاروخاً)",
         weight: "6,800 كجم متضمنة الصواريخ وحاويات الإطلاق",
         powerDraw: "15 kW لأنظمة الفحص والتهيئة والإطلاق",
@@ -238,14 +238,14 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         installationSteps: [
           "تثبيت إطارات خلايا VLS في الهيكل الأوسط للبرج.",
           "تركيب منظومة فتح الأغطية الهيدروليكية السريعة.",
-          "توصيل مسارات نقل الإحداثيات من رادار البرج لحواسب توجيه الصواريخ.",
+          "توصيل مسارات نقل الإحداثيات من رادار البرج لحواسيب توجيه الصواريخ.",
           "تلقيم حاويات الصواريخ الجاهزة عبر ونش التحميل الداخلي للبرج."
         ],
         billOfMaterials: [
           "حاويات إطلاق مصنوعة من ألياف الكربون المقوى وراتنج الإيبوكسي",
           "صواريخ دفاع جوي اعتراضية موجهة بالرادار النشط / الأشعة تحت الحمراء",
           "صمامات أمان وقنوات عادم مطلية بالسيراميك المقاوم للحرارة 2,200°C",
-          "أنظمة تحكم إلكترونية مكررة ثلاثياً مع حواسب توجيه فوري"
+          "أنظمة تحكم إلكترونية مكررة ثلاثياً مع حواسيب توجيه فوري"
         ],
         coolingAndSafety: "أنظمة إطفاء حريق تلقائية بغاز Novec، وتفريغ عادم جانبي بعيداً عن أجهزة الرادار.",
         specifications: {
@@ -276,7 +276,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
           "آلاف العناصر المشعة من نتريد الغاليوم (GaN Power Amplifiers)",
           "ألواح حماية كهرومغناطيسية من سبائك النحاس والفضة",
           "مشتتات حرارية من الألومنيوم المؤكسد فائق التوصيل",
-          "حواسب معالجة إشارات عالية السرعة مزودة بشرائح FPGA العسكرية"
+          "حواسيب معالجة إشارات عالية السرعة مزودة بشرائح FPGA العسكرية"
         ],
         coolingAndSafety: "تبريد سائل متطور متصل بمبردات التوربين بالبرج مع تغطية طوارئ.",
         specifications: {
@@ -290,7 +290,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         id: "directed_ew_jammer",
         name: "منظومة الحرب الإلكترونية والتشويش الموجه (Directed EW / C-UAS)",
         category: "radar",
-        role: "قطع قنوات التحكم والاتصال والملاحة بالأقمار الاصطناعية للمسيرات المعادية",
+        role: "قطع قنوات التحكم والاتصال والملاحة بالأقمار الاصطناعية للمسيّرات المعادية",
         quantity: "4 قطاعات تشويش اتجاهي عالية القدرة",
         weight: "750 كجم",
         powerDraw: "18 kW",
@@ -344,7 +344,7 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         name: "مدفع الفلاك الثنائي الثقيل 12.8cm FlaK 40 Zwilling",
         category: "cannon",
         role: "الاشتباك مع أسراب القاذفات على ارتفاعات شاهقة",
-        quantity: "4 منصات ثنائية (8 سبطانات عيار 128 مم)",
+        quantity: "4 منصات ثنائية (8 سبطانات عيار 128 ملم)",
         weight: "26,500 كجم لكل منصة",
         powerDraw: "محركات كهربائية لتغذية الذخيرة والتوجيه",
         effectiveRange: "14,800 متر سقف ارتفاع أقصى",
@@ -382,13 +382,13 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
     payloadCapacity: "حمولة قتالية متكاملة مع منصات مدافع متقدمة",
     powerSupply: "محطة توليد كهرباء داخلية مع مضخات هواء مفلتر",
     structuralMaterials: "خرسانة مسلحة بقضبان صلب مزدوجة لتشتيت عصف الانفجارات",
-    description: "أحدث تصاميم قلاع الدفاع الجوي؛ حيث تم استبدال الشكل المربع بالشكل الأسطواني لتشتيت موجات عصف القنابل وتقليل المقاومة الهوائية، وهو المبدأ الذي تتبناه الهياكل الشبكية السعودية الحديثة للتخلص التام من قوى العصف والرياح.",
+    description: "أحدث تصاميم قلاع الدفاع الجوي؛ حيث استُبدل الشكل المربع بالشكل الأسطواني لتشتيت موجات عصف القنابل وتقليل المقاومة الهوائية، وهو المبدأ الذي تتبناه الهياكل الشبكية السعودية الحديثة للتخلص التام من قوى العصف والرياح.",
     tacticalNecessityAsFinalDefense: "أثبت التصميم الأسطواني المعزز قدرة فائقة على النجاة والاستمرار في القتال حتى بعد تدمير المحيط الخارجي بالكامل.",
-    equipmentCountSummary: "4 منصات مدافع ثنائية 128 مم + منصات 37 مم و 20 مم",
+    equipmentCountSummary: "4 منصات مدافع ثنائية 128 ملم + منصات 37 ملم و20 ملم",
     architecturalSpecs: {
       "الشكل الهندسي": "أسطواني مضلع بـ 16 ضلعاً لتشتيت الصدمات",
       "ارتفاع البرج": "55 متراً فوق حدائق فيينا",
-      "مقاومة العصف": "صمم ليصمد أمام قنابل زنة 1,000 كجم بدون أي تشقق",
+      "مقاومة العصف": "صُمم ليصمد أمام قنابل زنة 1,000 كجم بدون أي تشقق",
       "الحالة الراهنة": "قائم وسليم 100% حتى اليوم كشاهد معماري"
     },
     militaryEquipmentList: [
@@ -411,12 +411,12 @@ export const structureDossiers: { [key: string]: StructureDossierData } = {
         billOfMaterials: [
           "خرسانة عالية المقاومة مدعمة بقضبان حديد التسليح الكثيف",
           "ألواح فولاذية مصفحة بسماكة 20 ملم لحماية المنصات",
-          "مدافع ثنائية 128 مم ومدافع 37 مم أوتوماتيكية"
+          "مدافع ثنائية 128 ملم ومدافع 37 ملم أوتوماتيكية"
         ],
         coolingAndSafety: "تهوية قسرية لغرف التلقيم مع مصاعد ذخيرة مصفحة مقاومة للحريق.",
         specifications: {
           "بروز المنصة": "6 أمتار عن الجدار الخارجي لتأمين زوايا رماية سفلية",
-          "زاوية التغطية": "نيران متقاطعة تغطي كافة جهات الأفق الأربعة"
+          "زاوية التغطية": "نيران متقاطعة تغطي كافة الجهات الأربع للأفق"
         }
       }
     ]
@@ -499,13 +499,13 @@ export default function StructureDossierModal({
                   <span className="text-[11px] text-slate-400">
                     {dossier.renderType === "380kv_retrofit" ? "نموذج صاري 380kV مع المنصة العلوية" : "نموذج البرج التكتيكي المعياري المخصص"}
                   </span>
-                  <span className="text-[10px] font-mono text-emerald-400 mt-2 px-2 py-0.5 rounded bg-slate-950 border border-slate-800">
-                    CAD Spec: Verified Military Load 100%
+                  <span className="text-[11px] font-mono text-emerald-300 mt-2 px-2.5 py-0.5 rounded bg-[#070D1A] border border-slate-800">
+                    CAD Spec: Conceptual Preliminary Model
                   </span>
                 </div>
               )}
 
-              <div className="mt-3 pt-3 border-t border-slate-800/80 flex justify-between items-center text-[11px] font-mono text-slate-400">
+              <div className="mt-3 pt-3 border-t border-slate-800/80 flex justify-between items-center text-[11px] font-mono text-slate-300">
                 <span>الارتفاع الإنشائي: <strong className="text-white">{dossier.height}</strong></span>
                 <span>الحمولة: <strong className="text-emerald-400">{dossier.payloadCapacity}</strong></span>
               </div>
@@ -514,34 +514,34 @@ export default function StructureDossierModal({
             {/* Strategic Overview & Tactical Necessity (7 Cols) */}
             <div className="lg:col-span-7 space-y-3 flex flex-col justify-between">
               <div className="space-y-2">
-                <span className="text-[11px] font-mono text-emerald-400 font-bold block">
+                <span className="text-xs font-mono text-emerald-400 font-bold block">
                   التحليل المعماري والهدف الاستراتيجي:
                 </span>
-                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                <p className="text-slate-200 text-xs sm:text-sm leading-relaxed">
                   {dossier.description}
                 </p>
               </div>
 
               {/* Highlight Box: Tactical Necessity as Final Line of Defense */}
-              <div className="p-3.5 bg-gradient-to-r from-amber-950/40 via-slate-950 to-slate-950 rounded-xl border border-amber-500/40 space-y-1.5 shadow-sm">
+              <div className="p-3.5 bg-gradient-to-r from-amber-950/35 via-[#070D1A] to-[#070D1A] rounded-xl border border-amber-500/40 space-y-1.5 shadow-sm">
                 <div className="flex items-center gap-1.5 text-amber-300 font-bold text-xs">
                   <Shield className="w-4 h-4 text-amber-400 shrink-0" />
                   <span>ضرورة الاستفادة كـ «آخر خط دفاعي» لتحصين المنشآت الحيوية:</span>
                 </div>
-                <p className="text-slate-300 text-[11px] leading-relaxed">
+                <p className="text-slate-200 text-xs leading-relaxed">
                   {dossier.tacticalNecessityAsFinalDefense}
                 </p>
               </div>
 
               {/* Architectural Specs Summary Table */}
-              <div className="grid grid-cols-2 gap-2 text-[11px] font-mono">
-                <div className="p-2 bg-slate-950 rounded-lg border border-slate-800">
-                  <span className="text-slate-400 block text-[9px]">أبعاد القاعدة:</span>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono">
+                <div className="p-2.5 bg-[#070D1A] rounded-lg border border-slate-800">
+                  <span className="text-slate-400 block text-[11px] mb-0.5">أبعاد القاعدة:</span>
                   <span className="text-white font-bold">{dossier.baseDimensions}</span>
                 </div>
-                <div className="p-2 bg-slate-950 rounded-lg border border-slate-800">
-                  <span className="text-slate-400 block text-[9px]">مصدر التغذية الكهربائية:</span>
-                  <span className="text-amber-400 font-bold">{dossier.powerSupply}</span>
+                <div className="p-2.5 bg-[#070D1A] rounded-lg border border-slate-800">
+                  <span className="text-slate-400 block text-[11px] mb-0.5">مصدر التغذية الكهربائية:</span>
+                  <span className="text-amber-300 font-bold">{dossier.powerSupply}</span>
                 </div>
               </div>
             </div>
@@ -551,15 +551,15 @@ export default function StructureDossierModal({
           <div className="space-y-3 pt-4 border-t border-slate-800">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div>
-                <span className="text-[10px] font-mono text-emerald-400 uppercase tracking-wider block">
+                <span className="text-xs font-mono text-emerald-400 block">
                   دليل القطع العسكرية والتجهيزات القابلة للتركيب ({dossier.equipmentCountSummary})
                 </span>
-                <h4 className="text-sm font-bold font-display text-white">
+                <h4 className="text-sm sm:text-base font-bold font-display text-white">
                   المعدات والمنظومات الدفاعية المدمجة على الهيكل:
                 </h4>
               </div>
-              <span className="text-[10px] font-mono text-amber-400 bg-amber-950/50 px-2 py-1 rounded border border-amber-600/30">
-                👇 انقر على أي قطعة لفتح خريطة ومخطط التركيب والتجهيز الهندسي الدقيق
+              <span className="text-[11px] font-mono text-amber-300 bg-amber-950/50 px-2.5 py-1 rounded-lg border border-amber-600/30">
+                انقر على أي قطعة لفتح مخطط التركيب والتجهيز الهندسي الدقيق
               </span>
             </div>
 
@@ -568,11 +568,11 @@ export default function StructureDossierModal({
                 <div
                   key={item.id}
                   onClick={() => setSelectedEquipment(item)}
-                  className="p-3.5 bg-slate-950/90 rounded-xl border border-slate-800 hover:border-emerald-500/60 transition-all cursor-pointer group flex flex-col justify-between space-y-2 hover:bg-slate-950 shadow-md"
+                  className="p-4 bg-[#070D1A] rounded-xl border border-slate-800 hover:border-emerald-500/60 transition-all cursor-pointer group flex flex-col justify-between space-y-2.5 hover:bg-[#0B1221] shadow-md"
                 >
                   <div className="flex items-start justify-between gap-2">
                     <div className="flex items-center gap-2">
-                      <div className="p-1.5 rounded-lg bg-emerald-950/80 text-emerald-400 border border-emerald-800/60 group-hover:scale-105 transition-transform">
+                      <div className="p-1.5 rounded-lg bg-emerald-950/80 text-emerald-400 border border-emerald-800/60 group-hover:scale-105 transition-transform shrink-0">
                         {item.category === "radar" && <Radio className="w-4 h-4" />}
                         {item.category === "cannon" && <Target className="w-4 h-4" />}
                         {item.category === "laser" && <Zap className="w-4 h-4" />}
@@ -580,35 +580,35 @@ export default function StructureDossierModal({
                         {item.category === "power" && <Cpu className="w-4 h-4" />}
                       </div>
                       <div>
-                        <h5 className="font-bold text-white text-xs group-hover:text-emerald-300 transition-colors">
+                        <h5 className="font-bold text-white text-xs sm:text-[13px] group-hover:text-emerald-300 transition-colors leading-snug">
                           {item.name}
                         </h5>
-                        <span className="text-[10px] text-slate-400 block line-clamp-1">
+                        <span className="text-[11px] text-slate-300 block mt-0.5 leading-snug">
                           {item.role}
                         </span>
                       </div>
                     </div>
-                    <span className="text-[9px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-700 shrink-0">
+                    <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-200 border border-slate-700 shrink-0">
                       {item.quantity}
                     </span>
                   </div>
 
-                  <div className="grid grid-cols-3 gap-1.5 text-[10px] font-mono pt-1 border-t border-slate-800/60 text-slate-400">
+                  <div className="grid grid-cols-3 gap-2 text-[11px] font-mono pt-2 border-t border-slate-800/70 text-slate-300">
                     <div>
-                      <span className="block text-[8px] text-slate-500">الوزن:</span>
-                      <span className="text-slate-200 font-bold">{item.weight}</span>
+                      <span className="block text-[11px] text-slate-400">الوزن:</span>
+                      <span className="text-slate-100 font-bold">{item.weight}</span>
                     </div>
                     <div>
-                      <span className="block text-[8px] text-slate-500">الاستهلاك:</span>
-                      <span className="text-amber-400 font-bold">{item.powerDraw}</span>
+                      <span className="block text-[11px] text-slate-400">الاستهلاك:</span>
+                      <span className="text-amber-300 font-bold">{item.powerDraw}</span>
                     </div>
                     <div>
-                      <span className="block text-[8px] text-slate-500">المدى:</span>
-                      <span className="text-emerald-400 font-bold">{item.effectiveRange}</span>
+                      <span className="block text-[11px] text-slate-400">المدى:</span>
+                      <span className="text-emerald-300 font-bold">{item.effectiveRange}</span>
                     </div>
                   </div>
 
-                  <div className="flex items-center justify-between text-[10px] text-emerald-400 pt-1 group-hover:text-emerald-300">
+                  <div className="flex items-center justify-between text-xs text-emerald-400 pt-1 group-hover:text-emerald-300">
                     <span>عرض مخطط التركيب والمواد والتفاصيل الحيوية</span>
                     <ArrowRight className="w-3.5 h-3.5 rotate-180 group-hover:-translate-x-1 transition-transform" />
                   </div>
@@ -619,14 +619,14 @@ export default function StructureDossierModal({
         </div>
 
         {/* Modal Footer */}
-        <div className="p-4 border-t border-slate-800 bg-slate-950/80 flex items-center justify-between text-xs font-mono text-slate-400 shrink-0">
+        <div className="p-4 border-t border-slate-800 bg-[#070D1A] flex items-center justify-between text-xs font-mono text-slate-300 shrink-0">
           <div className="flex items-center gap-2">
-            <CheckCircle className="w-4 h-4 text-emerald-400" />
-            <span>البيانات الهندسية موثقة وفق كود البناء العسكري السعودي</span>
+            <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
+            <span>تقديرات هندسية مفهومية أولية قابلة للدراسة والاختبار المشترك</span>
           </div>
           <button
             onClick={onClose}
-            className="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg transition-colors font-sans font-semibold"
+            className="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg transition-colors font-sans font-semibold cursor-pointer"
           >
             إغلاق النافذة
           </button>
@@ -727,21 +727,21 @@ export default function StructureDossierModal({
               </div>
 
               {/* Exact Specs Grid */}
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-[11px] font-mono">
-                <div className="p-2 bg-slate-950 rounded-lg border border-slate-800">
-                  <span className="text-slate-500 block text-[9px]">الوزن الإجمالي:</span>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs font-mono">
+                <div className="p-2.5 bg-[#070D1A] rounded-lg border border-slate-800">
+                  <span className="text-slate-400 block text-[11px] mb-0.5">الوزن الإجمالي:</span>
                   <span className="text-emerald-400 font-bold">{selectedEquipment.weight}</span>
                 </div>
-                <div className="p-2 bg-slate-950 rounded-lg border border-slate-800">
-                  <span className="text-slate-500 block text-[9px]">استهلاك الطاقة:</span>
-                  <span className="text-amber-400 font-bold">{selectedEquipment.powerDraw}</span>
+                <div className="p-2.5 bg-[#070D1A] rounded-lg border border-slate-800">
+                  <span className="text-slate-400 block text-[11px] mb-0.5">استهلاك الطاقة:</span>
+                  <span className="text-amber-300 font-bold">{selectedEquipment.powerDraw}</span>
                 </div>
-                <div className="p-2 bg-slate-950 rounded-lg border border-slate-800">
-                  <span className="text-slate-500 block text-[9px]">المدى المؤثر:</span>
-                  <span className="text-sky-400 font-bold">{selectedEquipment.effectiveRange}</span>
+                <div className="p-2.5 bg-[#070D1A] rounded-lg border border-slate-800">
+                  <span className="text-slate-400 block text-[11px] mb-0.5">المدى المؤثر:</span>
+                  <span className="text-sky-300 font-bold">{selectedEquipment.effectiveRange}</span>
                 </div>
-                <div className="p-2 bg-slate-950 rounded-lg border border-slate-800">
-                  <span className="text-slate-500 block text-[9px]">العدد المخصص:</span>
+                <div className="p-2.5 bg-[#070D1A] rounded-lg border border-slate-800">
+                  <span className="text-slate-400 block text-[11px] mb-0.5">العدد المخصص:</span>
                   <span className="text-white font-bold">{selectedEquipment.quantity}</span>
                 </div>
               </div>

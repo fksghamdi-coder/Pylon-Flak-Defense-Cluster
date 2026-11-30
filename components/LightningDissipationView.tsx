@@ -28,7 +28,7 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
   return (
     <div className="space-y-6">
       {/* Banner */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-6 relative overflow-hidden">
+      <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-6 relative overflow-hidden">
         <div className="w-full flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
           <div className="space-y-2 flex-1 w-full">
             <div className="flex items-center gap-2 text-xs font-mono text-sky-400">
@@ -38,10 +38,10 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
             <h2 className="text-xl sm:text-2xl font-bold font-display text-white">
               منظومة مشتتات الصواعق والتفريغ الأيوني والعزل عن خطوط 380kV
             </h2>
-            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+            <p className="text-slate-200 text-xs sm:text-sm leading-relaxed">
               تُعد أبراج الضغط العالي التي يصل ارتفاعها إلى 120 متراً في الصحراء والسهول مصيدة طبيعية لضربات الصواعق،
-              كما أنها تحمل خطوطاً بجهد كهربائي يصل إلى <strong className="text-amber-400">380,000 و 500,000 فولت</strong> تولّد حقولاً كهرومغناطيسية
-              عنيفة. تم تزويد المنظومة برؤوس تفريغ شحنات أيونية استباقية (CTS) وشبكة تأريض عميقة وعوازل فاراداي تحمي الحواسب النارية والرادارات من أي تعطل أو احتراق.
+              كما أنها تحمل خطوطاً بجهد كهربائي يصل إلى <strong className="text-amber-300">380,000 و500,000 فولت</strong> تولّد حقولاً كهرومغناطيسية
+              عنيفة. جرى تزويد المنظومة برؤوس تفريغ شحنات أيونية استباقية (CTS) وشبكة تأريض عميقة وعوازل فاراداي تحمي الحواسيب النارية والرادارات من أي تعطل أو احتراق.
             </p>
           </div>
 
@@ -63,15 +63,15 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
       {/* Main Grid: Interactive Lightning & Grounding Schematic */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left: Interactive Dissipation Graphic (7 Cols) */}
-        <div className="lg:col-span-7 bg-slate-950 border border-slate-800 rounded-xl p-5 flex flex-col justify-between">
-          <div className="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+        <div className="lg:col-span-7 bg-[#070D1A] border border-slate-800/90 rounded-xl p-5 flex flex-col justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3 mb-4">
             <div className="flex items-center gap-2">
               <Shield className="w-4 h-4 text-sky-400" />
-              <span className="text-xs font-mono text-sky-400 font-bold uppercase">
+              <span className="text-xs font-mono text-sky-300 font-bold">
                 مخطط مسار تفريغ الصاعقة وحزام فاراداي الواقي
               </span>
             </div>
-            <span className="text-xs font-mono text-slate-400">
+            <span className="text-xs font-mono text-slate-300">
               مقاومة التأريض: {groundResistance} أوم (الحد الأقصى المسموح: 1.0 أوم)
             </span>
           </div>
@@ -123,7 +123,7 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
                 قفص فاراداي مزدوج (MIL-STD)
               </text>
               <text x="250" y="202" fill="#6ee7b7" fontSize="8" textAnchor="middle">
-                حماية الحواسب 99.98% من النبضات
+                حماية الحواسيب 99.98% من النبضات
               </text>
 
               {/* Steel Transmission Lattice Body */}
@@ -173,79 +173,79 @@ export default function LightningDissipationView({ soundEnabled }: LightningDiss
           </div>
 
           {/* Real-time Telemetry Metrics */}
-          <div className="mt-4 pt-3 border-t border-slate-800 grid grid-cols-3 gap-2 text-center text-xs">
-            <div className="p-2 bg-slate-900 rounded-lg border border-slate-800">
-              <span className="text-slate-400 block">أقصى تيار صدمة:</span>
+          <div className="mt-4 pt-3 border-t border-slate-800 grid grid-cols-3 gap-2.5 text-center text-xs">
+            <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800/90 space-y-0.5">
+              <span className="text-slate-300 block">أقصى تيار صدمة:</span>
               <span className="font-mono font-bold text-sky-400 text-sm">{strikeCurrent} kA</span>
-              <span className="text-[10px] text-slate-500 block">تفريغ فوري في 25 µs</span>
+              <span className="text-[11px] text-slate-400 block">تفريغ فوري في 25 µs</span>
             </div>
 
-            <div className="p-2 bg-slate-900 rounded-lg border border-slate-800">
-              <span className="text-slate-400 block">مقاومة شبكة التأريض:</span>
+            <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800/90 space-y-0.5">
+              <span className="text-slate-300 block">مقاومة شبكة التأريض:</span>
               <span className="font-mono font-bold text-emerald-400 text-sm">{groundResistance} Ω</span>
-              <span className="text-[10px] text-slate-500 block">آبار كيميائية نشطة</span>
+              <span className="text-[11px] text-slate-400 block">آبار كيميائية نشطة</span>
             </div>
 
-            <div className="p-2 bg-slate-900 rounded-lg border border-slate-800">
-              <span className="text-slate-400 block">كفاءة حجب النبضة EMP:</span>
+            <div className="p-2.5 bg-[#0B1221] rounded-lg border border-slate-800/90 space-y-0.5">
+              <span className="text-slate-300 block">كفاءة حجب النبضة EMP:</span>
               <span className="font-mono font-bold text-emerald-400 text-sm">{shieldingEfficiency}%</span>
-              <span className="text-[10px] text-slate-500 block">عزل تام للحواسب النارية</span>
+              <span className="text-[11px] text-slate-400 block">عزل تام للحواسيب النارية</span>
             </div>
           </div>
         </div>
 
         {/* Right: Technical Protection Protocol Details (5 Cols) */}
         <div className="lg:col-span-5 space-y-4">
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4">
+          <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-4">
             <h3 className="font-bold font-display text-white text-base border-b border-slate-800 pb-3 flex items-center gap-2">
               <Shield className="w-4 h-4 text-sky-400" />
               <span>استراتيجية الحماية الكهربائية المتعددة الطبقات</span>
             </h3>
 
-            <div className="space-y-3.5 text-xs">
+            <div className="space-y-4 text-xs sm:text-[13px]">
               <div className="space-y-1">
-                <span className="font-semibold text-slate-200 block">
+                <span className="font-bold text-slate-100 block">
                   1. مشتتات الشحنات الأيونية المسبقة (Charge Transfer System - CTS)
                 </span>
-                <p className="text-slate-400 leading-relaxed">
-                  على خلاف موانع الصواعق التقليدية التي تجذب الصاعقة إليها، تقوم رؤوس CTS بتفريغ الشحنات الكهربائية الساكنة المتراكمة من الأرض إلى السحاب بشكل هادئ ومستمر، مما يمنع تكوّن فرق الجهد الصاعق في محيط البرج بنسبة تتجاوز 90%.
+                <p className="text-slate-300 leading-relaxed">
+                  على خلاف مانعات الصواعق التقليدية التي تجذب الصاعقة إليها، تقوم رؤوس CTS بتفريغ الشحنات الكهربائية الساكنة المتراكمة من الأرض إلى السحاب بشكل هادئ ومستمر، مما يمنع تكوّن فرق الجهد الصاعق في محيط البرج بنسبة تتجاوز 90%.
                 </p>
               </div>
 
               <div className="space-y-1">
-                <span className="font-semibold text-slate-200 block">
+                <span className="font-bold text-slate-100 block">
                   2. مسارات التفريغ النحاسية المعزولة (Isolated Down-Conductors)
                 </span>
-                <p className="text-slate-400 leading-relaxed">
-                  في حال حدوث صاعقة مباشرة، يتم توجيه تيار الصاعقة عبر كابلات نحاسية مجدولة سميكة معزولة ببوليمير فائق، بعيداً تماماً عن الكابلات العسكرية وهيكل الرادار، لتفريغها مباشرة في الأرض.
+                <p className="text-slate-300 leading-relaxed">
+                  في حال حدوث صاعقة مباشرة، يُوجَّه تيار الصاعقة عبر كابلات نحاسية مجدولة سميكة معزولة ببوليمر فائق، بعيداً تماماً عن الكابلات العسكرية وهيكل الرادار، لتفريغها مباشرة في الأرض.
                 </p>
               </div>
 
               <div className="space-y-1">
-                <span className="font-semibold text-slate-200 block">
+                <span className="font-bold text-slate-100 block">
                   3. العزل الكهرومغناطيسي ضد خطوط 380kV / 500kV
                 </span>
-                <p className="text-slate-400 leading-relaxed">
-                  تم تغليف غرف المعالجة الرادارية وحواسب التوجيه الليزري بصفائح مصنوعة من مادة Mu-Metal النفاذة مغناطيسياً، تمنع التيارات الحثية الضخمة الناتجة عن خطوط الطاقة من التأثير على دقة التوجيه وحساسية التتبع.
+                <p className="text-slate-300 leading-relaxed">
+                  غُلّفت غرف المعالجة الرادارية وحواسيب التوجيه الليزري بصفائح مصنوعة من مادة Mu-Metal النفاذة مغناطيسياً، تمنع التيارات الحثية الضخمة الناتجة عن خطوط الطاقة من التأثير على دقة التوجيه وحساسية التتبع.
                 </p>
               </div>
 
               <div className="space-y-1">
-                <span className="font-semibold text-slate-200 block">
+                <span className="font-bold text-slate-100 block">
                   4. استجرار الطاقة الهجين والآمن (Galvanic Grid Tap + APU)
                 </span>
-                <p className="text-slate-400 leading-relaxed">
-                  تستجر المنظومة طاقتها التشغيلية عبر محولات حثية معزولة هوائياً، مع بنك بطاريات تيتانات الليثيوم (LTO) ومولد توربيني يعمل كحاجز عازل (Buffer) يمنع أي ارتداد كهربائي من الشبكة في حال حدوث ماس كهربائي.
+                <p className="text-slate-300 leading-relaxed">
+                  تستجر المنظومة طاقتها التشغيلية عبر محولات حثية معزولة هوائياً، مع بنك بطاريات تيتانات الليثيوم (LTO) ومولد توربيني يعمل حاجزاً عازلاً (Buffer) يمنع أي ارتداد كهربائي من الشبكة في حال حدوث تماس كهربائي.
                 </p>
               </div>
             </div>
           </div>
 
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 text-xs space-y-2">
-            <span className="text-slate-300 font-semibold block">
+          <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-4 text-xs sm:text-[13px] space-y-2">
+            <span className="text-slate-100 font-bold block">
               الربط البصري العازل (Dielectric Fiber-Optic Links):
             </span>
-            <p className="text-slate-400 leading-relaxed">
+            <p className="text-slate-300 leading-relaxed">
               جميع وصلات نقل البيانات بين الرادار والمدافع وغرفة التحكم هي كابلات ألياف زجاجية غير موصلة للكهرباء (Non-Conductive Glass Fiber)، مما يستحيل معه انتقال أي شحنة صاعقة من برج إلى برج آخر.
             </p>
           </div>

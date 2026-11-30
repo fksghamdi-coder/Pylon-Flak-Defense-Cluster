@@ -35,21 +35,21 @@ export const historicalAndModernBastions: HistoricalImageItem[] = [
     archiveSource: "الأرشيف الفدرالي الألماني (Bundesarchiv Bild 101I-656-6103-09)",
     imageUrl: "/images/flak_history/zoo_flakturm_berlin.jpg",
     fallbackPlaceholder: "/images/flak_history/zoo_flakturm_berlin.jpg",
-    description: "صورة تاريخية حقيقية توضح قمة برج القتال الرئيسي (G-Tower) في برلين، ويظهر عليها بوضوح مفرزة المدافع الثقيلة الثنائية والخرسانة المسلحة بسماكة 3.5 متراً، حيث صُمم ليكون قلعة نارية مستقلة تمنح المدافع مدى رؤية 360 درجة فوق سماء برلين دون أي عوائق أرضية.",
+    description: "صورة تاريخية حقيقية توضح قمة برج القتال الرئيسي (G-Tower) في برلين، ويظهر عليها بوضوح مفرزة المدافع الثقيلة الثنائية والخرسانة المسلحة بسماكة 3.5 متر، حيث صُمم ليكون قلعة نارية مستقلة تمنح المدافع مدى رؤية 360 درجة فوق سماء برلين دون أي عوائق أرضية.",
     modernEquivalent: "البرج الثاني في منظومتنا: برج مدفع الرشاش الثنائي الليزري 35mm المحمول على صاري الضغط العالي.",
     technicalSpecs: {
       "الارتفاع الكلي": "39 متراً",
       "أبعاد القاعدة": "70.5 × 70.5 متراً",
       "سماكة الجدران": "3.5 أمتار خرسانة مسلحة",
       "التسليح الرئيسي": "4 مدافع ثنائية 12.8cm Flakzwilling 40",
-      "السعة الملاجئ": "30,000 مدني + مستشفى جراحي متكامل",
+      "سعة الملاجئ": "30,000 مدني + مستشفى جراحي متكامل",
     },
   },
   {
     id: "augarten_gtower_vienna",
     category: "german_ww2",
     title: "برج قتال أوغارتن فيينا (Gefechtsturm Augarten - Vienna)",
-    subTitle: "أطول برج دفاع جوي خرساني تم تشييده في التاريخ (Bauart 3)",
+    subTitle: "أطول برج دفاع جوي خرساني شُيّد في التاريخ (Bauart 3)",
     year: "1944 - 1945",
     location: "فيينا، النمسا",
     archiveSource: "المكتب الفدرالي النمساوي للآثار / أرشيف فيينا (Austrian BDA)",
@@ -61,7 +61,7 @@ export const historicalAndModernBastions: HistoricalImageItem[] = [
       "الارتفاع الكلي": "55 متراً (الأطول تاريخياً)",
       "قطر البرج": "43 متراً بتصميم أسطواني معزز",
       "تاريخ الانتهاء": "يناير 1945",
-      "التسليح": "مدافع 128 مم ثنائية + مدافع 37 مم أوتوماتيكية",
+      "التسليح": "مدافع 128 ملم ثنائية + مدافع 37 ملم أوتوماتيكية",
       "المقاومة": "صمد أمام كافة غارات القصف الحليف بدون أي اختراق",
     },
   },
@@ -75,8 +75,8 @@ export const historicalAndModernBastions: HistoricalImageItem[] = [
     archiveSource: "أرشيف التراث النمساوي (Wikimedia Commons / BDA)",
     imageUrl: "/images/flak_history/augarten_ltower_vienna.jpg",
     fallbackPlaceholder: "/images/flak_history/augarten_ltower_vienna.jpg",
-    description: "برج القيادة والرصد (L-Tower) الذي بُني على مسافة 400 متر من برج القتال. كان يضم رادار Würzburg-Riese العملاق ومحددات المدى البصرية ثلاثية الأبعاد وغرفة حواسب ميكانيكية لإرسال زوايا التهديف إلى برج المدافع دون أن يتأثر باهتزازات إطلاق النيران.",
-    modernEquivalent: "البرج الأول في منظومتنا: برج رادار AESA و FLIR المستقل المعزول تماماً عن اهتزازات المدافع.",
+    description: "برج القيادة والرصد (L-Tower) الذي بُني على مسافة 400 متر من برج القتال. كان يضم رادار Würzburg-Riese العملاق ومحددات المدى البصرية ثلاثية الأبعاد وغرفة حواسيب ميكانيكية لإرسال زوايا التهديف إلى برج المدافع دون أن يتأثر باهتزازات إطلاق النيران.",
+    modernEquivalent: "البرج الأول في منظومتنا: برج رادار AESA وFLIR المستقل المعزول تماماً عن اهتزازات المدافع.",
     technicalSpecs: {
       "الدور العملياتي": "رصد وإنذار مبكر وإدارة نيران C4I",
       "الرادار الرئيسي": "رادار FuMG 65 Würzburg-Riese بقطر 7.5م",
@@ -95,10 +95,10 @@ export const historicalAndModernBastions: HistoricalImageItem[] = [
     archiveSource: "CFB Borden Military Museum / Bundesarchiv",
     imageUrl: "/images/flak_history/flak_zwilling_40.jpg",
     fallbackPlaceholder: "/images/flak_history/flak_zwilling_40.jpg",
-    description: "المدفع الثنائي الأسطوري عيار 128 مم المركب على قاعدة دوارة موحدة. كان يطلق قذائف زنة 26 كجم إلى ارتفاع شاهق يصل إلى 14,800 متر بمعدل 24 إلى 28 طلقة بالدقيقة، وكان هو الملهم المباشر لفكرة استخدام مدفع رشاش ثنائي سريع التوجيه في المنظومة السعودية الحديثة.",
+    description: "المدفع الثنائي الأسطوري عيار 128 ملم المركب على قاعدة دوارة موحدة. كان يطلق قذائف زنة 26 كجم إلى ارتفاع شاهق يصل إلى 14,800 متر بمعدل 24 إلى 28 طلقة بالدقيقة، وكان الملهم المباشر لفكرة استخدام مدفع رشاش ثنائي سريع التوجيه في المنظومة السعودية الحديثة.",
     modernEquivalent: "مدفع الرشاش الثنائي 35mm الليزري الموجه آلياً والمزود بذخائر AHEAD المتشظية الذكية.",
     technicalSpecs: {
-      "العيار": "128 مم ماسورة مزدوجة (Twin Barrel)",
+      "العيار": "128 ملم ماسورة مزدوجة (Twin Barrel)",
       "سقف الارتفاع": "14,800 متر",
       "وزن القذيفة": "26 كجم متفجرة مع صمام تقاربي",
       "الوزن الكلي": "26.5 طناً على القاعدة الهيدروليكية",
@@ -115,10 +115,10 @@ export const historicalAndModernBastions: HistoricalImageItem[] = [
     archiveSource: "Telefunken Archive / Musée des Blindés",
     imageUrl: "/images/flak_history/wurzburg_riese_radar.jpg",
     fallbackPlaceholder: "/images/flak_history/wurzburg_riese_radar.jpg",
-    description: "رادار تكتيكي تاريخي بصحن هوائي مكافئ قطره 7.5 متراً، تردد 560 ميجاهرتز ومدى رصد 70 كم. كان يقيس سمت الهدف وزاوية ارتفاعه ومسافته بدقة كافية لتوجيه قذائف مدافع الفلاك، وهو الجد التاريخي لرادارات مصفوفة المسح الإلكتروني النشط (AESA) الحديثة.",
+    description: "رادار تكتيكي تاريخي بصحن هوائي مكافئ قطره 7.5 متر، بتردد 560 ميجاهرتز ومدى رصد 70 كم. كان يقيس سمت الهدف وزاوية ارتفاعه ومسافته بدقة كافية لتوجيه قذائف مدافع الفلاك، وهو الجد التاريخي لرادارات مصفوفة المسح الإلكتروني النشط (AESA) الحديثة.",
     modernEquivalent: "رادار مصفوفة الطور النشط 4D AESA والرصد الحراري الكهروبصري FLIR على البرج الأول.",
     technicalSpecs: {
-      "قطر الصحن": "7.5 متراً",
+      "قطر الصحن": "7.5 متر",
       "تردد التشغيل": "560 MHz (النطاق الترددي العسكري)",
       "مدى الكشف": "حتى 70 كم",
       "دقة الزاوية": "0.25 درجة (دقة نارية استثنائية لحينه)",
@@ -157,12 +157,12 @@ export const historicalAndModernBastions: HistoricalImageItem[] = [
     archiveSource: "الصحافة العسكرية ووثائق الدفاع الروسية (Russian MoD / Military Analysis 2024)",
     imageUrl: "/images/flak_history/augarten_gtower_vienna.jpg",
     fallbackPlaceholder: "/images/flak_history/augarten_gtower_vienna.jpg",
-    description: "في عامي 2023 و 2024، ومع تصاعد هجمات المسيرات الانتحارية الأوكرانية منخفضة التحليق (15-30م) على مصافي النفط ومستودعات الوقود الاستراتيجية الروسية، لجأت وزارة الدفاع الروسية إلى تشييد أبراج صلب شبكية ورامبات فولاذية بارتفاع 25 إلى 35 متراً تُرفع عليها عربات ومنظومات «بانتسير-S1» (Pantsir-S1). هذا التطبيق يمثل اعترافاً عسكرياً معاصراً بصحة نظرية رفع وسائط الدفاع الجوي لتجاوز الحجب التضاريسي للأشجار وخزانات الوقود.",
+    description: "في عامي 2023 و2024، ومع تصاعد هجمات المسيّرات الانتحارية الأوكرانية منخفضة التحليق (15-30م) على مصافي النفط ومستودعات الوقود الاستراتيجية الروسية، لجأت وزارة الدفاع الروسية إلى تشييد أبراج صلب شبكية ومنحدرات فولاذية بارتفاع 25 إلى 35 متراً تُرفع عليها عربات ومنظومات «بانتسير-S1» (Pantsir-S1). ويمثل هذا التطبيق اعترافاً عسكرياً معاصراً بصحة نظرية رفع وسائط الدفاع الجوي لتجاوز الحجب التضاريسي للأشجار وخزانات الوقود.",
     modernEquivalent: "المنظومة السعودية تتفوق على التجربة الروسية عبر استغلال أبراج الضغط العالي القائمة مسبقاً (110م) مع استجرار الطاقة كهربائياً دون تشييد هياكل حديدية مؤقتة باهظة.",
     technicalSpecs: {
       "الارتفاع المشيد": "25 إلى 35 متراً فوق سطح الأرض",
       "المنظومة المحمولة": "عربة Pantsir-S1 بمدفعية 30mm وصواريخ 57E6",
-      "الهدف العملياتي": "كشف واعتراض مسيرات Beaver و Liutyi المنخفضة",
+      "الهدف العملياتي": "كشف واعتراض مسيّرات Beaver وLiutyi المنخفضة",
       "مواقع النشر": "مصفاة كابوتنيا بموسكو، مصفاة ريازان، ومجمع توابسي النفطي",
       "وسيلة الصعود": "رامبات فولاذية ومنصات رافعة ثقيلة",
     },
@@ -195,16 +195,16 @@ export const historicalAndModernBastions: HistoricalImageItem[] = [
     subTitle: "التطور الهندسي والاستثمار الذكي في خطوط نقل الطاقة فائقة الجهد 380kV/500kV",
     year: "1940 ⬅ 2024 ⬅ 2026",
     location: "المملكة العربية السعودية",
-    archiveSource: "أطروحة الدفاع الجوي الشبكي السعودي (KSA-MOD-PYLON-FLAK)",
+    archiveSource: "مبادرة بحثية ومفهوم هندسي مقترح غير رسمي (PYLON-FLAK-CONCEPT)",
     imageUrl: "/images/flak_history/flakturm_bauarten_blueprint.png",
     fallbackPlaceholder: "/images/flak_history/flakturm_bauarten_blueprint.png",
-    description: "مقارنة هندسية شاملة توضح كيف تجاوزت المنظومة السعودية عيوب النموذجين السابقين؛ فالنموذج الألماني (1940) تطلب 100 ألف طن خرسانة، والنموذج الروسي (2024) يتطلب بناء أبراج صلب خاصة ومولدات ديزل منفصلة، بينما النموذج السعودي يستغل البنية التحتية القائمة لأبراج الضغط العالي (110م) مع استجرار الطاقة حثياً من الشبكة لتشغيل الليزر والرادارات بأعلى كفاءة وأقل تكلفة في العالم.",
-    modernEquivalent: "المنظومة الوطنية السعودية لحصون الدفاع الجوي المدمجة على خطوط 380kV.",
+    description: "مقارنة مفهومية أولية توضح كيف يسعى التصور المقترح لمعالجة تحديات النماذج السابقة عبر دراسة جدوى الاستفادة من مسارات البنية التحتية للضغط العالي أو الصواري المخصصة، مع تقديم أحمال المنصات (+30 طناً) ومفهوم الاستجرار الحثي (50–100 kW) كتقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك مع مهندسي الجهات المختصة والشركة السعودية للكهرباء.",
+    modernEquivalent: "مبادرة بحثية ومفهوم هندسي مقترح غير رسمي لحصون الدفاع الجوي المرتفعة.",
     technicalSpecs: {
-      "الارتفاع التشغيلي": "110 أمتار (أعلى بـ 3 أضعاف من أبراج روسيا وألمانيا)",
-      "مصدر الطاقة": "استجرار حثي مباشر من خط 380kV (Gigawatt Tap)",
-      "وفر التكاليف": "وفر يفوق 85% مقارنة بالتشييد المستقل",
-      "نطاق التغطية": "90,000+ كم من خطوط الكهرباء الوطنية",
+      "الارتفاع التقديري": "80 إلى 110 أمتار (تقدير مفهومي أولي)",
+      "فرضية مصدر الطاقة": "استجرار حثي أو بدائل هجينة (قابلة للدراسة والاختبار مع شركة الكهرباء)",
+      "وفر التكاليف المستهدف": "تقدير أولي قابل للتحقق عبر دراسة الجدوى المشتركة",
+      "نطاق الدراسة المقترح": "المنشآت الحيوية ومسارات خطوط النقل عالية الجهد",
     },
   },
 ];
@@ -236,7 +236,7 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
           </div>
 
           <div className="space-y-1.5 w-full">
-            <h1 className="w-full text-lg sm:text-xl md:text-2xl font-extrabold font-display text-white tracking-tight leading-snug">
+            <h1 className="w-full text-lg sm:text-xl md:text-2xl font-extrabold font-display text-white leading-snug">
               أصل الفكرة التكتيكية: دراسة معمارية لحصون الدفاع الجوي الألمانية (Flaktürme) والأبراج الروسية الحديثة (Pantsir Towers) ونقلتها الهندسية إلى أبراج المملكة
             </h1>
             <p className="w-full text-xs sm:text-sm font-mono text-slate-400 pt-0.5" dir="ltr">
@@ -244,12 +244,12 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
             </p>
           </div>
 
-          <p className="w-full text-slate-300 text-xs sm:text-sm leading-relaxed bg-slate-900/70 border border-slate-800/90 rounded-xl p-4">
-            في عام 1940، شيدت ألمانيا <strong className="text-white">أبراج الفلاك الخرسانية الشاهقة</strong> في برلين وفيينا وهامبورغ لتجاوز حجب التضاريس.
-            وفي عامي 2023 و 2024، كررت روسيا ذات المفهوم العملياتي عبر <strong className="text-amber-400">بناء أبراج صلب شبكية لرفع منظومات «بانتسير-S1» فوق مصافي النفط وخزانات الوقود</strong>
-            لحمايتها من هجمات المسيرات الانتحارية منخفضة التحليق.
-            واليوم، تُقدم هذه المبادرة السعودية القفزة الهندسية الأكثر ذكاءً واقتصاداً في العالم: <strong className="text-emerald-400">
-            استغلال شبكة أبراج الضغط العالي 380kV/500kV القائمة بالفعل (90,000+ كم)</strong> بارتفاع 110 أمتار مع استجرار الطاقة كهربائياً دون تكاليف بناء مليارية.
+          <p className="w-full text-slate-200 text-xs sm:text-sm leading-relaxed bg-[#0B1221]/80 border border-slate-800/90 rounded-xl p-4">
+            في عام 1940، شيّدت ألمانيا <strong className="text-white">أبراج الفلاك الخرسانية الشاهقة</strong> في برلين وفيينا وهامبورغ لتجاوز حجب التضاريس.
+            وفي عامي 2023 و2024، كررت روسيا المفهوم العملياتي ذاته عبر <strong className="text-amber-300">بناء أبراج صلب شبكية لرفع منظومات «بانتسير-S1» فوق مصافي النفط وخزانات الوقود</strong>{" "}
+            لحمايتها من هجمات المسيّرات الانتحارية منخفضة التحليق.
+            واليوم، تُقدّم هذه المبادرة البحثية تصورها الهندسي المقترح لـ <strong className="text-emerald-300">
+            دراسة استغلال شبكة أبراج الضغط العالي 380kV/500kV القائمة بالفعل (90,000+ كم)</strong> بارتفاع يصل إلى 110 أمتار مع بحث خيارات التغذية الكهربائية والاختبار المشترك دون تكاليف بناء مليارية.
           </p>
 
           <div className="w-full flex flex-wrap items-center justify-between gap-3 pt-1">
@@ -281,53 +281,53 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
       {/* 3 Doctrine Comparison Pillars */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {/* Pillar 1: Germany 1940 */}
-        <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+        <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-3">
           <div className="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
             <Castle className="w-5 h-5" />
           </div>
-          <span className="text-[10px] font-mono text-amber-400 block font-bold">1940 - 1945 · الحرب العالمية الثانية</span>
+          <span className="text-[11px] font-mono text-amber-300 block font-bold">1940 - 1945 · الحرب العالمية الثانية</span>
           <h3 className="font-bold font-display text-white text-base">
             1. حصون الخرسانة الألمانية (Flaktürme)
           </h3>
-          <p className="text-xs text-slate-300 leading-relaxed">
+          <p className="text-xs sm:text-[13px] text-slate-300 leading-relaxed">
             بناء حصون خرسانية عملاقة بسماكة 3.5 أمتار وارتفاع 39-55 متراً في برلين وفيينا وهامبورغ، مع فصل أبراج الرصد (L-Tower) عن أبراج المدافع الثقيلة (G-Tower) لمنع اهتزاز الرادار.
             <br />
-            <strong className="text-slate-400 block mt-1.5 text-[11px]">العيب:</strong>
+            <strong className="text-slate-200 block mt-1.5 text-xs">العيب:</strong>
             وزن خرساني هائل (100 ألف طن) وتكلفة تشييد باهظة جداً لا يمكن تكرارها على نطاق وطني واسع.
           </p>
         </div>
 
         {/* Pillar 2: Russia 2023-2024 */}
-        <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+        <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-3">
           <div className="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400">
             <Factory className="w-5 h-5" />
           </div>
-          <span className="text-[10px] font-mono text-sky-400 block font-bold">2023 - 2024 · الحرب الروسية الأوكرانية</span>
+          <span className="text-[11px] font-mono text-sky-300 block font-bold">2023 - 2024 · الحرب الروسية الأوكرانية</span>
           <h3 className="font-bold font-display text-white text-base">
             2. أبراج بانتسير الروسية لحماية مصافي النفط
           </h3>
-          <p className="text-xs text-slate-300 leading-relaxed">
-            تشييد أبراج صلب شبكية بارتفاع 25-35 متراً حول مصافي موسكو وريازان وتوابسي لرفع منظومات «بانتسير-S1» فوق خط الأشجار وخزانات النفط لاعتراض المسيرات الانتحارية المنخفضة.
+          <p className="text-xs sm:text-[13px] text-slate-300 leading-relaxed">
+            تشييد أبراج صلب شبكية بارتفاع 25-35 متراً حول مصافي موسكو وريازان وتوابسي لرفع منظومات «بانتسير-S1» فوق خط الأشجار وخزانات النفط لاعتراض المسيّرات الانتحارية المنخفضة.
             <br />
-            <strong className="text-slate-400 block mt-1.5 text-[11px]">العيب:</strong>
+            <strong className="text-slate-200 block mt-1.5 text-xs">العيب:</strong>
             هياكل حديدية خاصة باهظة تتطلب شاحنات ونواقل ثقيلة ومولدات ديزل منفصلة عرضة للحصار والنفاد.
           </p>
         </div>
 
         {/* Pillar 3: Saudi Arabia 2026 */}
-        <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+        <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-3">
           <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
             <Zap className="w-5 h-5" />
           </div>
-          <span className="text-[10px] font-mono text-emerald-400 block font-bold">2026 · رؤية المملكة 2030</span>
+          <span className="text-[11px] font-mono text-emerald-300 block font-bold">2026 · مبادرة بحثية ومفهوم هندسي مقترح</span>
           <h3 className="font-bold font-display text-white text-base">
-            3. الابتكار السعودي: شبكة خطوط 380kV
+            3. الابتكار السعودي المقترح: شبكة خطوط 380kV
           </h3>
-          <p className="text-xs text-slate-300 leading-relaxed">
-            دمج المنظومات على أكثر من 90,000 كم من أبراج الضغط العالي القائمة بارتفاع 110 أمتار مع ممتصات ارتداد هيدروليكية واستجرار طاقة حثي مباشر من الشبكة لتشغيل الليزر والرادارات.
+          <p className="text-xs sm:text-[13px] text-slate-300 leading-relaxed">
+            دمج المنظومات على أكثر من 90,000 كم من أبراج الضغط العالي القائمة بارتفاع 110 أمتار مع ممتصات ارتداد هيدروليكية ودراسة جدوى الاستجرار الحثي للطاقة لتشغيل الليزر والرادارات.
             <br />
-            <strong className="text-emerald-400 block mt-1.5 text-[11px]">الميزة:</strong>
-            وفر اقتصادي يفوق 85%، طاقة كهربائية لا نهائية، وأعلى أفق رصد (120 كم) بدون بناء أي أبراج من الصفر!
+            <strong className="text-emerald-300 block mt-1.5 text-xs">الميزة المستهدفة:</strong>
+            وفر اقتصادي تقديري يفوق 85%، وتغذية كهربائية مستمرة، وأعلى أفق رصد (120 كم) دون بناء أبراج من الصفر (تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك).
           </p>
         </div>
       </div>
@@ -475,22 +475,22 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
                 </div>
 
                 {/* Content */}
-                <div className="p-4 flex-1 flex flex-col justify-between space-y-2">
+                <div className="p-4 flex-1 flex flex-col justify-between space-y-2.5">
                   <div>
-                    <h3 className="font-bold text-white text-sm group-hover:text-amber-300 transition-colors line-clamp-1">
+                    <h3 className="font-bold font-display text-white text-sm group-hover:text-amber-300 transition-colors leading-snug">
                       {item.title}
                     </h3>
-                    <span className="text-[11px] text-amber-400 font-mono block mt-0.5">
+                    <span className="text-xs text-amber-300/95 block mt-1 leading-snug">
                       {item.subTitle}
                     </span>
-                    <p className="text-slate-300 text-xs line-clamp-3 leading-relaxed mt-2">
+                    <p className="text-slate-300 text-xs leading-relaxed mt-2">
                       {item.description}
                     </p>
                   </div>
 
-                  <div className="pt-2 border-t border-slate-800/80 space-y-1">
-                    <span className="text-[10px] text-slate-400 font-mono block">الربط بالمنظومة السعودية:</span>
-                    <span className="text-[11px] text-emerald-300 font-medium block leading-snug">
+                  <div className="pt-2.5 border-t border-slate-800/80 space-y-1">
+                    <span className="text-[11px] text-slate-400 font-mono block">الربط بالمنظومة السعودية:</span>
+                    <span className="text-xs text-emerald-300 font-medium block leading-relaxed">
                       {item.modernEquivalent}
                     </span>
                   </div>
@@ -554,7 +554,7 @@ export default function HistoricalInspirationView({ onNavigateTab }: { onNavigat
                     {/* Radar wave & Drone kill */}
                     <path d="M 215 32 Q 280 15 340 25" fill="none" stroke="#10b981" strokeWidth="1.5" strokeDasharray="4 3" />
                     <circle cx="340" cy="25" r="5" fill="#ef4444" />
-                    <text x="340" y="15" fill="#f87171" fontSize="9" fontWeight="bold" textAnchor="middle">مسيرة انتحارية 20م</text>
+                    <text x="340" y="15" fill="#f87171" fontSize="9" fontWeight="bold" textAnchor="middle">مسيّرة انتحارية 20م</text>
                   </svg>
 
                   <div className="text-xs text-slate-300 font-mono text-center">

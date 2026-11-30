@@ -1,50 +1,110 @@
-@import url('https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: var(--font-body), "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: var(--font-heading), var(--font-body), "Cairo", sans-serif;
+  --font-mono: var(--font-mono), var(--font-body), "IBM Plex Mono", "IBM Plex Sans Arabic", monospace;
+}
+
 @layer base {
+  html {
+    font-size: 16px;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
   body {
-    font-family: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: var(--font-body), "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #060b16;
+    color: #e6edf7;
+    line-height: 1.75;
+    letter-spacing: 0;
   }
-  h1, h2, h3, h4, .font-display {
-    font-family: 'Changa', 'IBM Plex Sans Arabic', sans-serif;
+
+  /* Academic & Engineering Heading Hierarchy — zero letter-spacing to protect connected Arabic script */
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: var(--font-heading), var(--font-body), "Cairo", sans-serif;
+    letter-spacing: 0 !important;
+    text-wrap: balance;
   }
+
+  h1 {
+    line-height: 1.45;
+  }
+
+  h2, h3 {
+    line-height: 1.5;
+  }
+
+  h4 {
+    line-height: 1.55;
+  }
+
+  p, li, td, th {
+    line-height: 1.75;
+    letter-spacing: 0;
+  }
+
+  /* Harmonized Technical Monospace + Arabic Fallback with Tabular Numerals */
   .font-mono, code, pre {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--font-mono), var(--font-body), "IBM Plex Mono", "IBM Plex Sans Arabic", monospace;
     font-variant-numeric: tabular-nums;
+    letter-spacing: 0;
+  }
+
+  /* Preserve numeric tracking only on LTR PIN/Passcode inputs */
+  input[inputmode="numeric"],
+  [dir="ltr"].select-all {
+    letter-spacing: 0.45em;
+  }
+
+  /* Ensure SVG Arabic labels render cleanly in the academic font stack */
+  svg text {
+    font-family: var(--font-body), "IBM Plex Sans Arabic", sans-serif;
+  }
+
+  /* Accessible focus ring across all interactive controls */
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #34d399;
+    outline-offset: 2px;
   }
 }
 
-/* Tactical Calm Neon Glowing Animations & Utilities */
+/* Refined Engineering Animations & Utilities */
 @keyframes ambientGlow {
   0%, 100% {
-    opacity: 0.4;
-    filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.25));
+    opacity: 0.45;
+    filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.2));
   }
   50% {
-    opacity: 0.75;
-    filter: drop-shadow(0 0 20px rgba(16, 185, 129, 0.5));
+    opacity: 0.7;
+    filter: drop-shadow(0 0 14px rgba(16, 185, 129, 0.35));
   }
 }
 
 @keyframes neonPulseSky {
   0%, 100% {
-    box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
-    border-color: rgba(56, 189, 248, 0.4);
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.14);
+    border-color: rgba(56, 189, 248, 0.35);
   }
   50% {
-    box-shadow: 0 0 22px rgba(56, 189, 248, 0.45);
-    border-color: rgba(56, 189, 248, 0.8);
+    box-shadow: 0 0 14px rgba(56, 189, 248, 0.28);
+    border-color: rgba(56, 189, 248, 0.6);
   }
 }
 
 @keyframes neonPulseAmber {
   0%, 100% {
-    box-shadow: 0 0 12px rgba(245, 158, 11, 0.2);
-    border-color: rgba(245, 158, 11, 0.4);
+    box-shadow: 0 0 8px rgba(245, 158, 11, 0.14);
+    border-color: rgba(245, 158, 11, 0.35);
   }
   50% {
-    box-shadow: 0 0 22px rgba(245, 158, 11, 0.45);
-    border-color: rgba(245, 158, 11, 0.8);
+    box-shadow: 0 0 14px rgba(245, 158, 11, 0.28);
+    border-color: rgba(245, 158, 11, 0.6);
   }
 }
 
@@ -76,16 +136,16 @@
 }
 
 .neon-border-emerald {
-  border: 1px solid rgba(16, 185, 129, 0.5);
-  box-shadow: 0 0 15px rgba(16, 185, 129, 0.15), inset 0 0 15px rgba(16, 185, 129, 0.05);
+  border: 1px solid rgba(16, 185, 129, 0.38);
+  box-shadow: 0 4px 20px rgba(2, 6, 23, 0.45);
 }
 
 .neon-border-sky {
-  animation: neonPulseSky 4s ease-in-out infinite;
+  animation: neonPulseSky 5s ease-in-out infinite;
 }
 
 .neon-border-amber {
-  animation: neonPulseAmber 4s ease-in-out infinite;
+  animation: neonPulseAmber 5s ease-in-out infinite;
 }
 
 .tactical-scanline {
@@ -99,24 +159,34 @@
   top: 0;
   left: 0;
   right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(52, 211, 153, 0.6), transparent);
-  animation: scanline 8s linear infinite;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(52, 211, 153, 0.35), transparent);
+  animation: scanline 9s linear infinite;
   pointer-events: none;
 }
 
-/* Custom scrollbar for tactical dashboard */
+/* Refined Academic Dark Scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #020617;
+  background: #060b16;
 }
 ::-webkit-scrollbar-thumb {
   background: #1e293b;
-  border-radius: 3px;
+  border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #059669;
+  background: #10b981;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .radar-sweep-anim,
+  .ambient-glow-anim,
+  .neon-border-sky,
+  .neon-border-amber,
+  .tactical-scanline::after {
+    animation: none;
+  }
 }

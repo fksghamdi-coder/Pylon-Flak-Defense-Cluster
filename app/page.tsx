@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import Navbar from "@/components/Navbar";
 import SecurityAuthGate from "@/components/SecurityAuthGate";
@@ -14,7 +14,7 @@ import EngagementSimulator from "@/components/EngagementSimulator";
 import LoadCalculatorView from "@/components/LoadCalculatorView";
 import PrintDossierView from "@/components/PrintDossierView";
 import { generateAndDownloadPDF } from "@/lib/pdfGenerator";
-import { Download, Printer, FileText } from "lucide-react";
+import { Download, Printer, FileText, Info } from "lucide-react";
 
 export default function Home() {
   const [isAuthenticated, setIsAuthenticated] = useState<boolean>(false);
@@ -24,44 +24,17 @@ export default function Home() {
   const [soundEnabled, setSoundEnabled] = useState<boolean>(true);
   const [alertMode, setAlertMode] = useState<boolean>(false);
 
-  // Restore clearance from session after client mount to prevent SSR hydration mismatch
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      if (typeof window !== "undefined") {
-        try {
-          const saved = sessionStorage.getItem("mod_ksA_pylon_flak_clearance");
-          if (saved) {
-            const parsed = JSON.parse(saved);
-            if (parsed && parsed.name) {
-              setUserClearance(parsed);
-              setIsAuthenticated(true);
-            }
-          }
-        } catch {
-          // ignore
-        }
-      }
-    }, 0);
-    return () => clearTimeout(timer);
-  }, []);
-
   const handleAuthentication = (clearanceData: { name: string; role: string; level: string; code: string }) => {
     setUserClearance(clearanceData);
     setIsAuthenticated(true);
-    if (typeof window !== "undefined") {
-      sessionStorage.setItem("mod_ksA_pylon_flak_clearance", JSON.stringify(clearanceData));
-    }
   };
 
   const handleLockGate = () => {
     setIsAuthenticated(false);
     setUserClearance(null);
-    if (typeof window !== "undefined") {
-      sessionStorage.removeItem("mod_ksA_pylon_flak_clearance");
-    }
   };
 
-  // If not authenticated, show the advanced military Security Auth Gate
+  // Show the conceptual welcome cover screen until the user enters
   if (!isAuthenticated) {
     return (
       <SecurityAuthGate
@@ -73,7 +46,7 @@ export default function Home() {
 
   return (
     <div className={`min-h-screen flex flex-col ${alertMode ? "border-t-4 border-red-600" : ""}`}>
-      {/* Top Bar Navigation with Clearance Badge */}
+      {/* Top Bar Navigation */}
       <Navbar
         activeTab={activeTab}
         setActiveTab={setActiveTab}
@@ -85,8 +58,18 @@ export default function Home() {
         userClearance={userClearance}
       />
 
-      {/* Main Content Area with Fluid Motion View Transitions */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8 pb-16 sm:pb-20 overflow-hidden">
+      {/* Main Content Area with Persistent Conceptual Disclaimer & View Transitions */}
+      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-5 sm:pt-6 pb-16 sm:pb-20 overflow-hidden">
+        <div
+          role="note"
+          className="mb-5 p-3 sm:px-4 rounded-xl bg-amber-950/35 border border-amber-500/40 text-amber-100/95 text-xs leading-relaxed flex items-start gap-2.5 print:hidden"
+        >
+          <Info className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+          <span>
+            <strong className="text-amber-300">تنويه:</strong> نموذج رقمي لمبادرة وطنية تصوّرية غير رسمية مُقدَّمة للاستئناس أمام المختصين؛ كافة الأرقام والمواصفات افتراضات توضيحية أولية لا تُعدّ دراسة عسكرية أو هندسية معتمدة.
+          </span>
+        </div>
+
         <AnimatePresence mode="wait">
           <motion.div
             key={activeTab}
@@ -172,22 +155,19 @@ export default function Home() {
         </AnimatePresence>
       </main>
 
-      {/* Fixed compact bottom bar with subtle neon border */}
-      <footer className="fixed bottom-0 left-0 right-0 z-40 border-t border-slate-800/90 bg-slate-950/90 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.6)] py-1.5 sm:py-2 text-[11px] sm:text-xs text-slate-400">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3 h-8 sm:h-9">
-          <div className="flex items-center gap-2 text-right whitespace-nowrap overflow-hidden text-ellipsis min-w-0">
-            <span className="font-bold text-white shrink-0">منظومة درع الأبراج التكتيكي</span>
-            <span aria-hidden="true" className="text-slate-600 shrink-0">·</span>
-            <span className="text-slate-300 truncate hidden sm:inline">مبادرات تعزيز الدفاع الجوي وحماية البنى الحيوية</span>
-            <span aria-hidden="true" className="text-slate-600 shrink-0 hidden sm:inline">·</span>
-            <span className="text-slate-400 shrink-0 hidden md:inline">المملكة العربية السعودية</span>
+      {/* Fixed compact bottom bar with concise proposer attribution */}
+      <footer className="fixed bottom-0 left-0 right-0 z-40 border-t border-slate-800/90 bg-[#070D19]/95 backdrop-blur-md py-2 text-xs text-slate-300 print:hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2 min-h-8">
+          <div className="flex items-center gap-2 text-right">
+            <span className="font-bold text-white font-display">منظومة درع الأبراج</span>
+            <span aria-hidden="true" className="text-slate-600">·</span>
+            <span className="text-slate-300 hidden md:inline">مبادرة وطنية تصوّرية غير رسمية</span>
           </div>
 
           {/* Proposer Attribution Bar */}
-          <div className="flex items-center gap-2 px-2.5 py-1 rounded-md bg-slate-900/90 border border-emerald-900/60 shadow-sm shrink-0 whitespace-nowrap">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0" />
-            <span className="font-semibold text-slate-200 text-[10px] sm:text-xs">
-              مقدم المبادرة: فهد خالد الغامدي - شركة مجموعة سدر - الهيئة الملكية - المدينة الاقتصادية - جازان
+          <div className="flex items-center px-3 py-1 rounded-md bg-[#0D1526] border border-emerald-800/60">
+            <span className="font-semibold text-slate-100 text-xs">
+              مقدم المبادرة: أ. فهد خالد سعيد الغامدي
             </span>
           </div>
         </div>

@@ -75,14 +75,14 @@ export default function LoadCalculatorView({
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <h2 className="text-xl sm:text-2xl font-bold font-display text-white flex items-center gap-2">
             <Calculator className="w-5 h-5 text-emerald-400" />
-            حاسبة الحمولات الإنشائية وجدوى نشر المواقع بالمملكة
+            <span>حاسبة الحمولات الإنشائية وجدوى نشر المواقع بالمملكة</span>
           </h2>
-          <p className="text-xs sm:text-sm text-slate-300 mt-1">
-            حسابات هندسية فورية للأوزان، عزم الرياح، قوى الارتداد، وأبعاد الأساسات الخرسانية بحسب تضاريس مناطق المملكة.
+          <p className="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
+            حسابات هندسية فورية للأوزان وعزم الرياح وقوى الارتداد وأبعاد الأساسات الخرسانية بحسب تضاريس مناطق المملكة.
           </p>
         </div>
       </div>
@@ -161,7 +161,7 @@ export default function LoadCalculatorView({
       {/* Main Parameters & Results Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Left: Interactive Input Sliders (6 Cols) */}
-        <div className="lg:col-span-6 bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4">
+        <div className="lg:col-span-6 bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-5">
           <h3 className="font-bold font-display text-white text-base border-b border-slate-800 pb-3 flex items-center gap-2">
             <Sliders className="w-4 h-4 text-emerald-400" />
             <span>متغيرات الموقع والتصميم الإنشائي</span>
@@ -169,9 +169,9 @@ export default function LoadCalculatorView({
 
           {/* Tower Height */}
           <div className="space-y-1.5">
-            <div className="flex justify-between text-xs">
-              <span className="text-slate-300">ارتفاع برج الضغط العالي (Mast Elevation)</span>
-              <span className="font-mono text-emerald-400 font-bold">{towerHeight} متر</span>
+            <div className="flex justify-between text-xs sm:text-[13px]">
+              <span className="text-slate-200">ارتفاع برج الضغط العالي (Mast Elevation)</span>
+              <span className="font-mono text-emerald-400 font-bold">{towerHeight} متراً</span>
             </div>
             <input
               type="range"
@@ -181,7 +181,7 @@ export default function LoadCalculatorView({
               onChange={(e) => setTowerHeight(Number(e.target.value))}
               className="w-full accent-emerald-500 bg-slate-800 h-2 rounded cursor-pointer"
             />
-            <div className="flex justify-between text-[10px] text-slate-500 font-mono">
+            <div className="flex justify-between text-[11px] text-slate-400 font-mono">
               <span>45م (أبراج فرعية)</span>
               <span>85م (معياري 380kV)</span>
               <span>120م (معابر الأودية الكبرى)</span>
@@ -190,8 +190,8 @@ export default function LoadCalculatorView({
 
           {/* Wind Speed */}
           <div className="space-y-1.5">
-            <div className="flex justify-between text-xs">
-              <span className="text-slate-300">سرعة هبات الرياح التصميمية (عواصف الهبوب)</span>
+            <div className="flex justify-between text-xs sm:text-[13px]">
+              <span className="text-slate-200">سرعة هبات الرياح التصميمية (عواصف الهبوب)</span>
               <span className="font-mono text-amber-400 font-bold">{windSpeed} كم/س</span>
             </div>
             <input
@@ -202,7 +202,7 @@ export default function LoadCalculatorView({
               onChange={(e) => setWindSpeed(Number(e.target.value))}
               className="w-full accent-amber-500 bg-slate-800 h-2 rounded cursor-pointer"
             />
-            <div className="flex justify-between text-[10px] text-slate-500 font-mono">
+            <div className="flex justify-between text-[11px] text-slate-400 font-mono">
               <span>60 كم/س (رياح اعتيادية)</span>
               <span>120 كم/س (رياح صحراوية)</span>
               <span>180 كم/س (عاصفة قصوى)</span>
@@ -273,64 +273,65 @@ export default function LoadCalculatorView({
 
         {/* Right: Real-time Mathematical Output Cards (6 Cols) */}
         <div className="lg:col-span-6 space-y-4">
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4">
-            <h3 className="font-bold font-display text-white text-base border-b border-slate-800 pb-3 flex items-center justify-between">
+          <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 space-y-4">
+            <h3 className="font-bold font-display text-white text-base border-b border-slate-800 pb-3 flex flex-wrap items-center justify-between gap-2">
               <span className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400" />
                 <span>نتائج التحليل الإنشائي والجدوى الهندسية</span>
               </span>
-              <span className="text-xs font-mono px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800">
-                الحالة: تصميم معتمد
+              <span className="text-xs font-mono px-2.5 py-0.5 rounded bg-amber-950/80 text-amber-200 border border-amber-700/70">
+                تقدير مفهومي أولي
               </span>
             </h3>
 
-            <div className="grid grid-cols-2 gap-3 text-xs">
-              <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
-                <span className="text-slate-400 block">الوزن الساكن الإجمالي:</span>
-                <span className="text-xl font-bold font-mono text-emerald-400">{totalWeightTons} طن</span>
-                <span className="text-[10px] text-slate-500 block">شاملاً المنصة والأسلحة والرادار</span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+                <span className="text-slate-300 block">الوزن الساكن الإجمالي:</span>
+                <span className="text-xl font-bold font-mono text-emerald-400">{totalWeightTons} طناً</span>
+                <span className="text-[11px] text-slate-400 block">شاملاً المنصة والأسلحة والرادار</span>
               </div>
 
-              <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
-                <span className="text-slate-400 block">عزم انحناء الرياح (Bending Moment):</span>
+              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+                <span className="text-slate-300 block">عزم انحناء الرياح (Bending Moment):</span>
                 <span className="text-xl font-bold font-mono text-amber-400">{bendingMomentKnM} kN.m</span>
-                <span className="text-[10px] text-slate-500 block">يشتت عبر العمود الفولاذي الداخلي</span>
+                <span className="text-[11px] text-slate-400 block">يُشتَّت عبر العمود الفولاذي الداخلي</span>
               </div>
 
-              <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
-                <span className="text-slate-400 block">قوة ارتداد المدافع المخمدة:</span>
+              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+                <span className="text-slate-300 block">قوة ارتداد المدافع المخمّدة:</span>
                 <span className="text-xl font-bold font-mono text-emerald-400">{recoilForceKn} kN</span>
-                <span className="text-[10px] text-slate-500 block">تخفيض 88% عبر الأسطوانات</span>
+                <span className="text-[11px] text-slate-400 block">تخفيض 88% عبر الأسطوانات الهيدروليكية</span>
               </div>
 
-              <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
-                <span className="text-slate-400 block">عمق أوتاد الأساسات المطلوبة:</span>
-                <span className="text-xl font-bold font-mono text-sky-400">{foundationDepthM} متر</span>
-                <span className="text-[10px] text-slate-500 block">حقن خرسانة وأنابيب فولاذية</span>
+              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+                <span className="text-slate-300 block">عمق أوتاد الأساسات المطلوبة:</span>
+                <span className="text-xl font-bold font-mono text-sky-400">{foundationDepthM} متراً</span>
+                <span className="text-[11px] text-slate-400 block">حقن خرسانة مسلحة وأنابيب فولاذية</span>
               </div>
 
-              <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
-                <span className="text-slate-400 block">معامل الأمان الإنشائي (Safety Factor):</span>
+              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+                <span className="text-slate-300 block">معامل الأمان الإنشائي (Safety Factor):</span>
                 <span className={`text-xl font-bold font-mono ${safetyFactor >= 2.0 ? "text-emerald-400" : "text-amber-400"}`}>
                   {safetyFactor}
                 </span>
-                <span className="text-[10px] text-slate-500 block">المعيار العسكري الأدنى: 2.00</span>
+                <span className="text-[11px] text-slate-400 block">المعيار الهندسي الأدنى المقترح: 2.00</span>
               </div>
 
-              <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
-                <span className="text-slate-400 block">مساحة المظلة النارية المحمية:</span>
+              <div className="p-3.5 bg-[#070D1A] rounded-lg border border-slate-800/90 space-y-1">
+                <span className="text-slate-300 block">مساحة المظلة النارية المحمية:</span>
                 <span className="text-xl font-bold font-mono text-purple-400">{coverageAreaSqKm} كم²</span>
-                <span className="text-[10px] text-slate-500 block">نصف قطر الرصد: {coverageRadiusKm} كم</span>
+                <span className="text-[11px] text-slate-400 block">نصف قطر الرصد: {coverageRadiusKm} كم</span>
               </div>
             </div>
           </div>
 
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 text-xs space-y-2">
-            <span className="text-slate-300 font-semibold block">
-              توصية الإدارة الهندسية العامة للدفاع الجوي:
+          <div className="bg-amber-950/25 border border-amber-500/35 rounded-xl p-4 text-xs space-y-2">
+            <span className="text-amber-300 font-semibold block">
+              تأطير الفرضيات الهندسية (تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك):
             </span>
-            <p className="text-slate-400 leading-relaxed">
-              وفقاً للمعطيات المحددة، يُنصح بتثبيت الهيكل الداخلي الأنبوبي المفرغ (Internal Tubular Monocoque) لربط رأس البرج مباشرة بالأساسات الخرسانية مع استخدام مانعات الصواعق الأيونية المزدوجة ومخمدات الاهتزازات النيتروجينية لمقاومة زوابع الرمال الصحراوية.
+            <p className="text-slate-300 leading-relaxed">
+              تُقدَّم نتائج أحمال المنصات (+30 طناً) ومفهوم الاستجرار الحثي لتشغيل الليزر عالي الطاقة (50–100 kW) على أبراج النقل القائمة بوصفها{" "}
+              <strong className="text-white">تقديرات مفهومية أولية قابلة للدراسة والاختبار المشترك</strong> مع المهندسين المختصين والشركة السعودية للكهرباء للتحقق من الأحمال التصميمية للأبراج، وموثوقية الشبكة الكهربائية، وجدوى الهيكل الداخلي المفرغ أو خيار الصواري المستقلة.
             </p>
           </div>
         </div>

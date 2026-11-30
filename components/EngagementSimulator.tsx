@@ -36,7 +36,7 @@ function buildScenarioTargets(type: "swarm" | "cruise" | "stealth" | "mixed"): T
       id: baseTime + i,
       trackId: `TRK-0${i + 1}`,
       type: "drone",
-      name: `مسيرة انتحارية Shahed-#${i + 1}`,
+      name: `مسيّرة انتحارية Shahed-#${i + 1}`,
       x: -78 + (i % 3) * 15 + Math.random() * 6,
       y: -65 - Math.floor(i / 3) * 18,
       speed: 185,
@@ -77,7 +77,7 @@ function buildScenarioTargets(type: "swarm" | "cruise" | "stealth" | "mixed"): T
         id: baseTime,
         trackId: "TRK-STL-9",
         type: "stealth",
-        name: "مسيرة استطلاع شبحية خفيفة (Micro UAV)",
+        name: "مسيّرة استطلاع شبحية خفيفة (Micro UAV)",
         x: -12,
         y: -85,
         speed: 110,
@@ -117,7 +117,7 @@ function buildScenarioTargets(type: "swarm" | "cruise" | "stealth" | "mixed"): T
         id: baseTime + 1,
         trackId: "TRK-DRN-1",
         type: "drone",
-        name: "مسيرة انتحارية دلتا #1",
+        name: "مسيّرة انتحارية دلتا #1",
         x: -60,
         y: -60,
         speed: 190,
@@ -135,7 +135,7 @@ function buildScenarioTargets(type: "swarm" | "cruise" | "stealth" | "mixed"): T
         id: baseTime + 2,
         trackId: "TRK-DRN-2",
         type: "drone",
-        name: "مسيرة انتحارية دلتا #2",
+        name: "مسيّرة انتحارية دلتا #2",
         x: -72,
         y: -48,
         speed: 190,
@@ -179,7 +179,7 @@ export default function EngagementSimulator({
       setLogs([
         {
           time,
-          text: "بدء منظومة الرصد بالاشعة تحت الحمراء والرادار 4D AESA - رصد سرب مسيرات انتحارية",
+          text: "بدء منظومة الرصد بالأشعة تحت الحمراء والرادار 4D AESA — رصد سرب مسيّرات انتحارية",
           type: "alert",
         },
       ]);
@@ -196,7 +196,7 @@ export default function EngagementSimulator({
     const newTargets = buildScenarioTargets(type);
 
     if (type === "swarm") {
-      addLog("إنذار مبكر: رصد قطاعي لسرب طائرات مسيرة انتحارية (Shahed-136) من زاوية 315°", "alert");
+      addLog("إنذار مبكر: رصد قطاعي لسرب طائرات مسيّرة انتحارية (Shahed-136) من زاوية 315°", "alert");
       if (soundEnabled) tacticalAudio.playAlertSiren();
     } else if (type === "cruise") {
       addLog("خطر داهم: رصد صاروخ كروز يطير بمحاذاة التضاريس بارتفاع 35 متراً وبسرعة 880 كم/س", "alert");
@@ -205,7 +205,7 @@ export default function EngagementSimulator({
       addLog("رصد حراري EO/IR: هدف شبحي فائق الصغر بمقطع راداري 0.003 م²", "info");
       if (soundEnabled) tacticalAudio.playRadarPing();
     } else {
-      addLog("هجوم تشبعي منسق: صواريخ كروز ومسيرات انتحارية في اتجاهات متزامنة", "alert");
+      addLog("هجوم تشبعي منسق: صواريخ كروز ومسيّرات انتحارية في اتجاهات متزامنة", "alert");
       if (soundEnabled) tacticalAudio.playAlertSiren();
     }
 
@@ -313,7 +313,7 @@ export default function EngagementSimulator({
               if (engagedWeapon !== "laser" || currentDist <= 28) {
                 engagedWeapon = "ciws";
                 currentStatus = "engaging";
-                addLog(`البرج 2 (الرشاش الثنائي 35mm): إطلاق رشق مدفعي AHEAD ذكي`, "alert");
+                addLog(`البرج 2 (الرشاش الثنائي 35mm): إطلاق رشقة مدفعية AHEAD ذكية`, "alert");
                 if (soundEnabled) tacticalAudio.playGunBurst();
                 setStats((s) => ({ ...s, roundsFired: s.roundsFired + 54 }));
               }
@@ -366,17 +366,17 @@ export default function EngagementSimulator({
   return (
     <div className="space-y-6">
       {/* Top Tactical Command Bar */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
+      <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-2 text-xs font-mono text-emerald-400 mb-1">
-            <Radio className="w-3.5 h-3.5 animate-pulse" />
-            <span>نظام إدارة النيران الآلي · منظومة الرصد بالاشعة تحت الحمراء والرادار</span>
+            <Radio className="w-3.5 h-3.5" />
+            <span>نظام إدارة النيران الآلي · منظومة الرصد بالأشعة تحت الحمراء والرادار</span>
           </div>
           <h2 className="text-xl sm:text-2xl font-bold font-display text-white flex items-center gap-2">
             محاكي الرصد الكهروبصري والاشتباك التكتيكي المتقدم
           </h2>
-          <p className="text-xs text-slate-300 mt-0.5">
-            رادار مسح نشط بزاوية 360° متزامن مع منظار الرصد الحراري (FLIR) وغرفة توزيع النيران للتعامل مع الأسراب والكروز.
+          <p className="text-xs sm:text-sm text-slate-300 mt-1">
+            رادار مسح نشط بزاوية 360° متزامن مع منظار الرصد الحراري (FLIR) وغرفة توزيع النيران للتعامل مع الأسراب وصواريخ الكروز.
           </p>
         </div>
 
@@ -588,21 +588,21 @@ export default function EngagementSimulator({
           </div>
 
           {/* Radar Telemetry Bar */}
-          <div className="mt-3 pt-2 border-t border-slate-800 grid grid-cols-4 gap-2 text-center text-xs">
-            <div className="p-1.5 bg-slate-900 rounded border border-slate-800">
-              <span className="text-slate-400 block text-[10px]">الأهداف المحيدة:</span>
+          <div className="mt-3 pt-3 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs">
+            <div className="p-2 bg-[#0B1221] rounded-lg border border-slate-800/90">
+              <span className="text-slate-300 block text-[11px]">الأهداف المحيّدة:</span>
               <span className="font-mono font-bold text-emerald-400 text-sm">{stats.intercepted}</span>
             </div>
-            <div className="p-1.5 bg-slate-900 rounded border border-slate-800">
-              <span className="text-slate-400 block text-[10px]">طلقات CIWS:</span>
+            <div className="p-2 bg-[#0B1221] rounded-lg border border-slate-800/90">
+              <span className="text-slate-300 block text-[11px]">طلقات CIWS:</span>
               <span className="font-mono font-bold text-amber-400 text-sm">{stats.roundsFired}</span>
             </div>
-            <div className="p-1.5 bg-slate-900 rounded border border-slate-800">
-              <span className="text-slate-400 block text-[10px]">طاقة الليزر HEL:</span>
+            <div className="p-2 bg-[#0B1221] rounded-lg border border-slate-800/90">
+              <span className="text-slate-300 block text-[11px]">طاقة الليزر HEL:</span>
               <span className="font-mono font-bold text-sky-400 text-sm">{stats.laserSeconds}s</span>
             </div>
-            <div className="p-1.5 bg-slate-900 rounded border border-slate-800">
-              <span className="text-slate-400 block text-[10px]">صواريخ VLS:</span>
+            <div className="p-2 bg-[#0B1221] rounded-lg border border-slate-800/90">
+              <span className="text-slate-300 block text-[11px]">صواريخ VLS:</span>
               <span className="font-mono font-bold text-purple-400 text-sm">{stats.missilesLaunched}</span>
             </div>
           </div>
@@ -611,11 +611,11 @@ export default function EngagementSimulator({
         {/* Right: Live FLIR Thermal Camera Scope & Target Telemetry (5 Cols) */}
         <div className="lg:col-span-5 space-y-4">
           {/* EO/IR Thermal Camera Viewport */}
-          <div className="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-3">
-            <div className="flex items-center justify-between border-b border-slate-800 pb-2 text-xs font-mono">
-              <span className="text-sky-400 font-bold flex items-center gap-1.5">
-                <Eye className="w-3.5 h-3.5" />
-                منظار الرصد الكهروبصري والحراري المبرد (EO/IR FLIR Mast)
+          <div className="bg-[#070D1A] border border-slate-800/90 rounded-xl p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-2 text-xs font-mono">
+              <span className="text-sky-300 font-bold flex items-center gap-1.5">
+                <Eye className="w-3.5 h-3.5 shrink-0" />
+                <span>منظار الرصد الكهروبصري والحراري المبرّد (EO/IR FLIR Mast)</span>
               </span>
 
               {/* Thermal Mode Select */}
@@ -783,26 +783,26 @@ export default function EngagementSimulator({
           </div>
 
           {/* Millisecond Military Event Feed */}
-          <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 space-y-2">
-            <span className="text-xs font-mono text-slate-300 font-bold flex items-center gap-1.5 border-b border-slate-800 pb-2">
+          <div className="bg-[#0B1221] border border-slate-800/90 rounded-xl p-4 space-y-2.5">
+            <span className="text-xs font-mono text-slate-200 font-bold flex items-center gap-1.5 border-b border-slate-800 pb-2">
               <Activity className="w-3.5 h-3.5 text-emerald-400" />
-              سجل إشارات التتبع والاشتباك الحية (Sensor-to-Shooter Log)
+              <span>سجل إشارات التتبع والاشتباك الحية (Sensor-to-Shooter Log)</span>
             </span>
 
-            <div className="max-h-44 overflow-y-auto space-y-1 text-xs font-mono">
+            <div className="max-h-48 overflow-y-auto space-y-1.5 text-xs">
               {logs.map((log, idx) => (
                 <div
                   key={idx}
-                  className={`py-1 px-2 rounded border-r-2 text-[11px] flex items-start gap-1.5 ${
+                  className={`py-1.5 px-2.5 rounded-md border-r-2 text-xs leading-relaxed flex items-start gap-2 ${
                     log.type === "kill"
-                      ? "bg-emerald-950/40 border-r-emerald-400 text-emerald-300"
+                      ? "bg-emerald-950/40 border-r-emerald-400 text-emerald-200"
                       : log.type === "alert"
-                      ? "bg-amber-950/40 border-r-amber-400 text-amber-300"
-                      : "bg-slate-950 border-r-slate-700 text-slate-300"
+                      ? "bg-amber-950/40 border-r-amber-400 text-amber-200"
+                      : "bg-[#070D1A] border-r-slate-600 text-slate-200"
                   }`}
                 >
-                  <span className="text-slate-500 shrink-0">{log.time}</span>
-                  <span className="truncate">{log.text}</span>
+                  <span className="text-slate-400 font-mono text-[11px] shrink-0 pt-0.5">{log.time}</span>
+                  <span className="break-words">{log.text}</span>
                 </div>
               ))}
             </div>
